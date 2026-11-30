@@ -1,12 +1,479 @@
 {
-  "stand": "2026-11-29",
+  "stand": "2026-11-30",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-11-30-duesterbruch-tribut-truhe",
+      "datum": "2026-11-30",
+      "kat": "Dungeons",
+      "top": true,
+      "titel": "Tributlauf in Düsterbruch: Fehler kosten jetzt blaue Gegenstände aus der Truhe",
+      "text": "Laut Wowhead (noch nicht von Blizzard bestätigt) enthält die Tribut-Truhe in Düsterbruch Nord jetzt bis zu 3 blaue Gegenstände – für jede „Strafe“ im Lauf fällt einer weg, vermutlich bis auf mindestens 1. Als Strafen gelten laut den Tests das Zurücksetzen einer Wache, des Captains oder des Königs sowie ein Captain Kromcrush, der beim Spawnen der Truhe noch auf seinem Posten steht.",
+      "tipp": "Sprecht Captain Kromcrush nach dem Tod von König Gordok an, bevor die Truhe erscheint – laut Wowhead-Tests rettet das einen blauen Gegenstand.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Vermutete Strafen (laut Wowhead)",
+          "punkte": [
+            "Eine Wache, Captain Kromcrush oder König Gordok wird zurückgesetzt (Reset).",
+            "Captain Kromcrush steht beim Spawnen der Truhe noch auf seinem Posten.",
+            "Die Falle beim zweiten Boss hat laut Tests keinen Einfluss."
+          ]
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Testläufe von Wowhead",
+          "kopf": [
+            "Ablauf",
+            "Blaue Gegenstände"
+          ],
+          "zeilen": [
+            [
+              "Ohne Falle, Captain zurückgesetzt, Captain auf Posten",
+              "1"
+            ],
+            [
+              "Ohne Falle, an Captain vorbeigeschlichen, Captain auf Posten",
+              "2"
+            ],
+            [
+              "Mit Falle, an Captain vorbeigeschlichen, Captain auf Posten",
+              "2"
+            ],
+            [
+              "Mit Falle, Gordok-Ogeranzug",
+              "3"
+            ],
+            [
+              "Mit Falle, Captain nach dem König angesprochen",
+              "3"
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead – Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/news/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever-383989"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Dungeons",
+          "titel": "Dire Maul tribute run: mistakes now cost you blue items from the chest",
+          "text": "According to Wowhead (not yet confirmed by Blizzard), the tribute chest in Dire Maul North now holds up to 3 blue items – each “penalty” during the run removes one, probably down to a minimum of 1. According to the tests, penalties include resetting a guard, the captain or the king, and Captain Kromcrush still standing at his post when the chest spawns.",
+          "tipp": "Talk to Captain Kromcrush after King Gordok dies, before the chest appears – according to Wowhead's tests this saves one blue item.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Suspected penalties (according to Wowhead)",
+              "punkte": [
+                "A guard, Captain Kromcrush or King Gordok gets reset.",
+                "Captain Kromcrush is still at his post when the chest spawns.",
+                "According to the tests, the trap at the second boss makes no difference."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Wowhead's test runs",
+              "kopf": [
+                "Run",
+                "Blue items"
+              ],
+              "zeilen": [
+                [
+                  "No trap, captain reset, captain at post",
+                  "1"
+                ],
+                [
+                  "No trap, stealthed past captain, captain at post",
+                  "2"
+                ],
+                [
+                  "Trap, stealthed past captain, captain at post",
+                  "2"
+                ],
+                [
+                  "Trap, Gordok Ogre Suit",
+                  "3"
+                ],
+                [
+                  "Trap, talked to captain after the king",
+                  "3"
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Donjons",
+          "titel": "Tribut de Hache-Tripes : chaque erreur coûte désormais un objet bleu dans le coffre",
+          "text": "Selon Wowhead (pas encore confirmé par Blizzard), le coffre du tribut de Hache-Tripes Nord contient désormais jusqu'à 3 objets bleus – chaque « pénalité » pendant le run en retire un, probablement jusqu'à un minimum de 1. D'après les tests, les pénalités sont la réinitialisation d'un garde, du capitaine ou du roi, ainsi qu'un capitaine Kromcrush encore à son poste quand le coffre apparaît.",
+          "tipp": "Parlez au capitaine Kromcrush après la mort du roi Gordok, avant que le coffre n'apparaisse – selon les tests de Wowhead, cela sauve un objet bleu.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Pénalités supposées (selon Wowhead)",
+              "punkte": [
+                "Un garde, le capitaine Kromcrush ou le roi Gordok est réinitialisé (reset).",
+                "Le capitaine Kromcrush est encore à son poste quand le coffre apparaît.",
+                "D'après les tests, le piège du deuxième boss n'a aucune influence."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Runs de test de Wowhead",
+              "kopf": [
+                "Déroulement",
+                "Objets bleus"
+              ],
+              "zeilen": [
+                [
+                  "Sans piège, capitaine reset, capitaine à son poste",
+                  "1"
+                ],
+                [
+                  "Sans piège, capitaine évité en camouflage, capitaine à son poste",
+                  "2"
+                ],
+                [
+                  "Avec piège, capitaine évité en camouflage, capitaine à son poste",
+                  "2"
+                ],
+                [
+                  "Avec piège, costume d'ogre Gordok",
+                  "3"
+                ],
+                [
+                  "Avec piège, capitaine abordé après le roi",
+                  "3"
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Mazmorras",
+          "titel": "Tributo de La Masacre: cada error cuesta ahora un objeto azul del cofre",
+          "text": "Según Wowhead (aún no confirmado por Blizzard), el cofre del tributo de La Masacre Norte contiene ahora hasta 3 objetos azules: cada «penalización» durante la run elimina uno, probablemente hasta un mínimo de 1. Según las pruebas, cuentan como penalización reiniciar a un guardia, al capitán o al rey, y que el capitán Kromcrush siga en su puesto cuando aparece el cofre.",
+          "tipp": "Hablad con el capitán Kromcrush tras la muerte del rey Gordok, antes de que aparezca el cofre: según las pruebas de Wowhead, así salváis un objeto azul.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Penalizaciones supuestas (según Wowhead)",
+              "punkte": [
+                "Se reinicia (reset) a un guardia, al capitán Kromcrush o al rey Gordok.",
+                "El capitán Kromcrush sigue en su puesto cuando aparece el cofre.",
+                "Según las pruebas, la trampa del segundo jefe no influye."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Pruebas de Wowhead",
+              "kopf": [
+                "Desarrollo",
+                "Objetos azules"
+              ],
+              "zeilen": [
+                [
+                  "Sin trampa, capitán reiniciado, capitán en su puesto",
+                  "1"
+                ],
+                [
+                  "Sin trampa, capitán evitado en sigilo, capitán en su puesto",
+                  "2"
+                ],
+                [
+                  "Con trampa, capitán evitado en sigilo, capitán en su puesto",
+                  "2"
+                ],
+                [
+                  "Con trampa, traje de ogro Gordok",
+                  "3"
+                ],
+                [
+                  "Con trampa, hablar con el capitán tras el rey",
+                  "3"
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Подземелья",
+          "titel": "Трибьют в Забытом городе: каждая ошибка теперь стоит синей вещи из сундука",
+          "text": "По данным Wowhead (пока не подтверждено Blizzard), сундук трибьюта в Забытом городе (Север) теперь содержит до 3 синих предметов – каждый «штраф» за забег убирает один, вероятно, минимум остаётся 1. По результатам тестов штрафами считаются сброс стражника, капитана или короля, а также то, что капитан Кромкруш всё ещё стоит на посту, когда появляется сундук.",
+          "tipp": "Поговорите с капитаном Кромкрушем после смерти короля Гордока, до появления сундука – по тестам Wowhead это спасает одну синюю вещь.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Предполагаемые штрафы (по данным Wowhead)",
+              "punkte": [
+                "Сброс (ресет) стражника, капитана Кромкруша или короля Гордока.",
+                "Капитан Кромкруш всё ещё на посту, когда появляется сундук.",
+                "По тестам ловушка у второго босса ни на что не влияет."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Тестовые забеги Wowhead",
+              "kopf": [
+                "Ход забега",
+                "Синие предметы"
+              ],
+              "zeilen": [
+                [
+                  "Без ловушки, капитан сброшен, капитан на посту",
+                  "1"
+                ],
+                [
+                  "Без ловушки, капитан обойдён в незаметности, капитан на посту",
+                  "2"
+                ],
+                [
+                  "С ловушкой, капитан обойдён в незаметности, капитан на посту",
+                  "2"
+                ],
+                [
+                  "С ловушкой, костюм огра Гордока",
+                  "3"
+                ],
+                [
+                  "С ловушкой, разговор с капитаном после короля",
+                  "3"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-11-30-flussauen-seltene-begleiter",
+      "datum": "2026-11-30",
+      "kat": "Klassen",
+      "titel": "Jäger: Drei seltene Begleiter in den Flussauen – Ombassa, Trapclaw und Ghostmaw",
+      "text": "Laut Icy Veins (nach Spielerberichten, keine Blizzard-Angabe) warten in der neuen Zone Flussauen (Riverglades) drei seltene Begleiter auf Jäger. Ombassa (Katze, Stufe 41 Elite) erscheint nur während der Quest „King of the Wild Plains“ und muss vor der Abgabe gezähmt werden. Trapclaw (Krabbe, Stufe 42) läuft unter Wasser Patrouille, Ghostmaw (Krokilisk, Stufe 42 Elite) im Fluss zwischen Wheeler's Grange und Rog'Mar.",
+      "tipp": "Tötet Ombassa beim ersten Beschwören nicht versehentlich – laut Icy Veins kommt ihr danach allein nicht mehr an ihn heran.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Die drei Begleiter (laut Icy Veins)",
+          "kopf": [
+            "Name",
+            "Familie",
+            "Stufe",
+            "Ort (ca.)",
+            "Besonderheit"
+          ],
+          "zeilen": [
+            [
+              "Ombassa",
+              "Katze",
+              "41 Elite",
+              "59,6 / 53,6",
+              "Nur über „Tallstrider Call“ in der Quest „King of the Wild Plains“; Spurt, schnelle Angriffe (1,6 Sek.)"
+            ],
+            [
+              "Trapclaw",
+              "Krabbe",
+              "42",
+              "82,4 / 53,5 (unter Wasser)",
+              "Patrouilliert, langer Respawn; Konkurrenz durch „WANTED: Trapclaw“"
+            ],
+            [
+              "Ghostmaw",
+              "Krokilisk",
+              "42 Elite",
+              "51,3 / 75,3 bis 63,5 / 36,5",
+              "Patrouilliert im Fluss; Zerstückeln und Biss; Quest „WANTED: Ghostmaw“"
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Icy Veins – WoW Forever Hunters Have New Rare Pets to Track Down in Riverglades",
+          "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-hunters-have-new-rare-pets-to-track-down-in-riverglades/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Classes",
+          "titel": "Hunters: Three rare pets in the Riverglades – Ombassa, Trapclaw and Ghostmaw",
+          "text": "According to Icy Veins (based on player reports, not a Blizzard statement), three rare pets await Hunters in the new Riverglades zone. Ombassa (cat, level 41 elite) only appears during the quest “King of the Wild Plains” and has to be tamed before you turn it in. Trapclaw (crab, level 42) patrols underwater, while Ghostmaw (crocolisk, level 42 elite) patrols the river between Wheeler's Grange and Rog'Mar.",
+          "tipp": "Don't accidentally kill Ombassa on the first summon – according to Icy Veins you can't reach him on your own afterwards.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "The three pets (according to Icy Veins)",
+              "kopf": [
+                "Name",
+                "Family",
+                "Level",
+                "Location (approx.)",
+                "Notes"
+              ],
+              "zeilen": [
+                [
+                  "Ombassa",
+                  "Cat",
+                  "41 elite",
+                  "59.6 / 53.6",
+                  "Only via “Tallstrider Call” during “King of the Wild Plains”; Dash, fast attacks (1.6 sec)"
+                ],
+                [
+                  "Trapclaw",
+                  "Crab",
+                  "42",
+                  "82.4 / 53.5 (underwater)",
+                  "Patrols, long respawn; competition from “WANTED: Trapclaw”"
+                ],
+                [
+                  "Ghostmaw",
+                  "Crocolisk",
+                  "42 elite",
+                  "51.3 / 75.3 to 63.5 / 36.5",
+                  "Patrols the river; Dismember and Bite; quest “WANTED: Ghostmaw”"
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Classes",
+          "titel": "Chasseurs : trois familiers rares dans les Riverglades – Ombassa, Trapclaw et Ghostmaw",
+          "text": "Selon Icy Veins (d'après des retours de joueurs, pas une annonce de Blizzard), trois familiers rares attendent les chasseurs dans la nouvelle zone des Riverglades. Ombassa (félin, niveau 41 élite) n'apparaît que pendant la quête « King of the Wild Plains » et doit être apprivoisé avant de la rendre. Trapclaw (crabe, niveau 42) patrouille sous l'eau, Ghostmaw (crocilisque, niveau 42 élite) dans la rivière entre Wheeler's Grange et Rog'Mar.",
+          "tipp": "Ne tuez pas Ombassa par erreur lors de la première invocation – selon Icy Veins, vous ne pourrez plus l'atteindre seul ensuite.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Les trois familiers (selon Icy Veins)",
+              "kopf": [
+                "Nom",
+                "Famille",
+                "Niveau",
+                "Lieu (env.)",
+                "Particularité"
+              ],
+              "zeilen": [
+                [
+                  "Ombassa",
+                  "Félin",
+                  "41 élite",
+                  "59,6 / 53,6",
+                  "Uniquement via « Tallstrider Call » dans « King of the Wild Plains » ; Course, attaques rapides (1,6 s)"
+                ],
+                [
+                  "Trapclaw",
+                  "Crabe",
+                  "42",
+                  "82,4 / 53,5 (sous l'eau)",
+                  "Patrouille, réapparition lente ; concurrence due à « WANTED: Trapclaw »"
+                ],
+                [
+                  "Ghostmaw",
+                  "Crocilisque",
+                  "42 élite",
+                  "51,3 / 75,3 à 63,5 / 36,5",
+                  "Patrouille dans la rivière ; Démembrer et Morsure ; quête « WANTED: Ghostmaw »"
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Clases",
+          "titel": "Cazadores: tres mascotas raras en Riverglades – Ombassa, Trapclaw y Ghostmaw",
+          "text": "Según Icy Veins (a partir de informes de jugadores, no es un dato de Blizzard), en la nueva zona de Riverglades esperan tres mascotas raras para cazadores. Ombassa (felino, nivel 41 élite) solo aparece durante la misión «King of the Wild Plains» y hay que domesticarlo antes de entregarla. Trapclaw (cangrejo, nivel 42) patrulla bajo el agua y Ghostmaw (crocolisco, nivel 42 élite) por el río entre Wheeler's Grange y Rog'Mar.",
+          "tipp": "No matéis a Ombassa sin querer en la primera invocación: según Icy Veins, después ya no podréis llegar a él por vuestra cuenta.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Las tres mascotas (según Icy Veins)",
+              "kopf": [
+                "Nombre",
+                "Familia",
+                "Nivel",
+                "Ubicación (aprox.)",
+                "Particularidad"
+              ],
+              "zeilen": [
+                [
+                  "Ombassa",
+                  "Felino",
+                  "41 élite",
+                  "59,6 / 53,6",
+                  "Solo con «Tallstrider Call» en «King of the Wild Plains»; Carrerilla, ataques rápidos (1,6 s)"
+                ],
+                [
+                  "Trapclaw",
+                  "Cangrejo",
+                  "42",
+                  "82,4 / 53,5 (bajo el agua)",
+                  "Patrulla, reaparición lenta; competencia por «WANTED: Trapclaw»"
+                ],
+                [
+                  "Ghostmaw",
+                  "Crocolisco",
+                  "42 élite",
+                  "51,3 / 75,3 a 63,5 / 36,5",
+                  "Patrulla el río; Desmembrar y Mordedura; misión «WANTED: Ghostmaw»"
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Классы",
+          "titel": "Охотники: три редких питомца в Riverglades – Ombassa, Trapclaw и Ghostmaw",
+          "text": "По данным Icy Veins (по сообщениям игроков, не заявление Blizzard), в новой зоне Riverglades охотников ждут три редких питомца. Ombassa (кошка, 41 уровень, элита) появляется только во время задания «King of the Wild Plains», и его нужно приручить до сдачи задания. Trapclaw (краб, 42 уровень) патрулирует под водой, а Ghostmaw (кроколиск, 42 уровень, элита) – по реке между Wheeler's Grange и Rog'Mar.",
+          "tipp": "Не убейте Ombassa случайно при первом призыве – по данным Icy Veins, потом в одиночку до него уже не добраться.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Три питомца (по данным Icy Veins)",
+              "kopf": [
+                "Имя",
+                "Семейство",
+                "Уровень",
+                "Место (прибл.)",
+                "Особенность"
+              ],
+              "zeilen": [
+                [
+                  "Ombassa",
+                  "Кошка",
+                  "41 элита",
+                  "59,6 / 53,6",
+                  "Только через «Tallstrider Call» в «King of the Wild Plains»; Рывок, быстрые атаки (1,6 сек.)"
+                ],
+                [
+                  "Trapclaw",
+                  "Краб",
+                  "42",
+                  "82,4 / 53,5 (под водой)",
+                  "Патрулирует, долгий респаун; конкуренция из-за «WANTED: Trapclaw»"
+                ],
+                [
+                  "Ghostmaw",
+                  "Кроколиск",
+                  "42 элита",
+                  "51,3 / 75,3 – 63,5 / 36,5",
+                  "Патрулирует реку; Расчленение и Укус; задание «WANTED: Ghostmaw»"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-11-27-celebration-pass",
       "datum": "2026-11-27",
       "kat": "System",
-      "top": true,
       "titel": "WoW Celebration Pass: Ein Jahr Spielzeit günstiger – Angebot läuft bis 7. Dezember",
       "text": "Zum Start von WoW Forever bietet Blizzard laut Icy Veins den „WoW Celebration Pass“ an: 365 Tage Spielzeit für 99 € bzw. 120 US-Dollar, laut Icy Veins mindestens 30 Dollar günstiger als ein normales Jahresabo. Die Spielzeit gilt für ganz WoW, also auch für WoW Forever und Classic, und lässt sich an ein laufendes Abo anhängen. Das Angebot gilt nur bis zum 7. Dezember 2026.",
       "tipp": "Wollt ihr sowieso länger bleiben, rechnet kurz nach – das Jahresangebot lohnt sich nur bis zum 7. Dezember.",
