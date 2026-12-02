@@ -1,12 +1,543 @@
 {
-  "stand": "2026-12-01",
+  "stand": "2026-12-02",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-02-hotfixes-1-dezember",
+      "datum": "2026-12-02",
+      "kat": "Patch",
+      "top": true,
+      "titel": "Hotfixes vom 1. Dezember: Mehr Leben durch Ausdauer – dafür schlagen Gegner härter zu",
+      "text": "Blizzard hat mit den Hotfixes vom 1. Dezember das Leben aller Spieler deutlich angehoben: Jeder Punkt Ausdauer über 20 gibt jetzt 15 statt 10 Leben, Essen, Verbände und Heiltränke heilen 25 % mehr. Als Ausgleich verursachen Gegner in der offenen Welt 20 % und in Dungeons ab Stufe 50 10 % mehr Schaden. Laut Kaivax ist das Teil eines größeren Plans gegen zu schnelle Tode durch Burst-Schaden im PvP – weitere PvP-Anpassungen sollen folgen.",
+      "tipp": "Nehmt beim Questen wieder etwas mehr Essen und Trinken mit – Gegner treffen jetzt spürbar härter, eure Pausen heilen dafür aber auch schneller.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Die großen Zahlen",
+          "kopf": [
+            "Was",
+            "Änderung"
+          ],
+          "zeilen": [
+            [
+              "Ausdauer",
+              "Ab 20 Ausdauer gibt jeder Punkt 15 statt 10 Leben"
+            ],
+            [
+              "Essen, Verbände, Heiltränke",
+              "Heilen 25 % mehr"
+            ],
+            [
+              "Getränke",
+              "Geben 25 % mehr Mana"
+            ],
+            [
+              "Gegner in der offenen Welt",
+              "Verursachen 20 % mehr Schaden"
+            ],
+            [
+              "Gegner in Dungeons ab Stufe 50",
+              "Verursachen 10 % mehr Schaden (niedrigere Dungeons unverändert)"
+            ]
+          ]
+        },
+        {
+          "typ": "text",
+          "titel": "Was das für euch bedeutet",
+          "text": "Laut Blizzard hat ein typischer Charakter beim Leveln dadurch etwa 25 % mehr Leben, Stufe-60-Charaktere mit Dungeon- oder Ehrenausrüstung rund 35 %. Die Änderungen gelten auch im PvP."
+        },
+        {
+          "typ": "liste",
+          "titel": "Weitere Korrekturen (Auswahl)",
+          "punkte": [
+            "Magier: Eisige Finger würfelt bei Blizzard pro Welle statt pro getroffenem Ziel; Frostfeuerblitz profitiert nicht mehr doppelt von Arkanschlag-Stapeln; Frigid Power ist jetzt Magie und kann gebannt werden.",
+            "Priester: Schattenfokus erhöht jetzt auch die Trefferchance von Manabrand; Seelenstein und Geist der Erlösung funktionieren wieder richtig zusammen.",
+            "Schamane: Totem des Windzorns gibt seinen Angriffskraft-Bonus wieder.",
+            "Untote: Berührung des Grabes löst nicht mehr bei Zielen aus, die von brechbarer Kontrolle oder Wurzeln (z. B. Frostnova) gehalten werden.",
+            "Dungeons: In Düsterbruch, Scholomance und Stratholme erscheinen mehrere Bosse nach einem Reset wieder richtig; in Stratholme geht die Beute von Jarien und Sothos jetzt an die ganze Gruppe.",
+            "Gegenstände: Don Rodrigos Band ist nicht mehr klassenbeschränkt, kann aber nicht zusammen mit Don Julios Band getragen werden."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard-Forum (Kaivax) – WoW: Forever Hotfixes, 1. Dezember 2026",
+          "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/639885"
+        },
+        {
+          "name": "Blizzard-Forum US – WoW: Forever Hotfixes, 1. Dezember 2026 (Kaivax)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040/17"
+        },
+        {
+          "name": "Wowhead – More Health from Stamina & More Powerful Food",
+          "url": "https://www.wowhead.com/forever/news/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for-384039"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Hotfixes of December 1: More health from Stamina – but enemies hit harder",
+          "text": "With the December 1 hotfixes, Blizzard significantly raised the health of all players: every point of Stamina above 20 now grants 15 health instead of 10, and food, bandages and healing potions heal 25% more. To compensate, enemies in the open world deal 20% more damage and enemies in dungeons level 50 and up deal 10% more. According to Kaivax, this is part of a larger plan against overly fast deaths from burst damage in PvP – more PvP adjustments are coming.",
+          "tipp": "Carry a bit more food and water while questing – enemies now hit noticeably harder, but your breaks also heal you faster.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "The big numbers",
+              "kopf": [
+                "What",
+                "Change"
+              ],
+              "zeilen": [
+                [
+                  "Stamina",
+                  "Above 20 Stamina, each point grants 15 health instead of 10"
+                ],
+                [
+                  "Food, bandages, healing potions",
+                  "Heal 25% more"
+                ],
+                [
+                  "Drinks",
+                  "Restore 25% more mana"
+                ],
+                [
+                  "Open-world enemies",
+                  "Deal 20% more damage"
+                ],
+                [
+                  "Enemies in dungeons level 50+",
+                  "Deal 10% more damage (lower dungeons unchanged)"
+                ]
+              ]
+            },
+            {
+              "typ": "text",
+              "titel": "What this means for you",
+              "text": "According to Blizzard, a typical character gains about 25% more health while leveling, and level 60 characters in dungeon or honor gear about 35%. The changes also apply in PvP."
+            },
+            {
+              "typ": "liste",
+              "titel": "Other fixes (selection)",
+              "punkte": [
+                "Mage: Fingers of Frost now rolls per Blizzard wave instead of per target hit; Frostfire Bolt no longer benefits twice from Arcane Blast stacks; Frigid Power is now Magic and can be dispelled.",
+                "Priest: Shadow Focus now also increases the hit chance of Mana Burn; Soulstone and Spirit of Redemption work together correctly again.",
+                "Shaman: Windfury Totem grants its attack power bonus again.",
+                "Undead: Touch of the Grave no longer triggers on targets held by breakable crowd control or roots (e.g. Frost Nova).",
+                "Dungeons: Several bosses in Dire Maul, Scholomance and Stratholme now respawn correctly after a reset; in Stratholme, loot from Jarien and Sothos now goes to the whole group.",
+                "Items: Don Rodrigo's Band is no longer class-restricted, but can't be worn together with Don Julio's Band."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Correctifs du 1er décembre : plus de vie grâce à l'Endurance – mais les ennemis frappent plus fort",
+          "text": "Avec les correctifs du 1er décembre, Blizzard a nettement augmenté la vie de tous les joueurs : chaque point d'Endurance au-delà de 20 donne désormais 15 points de vie au lieu de 10, et la nourriture, les bandages et les potions de soins soignent 25 % de plus. En contrepartie, les ennemis du monde extérieur infligent 20 % de dégâts en plus, et ceux des donjons de niveau 50 et plus 10 % de plus. Selon Kaivax, cela fait partie d'un plan plus large contre les morts trop rapides dues aux dégâts en rafale en JcJ – d'autres ajustements JcJ suivront.",
+          "tipp": "Emportez un peu plus de nourriture et de boisson en quête – les ennemis frappent nettement plus fort, mais vos pauses vous soignent aussi plus vite.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Les grands chiffres",
+              "kopf": [
+                "Quoi",
+                "Changement"
+              ],
+              "zeilen": [
+                [
+                  "Endurance",
+                  "Au-delà de 20 d'Endurance, chaque point donne 15 points de vie au lieu de 10"
+                ],
+                [
+                  "Nourriture, bandages, potions de soins",
+                  "Soignent 25 % de plus"
+                ],
+                [
+                  "Boissons",
+                  "Rendent 25 % de mana en plus"
+                ],
+                [
+                  "Ennemis du monde extérieur",
+                  "Infligent 20 % de dégâts en plus"
+                ],
+                [
+                  "Ennemis des donjons de niveau 50+",
+                  "Infligent 10 % de dégâts en plus (donjons inférieurs inchangés)"
+                ]
+              ]
+            },
+            {
+              "typ": "text",
+              "titel": "Ce que cela signifie pour vous",
+              "text": "Selon Blizzard, un personnage typique gagne environ 25 % de vie en plus pendant la montée en niveau, et les personnages de niveau 60 en équipement de donjon ou d'honneur environ 35 %. Les changements s'appliquent aussi en JcJ."
+            },
+            {
+              "typ": "liste",
+              "titel": "Autres corrections (sélection)",
+              "punkte": [
+                "Mage : Doigts de givre est désormais tiré par vague de Blizzard et non par cible touchée ; Éclair de givrefeu ne profite plus deux fois des cumuls de Déflagration des Arcanes ; Frigid Power est désormais de la magie et peut être dissipé.",
+                "Prêtre : Focalisation de l'ombre augmente désormais aussi les chances de toucher de Brûlure de mana ; Pierre d'âme et Esprit de rédemption fonctionnent de nouveau correctement ensemble.",
+                "Chaman : le Totem Furie-des-vents accorde de nouveau son bonus de puissance d'attaque.",
+                "Morts-vivants : Toucher de la tombe ne se déclenche plus sur les cibles retenues par un contrôle cassable ou un enracinement (p. ex. Nova de givre).",
+                "Donjons : plusieurs boss de Hache-Tripes, Scholomance et Stratholme réapparaissent correctement après une réinitialisation ; à Stratholme, le butin de Jarien et Sothos revient désormais à tout le groupe.",
+                "Objets : l'Anneau de Don Rodrigo n'est plus réservé à une classe, mais ne peut pas être porté avec l'Anneau de Don Julio."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Correcciones del 1 de diciembre: más salud por Aguante, pero los enemigos golpean más fuerte",
+          "text": "Con las correcciones del 1 de diciembre, Blizzard ha aumentado notablemente la salud de todos los jugadores: cada punto de Aguante por encima de 20 da ahora 15 de salud en lugar de 10, y la comida, las vendas y las pociones de sanación curan un 25 % más. A cambio, los enemigos del mundo abierto infligen un 20 % más de daño y los de mazmorras de nivel 50 o superior un 10 % más. Según Kaivax, forma parte de un plan más amplio contra las muertes demasiado rápidas por daño de ráfaga en JcJ; llegarán más ajustes de JcJ.",
+          "tipp": "Llevad algo más de comida y bebida al hacer misiones: los enemigos pegan bastante más fuerte, pero las pausas también os curan más rápido.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Las cifras clave",
+              "kopf": [
+                "Qué",
+                "Cambio"
+              ],
+              "zeilen": [
+                [
+                  "Aguante",
+                  "Por encima de 20 de Aguante, cada punto da 15 de salud en lugar de 10"
+                ],
+                [
+                  "Comida, vendas, pociones de sanación",
+                  "Curan un 25 % más"
+                ],
+                [
+                  "Bebidas",
+                  "Restauran un 25 % más de maná"
+                ],
+                [
+                  "Enemigos del mundo abierto",
+                  "Infligen un 20 % más de daño"
+                ],
+                [
+                  "Enemigos en mazmorras de nivel 50+",
+                  "Infligen un 10 % más de daño (mazmorras inferiores sin cambios)"
+                ]
+              ]
+            },
+            {
+              "typ": "text",
+              "titel": "Qué significa para ti",
+              "text": "Según Blizzard, un personaje típico tiene alrededor de un 25 % más de salud mientras sube de nivel, y los personajes de nivel 60 con equipo de mazmorra o de honor alrededor de un 35 %. Los cambios también se aplican en JcJ."
+            },
+            {
+              "typ": "liste",
+              "titel": "Otras correcciones (selección)",
+              "punkte": [
+                "Mago: Dedos de Escarcha ahora se tira por oleada de Ventisca en lugar de por objetivo alcanzado; Descarga de Fuego de Escarcha ya no se beneficia dos veces de las acumulaciones de Explosión Arcana; Frigid Power ahora es Magia y se puede disipar.",
+                "Sacerdote: Enfoque de las Sombras ahora también aumenta la probabilidad de golpe de Quemadura de maná; Piedra de alma y Espíritu de redención vuelven a funcionar bien juntos.",
+                "Chamán: Tótem Viento Furioso vuelve a otorgar su bonificación de poder de ataque.",
+                "No-muertos: Toque de la tumba ya no se activa en objetivos retenidos por control rompible o raíces (p. ej., Nova de Escarcha).",
+                "Mazmorras: varios jefes de La Masacre, Scholomance y Stratholme reaparecen correctamente tras un reinicio; en Stratholme, el botín de Jarien y Sothos ahora va a todo el grupo.",
+                "Objetos: el Anillo de Don Rodrigo ya no está restringido por clase, pero no se puede llevar junto al Anillo de Don Julio."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Исправления от 1 декабря: больше здоровья от выносливости – но противники бьют сильнее",
+          "text": "Исправлениями от 1 декабря Blizzard заметно повысила здоровье всех игроков: каждая единица выносливости сверх 20 теперь дает 15 здоровья вместо 10, а еда, бинты и лечебные зелья лечат на 25% больше. В качестве компенсации противники в открытом мире наносят на 20% больше урона, а в подземельях от 50 уровня – на 10% больше. По словам Kaivax, это часть более широкого плана против слишком быстрых смертей от взрывного урона в PvP – последуют и другие PvP-правки.",
+          "tipp": "Берите с собой в квесты чуть больше еды и питья – противники теперь бьют заметно сильнее, зато передышки лечат быстрее.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Главные цифры",
+              "kopf": [
+                "Что",
+                "Изменение"
+              ],
+              "zeilen": [
+                [
+                  "Выносливость",
+                  "Сверх 20 выносливости каждая единица дает 15 здоровья вместо 10"
+                ],
+                [
+                  "Еда, бинты, лечебные зелья",
+                  "Лечат на 25% больше"
+                ],
+                [
+                  "Напитки",
+                  "Восполняют на 25% больше маны"
+                ],
+                [
+                  "Противники в открытом мире",
+                  "Наносят на 20% больше урона"
+                ],
+                [
+                  "Противники в подземельях 50+ уровня",
+                  "Наносят на 10% больше урона (низкоуровневые подземелья без изменений)"
+                ]
+              ]
+            },
+            {
+              "typ": "text",
+              "titel": "Что это значит для вас",
+              "text": "По данным Blizzard, у типичного персонажа при прокачке становится примерно на 25% больше здоровья, а у персонажей 60 уровня в экипировке из подземелий или за честь – примерно на 35%. Изменения действуют и в PvP."
+            },
+            {
+              "typ": "liste",
+              "titel": "Другие исправления (выборка)",
+              "punkte": [
+                "Маг: Ледяные пальцы теперь срабатывают за волну Снежной бури, а не за каждую пораженную цель; Стрела ледяного огня больше не получает двойную выгоду от зарядов Чародейской вспышки; Frigid Power теперь считается магией и может быть рассеяна.",
+                "Жрец: Средоточие тьмы теперь также повышает вероятность попадания Сожжения маны; Камень души и Дух воздаяния снова корректно работают вместе.",
+                "Шаман: Тотем неистовства ветра снова дает свой бонус к силе атаки.",
+                "Нежить: Прикосновение могилы больше не срабатывает на целях под прерываемым контролем или обездвиживанием (например, Кольцо льда).",
+                "Подземелья: несколько боссов в Забытом Городе, Некроситете и Стратхольме снова корректно появляются после сброса; в Стратхольме добыча Джариена и Сотоса теперь достается всей группе.",
+                "Предметы: Кольцо Дона Родриго больше не ограничено классом, но его нельзя носить вместе с Кольцом Дона Хулио."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-02-raid-vorschau-barrow-deeps",
+      "datum": "2026-12-02",
+      "kat": "Raids",
+      "titel": "Raid-Vorschau: Barrow Deeps versteckt drei Bosse hinter Ruf – Onyxia kommt unverändert",
+      "text": "Eine Woche vor dem Raid-Start am 9. Dezember hat Blizzard im Video „Forever’s First Raids“ die drei ersten Raids vorgestellt. Im 10-Spieler-Raid Barrow Deeps gibt es acht Bosse: Die ersten fünf lassen je ein Bruchstück der Brosche der Wächter fallen, und erst mit genug Ruf bei den Wächtern lässt sie sich wiederherstellen und öffnet die Tür zu den letzten drei Bossen. Onyxias Hort kehrt laut Blizzard so zurück, „wie man ihn in Erinnerung hat“.",
+      "tipp": "Wenn ihr am 9. Dezember mitraiden wollt, nutzt die letzte Woche für Stufe 60 und Dungeon-Ausrüstung – und haltet nach dem Ruf bei den Wächtern Ausschau, sobald er verfügbar ist.",
+      "video": {
+        "youtube": "SiSLScfbQmQ",
+        "kanal": "World of Warcraft",
+        "titel": "Forever's First Raids | World of Warcraft: Forever"
+      },
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Die drei Raids ab 9. Dezember",
+          "kopf": [
+            "Raid",
+            "Spieler",
+            "Das Wichtigste"
+          ],
+          "zeilen": [
+            [
+              "Barrow Deeps",
+              "10",
+              "8 Bosse in einem alten Nachtelfen-Gefängnis; die letzten 3 erst nach Wiederherstellen der Brosche der Wächter"
+            ],
+            [
+              "Hyjalgipfel",
+              "20",
+              "Neuer Raid um den Wilden König, der die Unsterblichkeit zurückfordert"
+            ],
+            [
+              "Onyxias Hort",
+              "40",
+              "Kehrt laut Blizzard unverändert zurück"
+            ]
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Noch offen",
+          "punkte": [
+            "Wie viel Ruf bei den Wächtern für die Brosche nötig ist, hat Blizzard noch nicht gesagt.",
+            "Was hinter der versiegelten Tür wartet, verrät Blizzard nicht – das sollen Spieler selbst entdecken."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "YouTube (World of Warcraft) – Forever's First Raids",
+          "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ"
+        },
+        {
+          "name": "Wowhead – No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser",
+          "url": "https://www.wowhead.com/forever/news/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser-384036"
+        },
+        {
+          "name": "Output Lag – Barrow Deeps hides its last three bosses behind a Watchers reputation grind",
+          "url": "https://outputlag.com/news/wow-forevers-barrow-deeps-hides-its-last-three-bosses-behind-a-watchers-reputation-grind-and-onyxia-returns-unchanged/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Raid preview: Barrow Deeps hides three bosses behind reputation – Onyxia returns unchanged",
+          "text": "One week before raids open on December 9, Blizzard presented the first three raids in the video “Forever’s First Raids”. The 10-player raid Barrow Deeps has eight bosses: the first five each drop a fragment of the Brooch of the Wardens, and only with enough reputation with the Watchers can it be restored to open the door to the last three bosses. According to Blizzard, Onyxia's Lair returns “as you remember”.",
+          "tipp": "If you want to raid on December 9, use the last week to reach level 60 and get dungeon gear – and keep an eye out for Watchers reputation as soon as it's available.",
+          "video_titel": "Forever's First Raids | World of Warcraft: Forever",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "The three raids from December 9",
+              "kopf": [
+                "Raid",
+                "Players",
+                "Key facts"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "10",
+                  "8 bosses in an ancient night elf prison; the last 3 only after restoring the Brooch of the Wardens"
+                ],
+                [
+                  "Hyjal Summit",
+                  "20",
+                  "New raid about the Wild King, who wants immortality back"
+                ],
+                [
+                  "Onyxia's Lair",
+                  "40",
+                  "Returns unchanged, according to Blizzard"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Still open",
+              "punkte": [
+                "Blizzard hasn't said how much Watchers reputation the brooch requires.",
+                "Blizzard isn't revealing what waits behind the sealed door – players are meant to discover it themselves."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Aperçu des raids : Barrow Deeps cache trois boss derrière la réputation – Onyxia revient inchangée",
+          "text": "Une semaine avant l'ouverture des raids le 9 décembre, Blizzard a présenté les trois premiers raids dans la vidéo « Forever’s First Raids ». Le raid à 10 joueurs Barrow Deeps compte huit boss : les cinq premiers laissent chacun tomber un fragment de la Broche des Gardiens, et ce n'est qu'avec assez de réputation auprès des Guetteurs qu'elle peut être restaurée pour ouvrir la porte des trois derniers boss. Selon Blizzard, le repaire d'Onyxia revient « tel que vous vous en souvenez ».",
+          "tipp": "Si vous voulez raider le 9 décembre, profitez de la dernière semaine pour atteindre le niveau 60 et vous équiper en donjon – et surveillez la réputation auprès des Guetteurs dès qu'elle sera disponible.",
+          "video_titel": "Les premiers raids de Forever | World of Warcraft: Forever",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Les trois raids à partir du 9 décembre",
+              "kopf": [
+                "Raid",
+                "Joueurs",
+                "L'essentiel"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "10",
+                  "8 boss dans une ancienne prison elfe de la nuit ; les 3 derniers seulement après avoir restauré la Broche des Gardiens"
+                ],
+                [
+                  "Sommet d'Hyjal",
+                  "20",
+                  "Nouveau raid autour du Roi sauvage, qui réclame l'immortalité"
+                ],
+                [
+                  "Repaire d'Onyxia",
+                  "40",
+                  "Revient inchangé, selon Blizzard"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Encore inconnu",
+              "punkte": [
+                "Blizzard n'a pas encore dit combien de réputation auprès des Guetteurs la broche exige.",
+                "Blizzard ne révèle pas ce qui attend derrière la porte scellée – les joueurs doivent le découvrir eux-mêmes."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Avance de bandas: Barrow Deeps oculta tres jefes tras la reputación; Onyxia vuelve sin cambios",
+          "text": "Una semana antes de que abran las bandas el 9 de diciembre, Blizzard presentó las tres primeras en el vídeo «Forever’s First Raids». La banda de 10 jugadores Barrow Deeps tiene ocho jefes: los cinco primeros sueltan cada uno un fragmento del Broche de los Guardianes, y solo con suficiente reputación con los Vigías se puede restaurar para abrir la puerta a los tres últimos jefes. Según Blizzard, la Guarida de Onyxia vuelve «tal y como la recuerdas».",
+          "tipp": "Si queréis ir de banda el 9 de diciembre, aprovechad la última semana para llegar al nivel 60 y conseguir equipo de mazmorra, y estad atentos a la reputación con los Vigías en cuanto esté disponible.",
+          "video_titel": "Las primeras bandas de Forever | World of Warcraft: Forever",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Las tres bandas desde el 9 de diciembre",
+              "kopf": [
+                "Banda",
+                "Jugadores",
+                "Lo más importante"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "10",
+                  "8 jefes en una antigua prisión elfa de la noche; los 3 últimos solo tras restaurar el Broche de los Guardianes"
+                ],
+                [
+                  "Cima Hyjal",
+                  "20",
+                  "Nueva banda en torno al Rey Salvaje, que reclama la inmortalidad"
+                ],
+                [
+                  "Guarida de Onyxia",
+                  "40",
+                  "Vuelve sin cambios, según Blizzard"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Aún sin confirmar",
+              "punkte": [
+                "Blizzard aún no ha dicho cuánta reputación con los Vigías hace falta para el broche.",
+                "Blizzard no revela qué espera tras la puerta sellada: los jugadores deben descubrirlo por sí mismos."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Обзор рейдов: Barrow Deeps прячет трех боссов за репутацией – Ониксия возвращается без изменений",
+          "text": "За неделю до открытия рейдов 9 декабря Blizzard представила первые три рейда в видео «Forever’s First Raids». В рейде на 10 игроков Barrow Deeps восемь боссов: первые пять оставляют по фрагменту Броши Стражей, и только с достаточной репутацией у Дозорных ее можно восстановить и открыть дверь к последним трем боссам. По словам Blizzard, Логово Ониксии возвращается «таким, каким вы его помните».",
+          "tipp": "Если хотите рейдить 9 декабря, используйте последнюю неделю, чтобы дойти до 60 уровня и собрать экипировку из подземелий, – и следите за репутацией у Дозорных, как только она станет доступна.",
+          "video_titel": "Первые рейды Forever | World of Warcraft: Forever",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Три рейда с 9 декабря",
+              "kopf": [
+                "Рейд",
+                "Игроков",
+                "Главное"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "10",
+                  "8 боссов в древней тюрьме ночных эльфов; последние 3 – только после восстановления Броши Стражей"
+                ],
+                [
+                  "Вершина Хиджала",
+                  "20",
+                  "Новый рейд о Диком Короле, который требует вернуть бессмертие"
+                ],
+                [
+                  "Логово Ониксии",
+                  "40",
+                  "Возвращается без изменений, по словам Blizzard"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Пока неизвестно",
+              "punkte": [
+                "Blizzard пока не сообщила, сколько репутации у Дозорных нужно для броши.",
+                "Blizzard не раскрывает, что ждет за запечатанной дверью, – игроки должны узнать это сами."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-11-30-duesterbruch-tribut-truhe",
       "datum": "2026-11-30",
       "kat": "Dungeons",
-      "top": true,
       "titel": "Tributlauf in Düsterbruch: Fehler kosten jetzt blaue Gegenstände aus der Truhe",
       "text": "Laut Wowhead (noch nicht von Blizzard bestätigt) enthält die Tribut-Truhe in Düsterbruch Nord jetzt bis zu 3 blaue Gegenstände – für jede „Strafe“ im Lauf fällt einer weg, vermutlich bis auf mindestens 1. Als Strafen gelten laut den Tests das Zurücksetzen einer Wache, des Captains oder des Königs sowie ein Captain Kromcrush, der beim Spawnen der Truhe noch auf seinem Posten steht.",
       "tipp": "Sprecht Captain Kromcrush nach dem Tod von König Gordok an, bevor die Truhe erscheint – laut Wowhead-Tests rettet das einen blauen Gegenstand.",
@@ -9109,98 +9640,6 @@
           "titel": "Меньше бонусного опыта за задания подземелий, больше опыта за их монстров",
           "text": "В бете Blizzard вдвое уменьшила бонус к опыту за задания подземелий и взамен примерно на 20 % повысила опыт за врагов в подземельях. Останется ли так на старте, не подтверждено.",
           "tipp": "Подземелья по-прежнему выгодны — особенно если проходить их целиком, а не просто брать задания.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-darkspear-islands",
-      "datum": "2026-11-02",
-      "kat": "System",
-      "titel": "Neues Schlachtfeld: Darkspear Islands",
-      "text": "Forever bringt ein neues Schlachtfeld für 15 gegen 15 Spieler mit.",
-      "tipp": "Sobald es Erfahrungen gibt, ergänzen wir hier Karte und Taktik.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "GamerFuzion – Launch Guide",
-          "url": "https://www.gamerfuzion.com/world-of-warcraft-forever-launch-times-classic-vs-enhanced-preset-rulesets-hardcore/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "New battleground: Darkspear Islands",
-          "text": "Forever brings a new battleground for 15 versus 15 players.",
-          "tipp": "As soon as there is experience with it, we'll add the map and tactics here.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Nouveau champ de bataille : Darkspear Islands",
-          "text": "Forever apporte un nouveau champ de bataille en 15 contre 15.",
-          "tipp": "Dès qu'on aura de l'expérience, on ajoutera ici la carte et les tactiques.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Nuevo campo de batalla: Darkspear Islands",
-          "text": "Forever incluye un nuevo campo de batalla para 15 contra 15 jugadores.",
-          "tipp": "En cuanto haya experiencias, añadiremos aquí el mapa y la táctica.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Новое поле боя: Darkspear Islands",
-          "text": "В Forever появится новое поле боя для 15 на 15 игроков.",
-          "tipp": "Как только появится опыт игры, мы добавим сюда карту и тактику.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-skyborne",
-      "datum": "2026-11-02",
-      "kat": "System",
-      "titel": "Neue Rasse Skyborne startet auf Zephras",
-      "text": "Die neue Rasse Skyborne beginnt auf der Insel Zephras und levelt dort von Stufe 1 bis 12.",
-      "tipp": "Wohin es danach geht, ist noch offen – wir berichten, sobald es feststeht.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "GamerFuzion – Launch Guide",
-          "url": "https://www.gamerfuzion.com/world-of-warcraft-forever-launch-times-classic-vs-enhanced-preset-rulesets-hardcore/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "New race Skyborne starts on Zephras",
-          "text": "The new race Skyborne begins on the island of Zephras and levels there from 1 to 12.",
-          "tipp": "Where it goes after that is still open – we'll report as soon as it's known.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "La nouvelle race Skyborne débute à Zephras",
-          "text": "La nouvelle race Skyborne commence sur l'île de Zephras et y level du niveau 1 au 12.",
-          "tipp": "On ne sait pas encore où ils iront ensuite : on vous tiendra au courant dès que ce sera décidé.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "La nueva raza, los Skyborne, empieza en Zephras",
-          "text": "La nueva raza, los Skyborne, comienza en la isla de Zephras y sube allí del nivel 1 al 12.",
-          "tipp": "Adónde se va después aún no está claro; os lo contaremos en cuanto se sepa.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Новая раса Skyborne стартует на Zephras",
-          "text": "Новая раса Skyborne начинает на острове Zephras и качается там с 1-го по 12-й уровень.",
-          "tipp": "Куда отправляться дальше, пока неясно — расскажем, как только это станет известно.",
           "inhalt": []
         }
       }
