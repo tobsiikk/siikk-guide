@@ -1,12 +1,219 @@
 {
-  "stand": "2026-12-02",
+  "stand": "2026-12-03",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-03-ptr-im-launcher",
+      "datum": "2026-12-03",
+      "kat": "System",
+      "top": true,
+      "titel": "WoW Forever PTR taucht im Battle.net-Launcher auf – Vorschau aufs nächste Update rückt näher",
+      "text": "Laut Wowhead lässt sich im Battle.net-Launcher jetzt ein „WoW: Forever PTR“ auswählen, der alte Beta-Eintrag ist verschwunden. Die Testserver selbst sind aber noch nicht auf den nächsten Stand gebracht, testen kann man also noch nichts. Eine offizielle Ankündigung von Blizzard dazu gibt es bisher nicht.",
+      "tipp": "Wer den PTR ausprobieren will, kann ihn im Launcher schon installieren – lohnen wird es sich aber erst, wenn Blizzard die Testserver aktualisiert.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Was laut Wowhead bekannt ist (nicht von Blizzard bestätigt)",
+          "punkte": [
+            "Der PTR-Eintrag ist im Launcher und im Katalog sichtbar, der Forever-Beta-Eintrag wurde entfernt.",
+            "Laut einem Interview mit MrGM soll der PTR vor allem der allgemeinen Stabilität dienen – Raids werden dort wahrscheinlich nicht getestet.",
+            "Einzelne Questreihen könnten auf dem PTR ausgeblendet werden, um Überraschungen nicht zu verraten.",
+            "Laut Roadmap kommen große Updates etwa alle vier Monate, das nächste ist für Frühjahr 2027 geplant."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead – WoW: Forever PTR Added to Battle.Net Launcher",
+          "url": "https://www.wowhead.com/forever/news/wow-forever-ptr-added-to-battle-net-launcher-384019"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "System",
+          "titel": "WoW Forever PTR shows up in the Battle.net launcher – a preview of the next update is getting closer",
+          "text": "According to Wowhead, a “WoW: Forever PTR” can now be selected in the Battle.net launcher, and the old Beta entry is gone. The test servers themselves haven't been updated yet, so there's nothing to test so far. Blizzard hasn't officially announced it yet.",
+          "tipp": "If you want to try the PTR, you can already install it from the launcher – but it'll only be worth it once Blizzard updates the test servers.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "What is known according to Wowhead (not confirmed by Blizzard)",
+              "punkte": [
+                "The PTR entry is visible in the launcher and the catalog, and the Forever Beta entry has been removed.",
+                "According to an interview with MrGM, the PTR is mainly meant for general stability – raids will most likely not be tested there.",
+                "Some questlines might be hidden on the PTR to avoid spoiling surprises.",
+                "According to the roadmap, major updates arrive roughly every four months, with the next one planned for spring 2027."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Système",
+          "titel": "Le PTR de WoW Forever apparaît dans le launcher Battle.net – un aperçu de la prochaine mise à jour approche",
+          "text": "Selon Wowhead, un « WoW: Forever PTR » peut désormais être sélectionné dans le launcher Battle.net, et l'ancienne entrée Bêta a disparu. Les serveurs de test n'ont cependant pas encore été mis à jour, il n'y a donc rien à tester pour l'instant. Blizzard ne l'a pas encore annoncé officiellement.",
+          "tipp": "Si vous voulez essayer le PTR, vous pouvez déjà l'installer depuis le launcher – mais cela ne vaudra le coup qu'une fois les serveurs de test mis à jour par Blizzard.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Ce que l'on sait selon Wowhead (non confirmé par Blizzard)",
+              "punkte": [
+                "L'entrée PTR est visible dans le launcher et le catalogue, l'entrée Forever Bêta a été retirée.",
+                "Selon une interview avec MrGM, le PTR doit surtout servir à la stabilité générale – les raids n'y seront probablement pas testés.",
+                "Certaines chaînes de quêtes pourraient être masquées sur le PTR pour ne pas gâcher les surprises.",
+                "Selon la feuille de route, les grosses mises à jour arrivent environ tous les quatre mois, la prochaine étant prévue pour le printemps 2027."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Sistema",
+          "titel": "El PTR de WoW Forever aparece en el launcher de Battle.net: se acerca un adelanto de la próxima actualización",
+          "text": "Según Wowhead, ya se puede seleccionar un «WoW: Forever PTR» en el launcher de Battle.net, y la antigua entrada de la Beta ha desaparecido. Sin embargo, los servidores de prueba aún no se han actualizado, así que por ahora no hay nada que probar. Blizzard todavía no lo ha anunciado oficialmente.",
+          "tipp": "Si queréis probar el PTR, ya podéis instalarlo desde el launcher, aunque solo merecerá la pena cuando Blizzard actualice los servidores de prueba.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Lo que se sabe según Wowhead (no confirmado por Blizzard)",
+              "punkte": [
+                "La entrada del PTR aparece en el launcher y en el catálogo, y la entrada de la Beta de Forever se ha eliminado.",
+                "Según una entrevista con MrGM, el PTR servirá sobre todo para la estabilidad general; probablemente no se probarán bandas en él.",
+                "Algunas cadenas de misiones podrían ocultarse en el PTR para no destripar sorpresas.",
+                "Según la hoja de ruta, las grandes actualizaciones llegan aproximadamente cada cuatro meses, y la próxima está prevista para la primavera de 2027."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Система",
+          "titel": "PTR WoW Forever появился в лаунчере Battle.net – превью следующего обновления уже близко",
+          "text": "По данным Wowhead, в лаунчере Battle.net теперь можно выбрать «WoW: Forever PTR», а старая запись беты исчезла. Сами тестовые серверы пока не обновлены, так что тестировать ещё нечего. Официально Blizzard об этом пока не объявляла.",
+          "tipp": "Если хотите опробовать PTR, его уже можно установить через лаунчер – но смысл появится только после того, как Blizzard обновит тестовые серверы.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Что известно по данным Wowhead (не подтверждено Blizzard)",
+              "punkte": [
+                "Запись PTR видна в лаунчере и каталоге, запись Forever Beta удалена.",
+                "По словам из интервью с MrGM, PTR нужен прежде всего для общей стабильности – рейды там, скорее всего, тестировать не будут.",
+                "Некоторые цепочки заданий на PTR могут быть скрыты, чтобы не раскрывать сюрпризы.",
+                "Согласно дорожной карте, крупные обновления выходят примерно раз в четыре месяца, следующее запланировано на весну 2027 года."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-03-reagent-economy-bug",
+      "datum": "2026-12-03",
+      "kat": "Bugs",
+      "titel": "Fehler beim Legacy-Talent Reagent Economy: Es schaltet sich nach dem Tod ab",
+      "text": "Laut Wowhead (noch nicht von Blizzard bestätigt) deaktiviert sich das Legacy-Talent Reagent Economy, sobald der Charakter stirbt. Im Beispiel von Wowhead ließ sich danach Rebirth (Druide) nicht mehr wirken, weil das Reagenz fehlte. Ausloggen und wieder Einloggen schaltet das Talent wieder ein.",
+      "tipp": "Nutzt ihr Reagent Economy für Zauber mit Reagenzien, loggt nach einem Tod bzw. Wipe kurz aus und wieder ein, bevor ihr es wieder braucht.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Das Wichtigste (laut Wowhead)",
+          "punkte": [
+            "Reagent Economy ist ein Legacy-Talent im Bereich Resourcefulness und braucht dort 10 Punkte, davon 2 in The Quick and the Dead.",
+            "Nach dem Tod ist das Talent laut Wowhead inaktiv – Zauber, die sonst ohne Reagenz gehen, verlangen wieder eins.",
+            "Lösung bis zu einem Fix: aus- und wieder einloggen; im Raid wäre das nach jedem Wipe nötig.",
+            "Spieler berichten in den Kommentaren unterschiedliche Erfahrungen bei anderen Klassen – das ist nicht überprüft.",
+            "Eine Stellungnahme oder ein Fix von Blizzard ist bisher nicht bekannt."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead – Bugged Reagent Economy Legacy Talent Stops Working After Death in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/news/bugged-reagent-economy-legacy-talent-stops-working-after-death-in-wow-forever-384014"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Bugs",
+          "titel": "Bug with the Legacy talent Reagent Economy: it switches off after death",
+          "text": "According to Wowhead (not yet confirmed by Blizzard), the Legacy talent Reagent Economy deactivates as soon as your character dies. In Wowhead's example, Rebirth (Druid) could no longer be cast afterwards because the reagent was missing. Logging out and back in turns the talent back on.",
+          "tipp": "If you rely on Reagent Economy for spells with reagents, log out and back in after a death or wipe before you need it again.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Key points (according to Wowhead)",
+              "punkte": [
+                "Reagent Economy is a Legacy talent in the Resourcefulness section and requires 10 points there, including 2 in The Quick and the Dead.",
+                "According to Wowhead, the talent is inactive after death – spells that normally work without a reagent require one again.",
+                "Workaround until a fix: log out and back in; in a raid that would be needed after every wipe.",
+                "Players report different experiences with other classes in the comments – this is unverified.",
+                "No statement or fix from Blizzard is known so far."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Bugs",
+          "titel": "Bug du talent Legacy Reagent Economy : il se désactive après la mort",
+          "text": "Selon Wowhead (pas encore confirmé par Blizzard), le talent Legacy Reagent Economy se désactive dès que votre personnage meurt. Dans l'exemple de Wowhead, Rebirth (Druide) ne pouvait plus être lancé ensuite faute de composant. Se déconnecter puis se reconnecter réactive le talent.",
+          "tipp": "Si vous comptez sur Reagent Economy pour des sorts à composants, déconnectez-vous puis reconnectez-vous après une mort ou un wipe avant d'en avoir besoin.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "L'essentiel (selon Wowhead)",
+              "punkte": [
+                "Reagent Economy est un talent Legacy de la section Resourcefulness et y demande 10 points, dont 2 dans The Quick and the Dead.",
+                "Selon Wowhead, le talent est inactif après la mort – les sorts qui fonctionnent normalement sans composant en réclament de nouveau un.",
+                "Solution en attendant un correctif : se déconnecter puis se reconnecter ; en raid, il faudrait le faire après chaque wipe.",
+                "Des joueurs rapportent dans les commentaires des expériences différentes avec d'autres classes – non vérifié.",
+                "Aucune déclaration ni correctif de Blizzard n'est connu pour l'instant."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Errores",
+          "titel": "Error en el talento Legacy Reagent Economy: se desactiva al morir",
+          "text": "Según Wowhead (aún no confirmado por Blizzard), el talento Legacy Reagent Economy se desactiva en cuanto el personaje muere. En el ejemplo de Wowhead, después ya no se podía lanzar Rebirth (Druida) porque faltaba el componente. Cerrar sesión y volver a entrar reactiva el talento.",
+          "tipp": "Si usáis Reagent Economy para hechizos con componentes, cerrad sesión y volved a entrar tras morir o tras un wipe antes de necesitarlo.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Lo más importante (según Wowhead)",
+              "punkte": [
+                "Reagent Economy es un talento Legacy de la sección Resourcefulness y requiere 10 puntos en ella, 2 de ellos en The Quick and the Dead.",
+                "Según Wowhead, el talento queda inactivo tras morir: los hechizos que normalmente no necesitan componente vuelven a pedirlo.",
+                "Solución hasta que haya un arreglo: cerrar sesión y volver a entrar; en banda habría que hacerlo después de cada wipe.",
+                "En los comentarios, jugadores de otras clases cuentan experiencias distintas; no está verificado.",
+                "Por ahora no se conoce ninguna declaración ni arreglo de Blizzard."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Ошибки",
+          "titel": "Ошибка Legacy-таланта Reagent Economy: он отключается после смерти",
+          "text": "По данным Wowhead (пока не подтверждено Blizzard), Legacy-талант Reagent Economy отключается, как только персонаж умирает. В примере Wowhead после этого нельзя было произнести Rebirth (друид), потому что не хватало реагента. Выход из игры и повторный вход снова включают талант.",
+          "tipp": "Если вы используете Reagent Economy для заклинаний с реагентами, после смерти или вайпа перезайдите в игру, прежде чем он снова понадобится.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Главное (по данным Wowhead)",
+              "punkte": [
+                "Reagent Economy – Legacy-талант в разделе Resourcefulness, требующий там 10 очков, из них 2 в The Quick and the Dead.",
+                "По данным Wowhead, после смерти талант неактивен – заклинания, которые обычно не требуют реагента, снова его требуют.",
+                "Обход до исправления: выйти из игры и зайти снова; в рейде это пришлось бы делать после каждого вайпа.",
+                "Игроки в комментариях сообщают о разном опыте с другими классами – это не проверено.",
+                "Заявлений или исправлений от Blizzard пока нет."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-02-hotfixes-1-dezember",
       "datum": "2026-12-02",
       "kat": "Patch",
-      "top": true,
       "titel": "Hotfixes vom 1. Dezember: Mehr Leben durch Ausdauer – dafür schlagen Gegner härter zu",
       "text": "Blizzard hat mit den Hotfixes vom 1. Dezember das Leben aller Spieler deutlich angehoben: Jeder Punkt Ausdauer über 20 gibt jetzt 15 statt 10 Leben, Essen, Verbände und Heiltränke heilen 25 % mehr. Als Ausgleich verursachen Gegner in der offenen Welt 20 % und in Dungeons ab Stufe 50 10 % mehr Schaden. Laut Kaivax ist das Teil eines größeren Plans gegen zu schnelle Tode durch Burst-Schaden im PvP – weitere PvP-Anpassungen sollen folgen.",
       "tipp": "Nehmt beim Questen wieder etwas mehr Essen und Trinken mit – Gegner treffen jetzt spürbar härter, eure Pausen heilen dafür aber auch schneller.",
@@ -9548,98 +9755,6 @@
           "titel": "Первые рейды — 9 декабря",
           "text": "Barrow Deeps (10 игроков), Hyjal Summit (20 игроков) и Логово Ониксии (40 игроков) откроются 9 декабря.",
           "tipp": "Больше пяти недель, чтобы спокойно докачаться до 60-го уровня — поводов для спешки нет.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-servertypen",
-      "datum": "2026-11-02",
-      "kat": "Start",
-      "titel": "Hardcore-Server kommen später",
-      "text": "Zum Start gibt es Normal, PvP, Rollenspiel und Rollenspiel-PvP. Hardcore folgt nach dem Start, ein Datum gibt es noch nicht.",
-      "tipp": "Wer Hardcore spielen will, kann bis dahin auf einem normalen Server die Klasse kennenlernen.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "GamerFuzion – Launch Guide",
-          "url": "https://www.gamerfuzion.com/world-of-warcraft-forever-launch-times-classic-vs-enhanced-preset-rulesets-hardcore/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Launch",
-          "titel": "Hardcore servers come later",
-          "text": "At launch there are Normal, PvP, Roleplay and Roleplay PvP. Hardcore follows after launch, there is no date yet.",
-          "tipp": "If you want to play Hardcore, you can get to know your class on a normal server until then.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Lancement",
-          "titel": "Les serveurs Hardcore arriveront plus tard",
-          "text": "Au lancement, il y aura Normal, JcJ, Jeu de rôle et Jeu de rôle JcJ. Le Hardcore suivra après le lancement, sans date pour l'instant.",
-          "tipp": "Si tu veux jouer Hardcore, tu peux d'ici là apprendre à connaître ta classe sur un serveur normal.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Lanzamiento",
-          "titel": "Los servidores Hardcore llegarán más tarde",
-          "text": "Al inicio habrá Normal, JcJ, Rol y Rol JcJ. Hardcore llegará después del lanzamiento, todavía sin fecha.",
-          "tipp": "Si quieres jugar Hardcore, mientras tanto puedes ir conociendo la clase en un servidor normal.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Запуск",
-          "titel": "Хардкорные серверы появятся позже",
-          "text": "На старте будут обычные, PvP, ролевые и ролевые PvP-серверы. Хардкор появится после запуска, даты пока нет.",
-          "tipp": "Если хотите играть в хардкоре, до тех пор можно освоить класс на обычном сервере.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-xp-dungeons",
-      "datum": "2026-11-02",
-      "kat": "System",
-      "titel": "Weniger Bonus-XP für Dungeonquests, mehr XP für Dungeon-Gegner",
-      "text": "In der Beta hat Blizzard den Erfahrungsbonus für Dungeonquests halbiert und dafür die XP von Gegnern in Dungeons um etwa 20 % erhöht. Ob es zum Start genau so bleibt, ist nicht bestätigt.",
-      "tipp": "Dungeons lohnen sich weiterhin – vor allem, wenn ihr sie komplett durchspielt statt nur die Quests abzuholen.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "Timesaver – XP-Änderungen in der Beta",
-          "url": "https://timesaver.gg/blog/wow-forever-leveling-explained-beta"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Less bonus XP for dungeon quests, more XP for dungeon enemies",
-          "text": "In the beta, Blizzard halved the experience bonus for dungeon quests and in return raised the XP from enemies in dungeons by about 20 %. Whether it stays exactly like that at launch is not confirmed.",
-          "tipp": "Dungeons are still worth it – especially if you clear them completely instead of just picking up the quests.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Moins d'XP bonus pour les quêtes de donjon, plus d'XP pour les ennemis de donjon",
-          "text": "Dans la bêta, Blizzard a réduit de moitié le bonus d'expérience des quêtes de donjon et augmenté en échange d'environ 20 % l'XP des ennemis en donjon. On ne sait pas si cela restera tel quel au lancement.",
-          "tipp": "Les donjons restent rentables, surtout si vous les finissez en entier plutôt que de seulement récupérer les quêtes.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Menos XP de bonificación por misiones de mazmorra, más XP por enemigos de mazmorra",
-          "text": "En la beta, Blizzard redujo a la mitad la bonificación de experiencia de las misiones de mazmorra y, a cambio, subió un 20 % aproximadamente la XP de los enemigos dentro de las mazmorras. No está confirmado que se mantenga así en el lanzamiento.",
-          "tipp": "Las mazmorras siguen mereciendo la pena, sobre todo si las completáis enteras en vez de limitaros a recoger las misiones.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Меньше бонусного опыта за задания подземелий, больше опыта за их монстров",
-          "text": "В бете Blizzard вдвое уменьшила бонус к опыту за задания подземелий и взамен примерно на 20 % повысила опыт за врагов в подземельях. Останется ли так на старте, не подтверждено.",
-          "tipp": "Подземелья по-прежнему выгодны — особенно если проходить их целиком, а не просто брать задания.",
           "inhalt": []
         }
       }
