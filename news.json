@@ -1,12 +1,667 @@
 {
-  "stand": "2026-12-03",
+  "stand": "2026-12-04",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-04-raid-start-und-reset",
+      "datum": "2026-12-04",
+      "kat": "Raids",
+      "top": true,
+      "titel": "Raid-Start steht fest: Bei uns geht es in der Nacht zum 10. Dezember um 0 Uhr los",
+      "text": "Blizzard hat die genaue Startzeit der ersten Raids genannt: Barrow Deeps, Hyjalgipfel und Onyxias Hort öffnen weltweit gleichzeitig am 9. Dezember um 15 Uhr PST – in Deutschland ist das Donnerstag, 10. Dezember, um 0 Uhr. In Europa werden alle Raids jeden Mittwoch um 5 Uhr zurückgesetzt. Für Onyxias Hort braucht jedes Raidmitglied das Drachenfeueramulett aus einer längeren Questreihe.",
+      "tipp": "Fangt die Questreihe für das Drachenfeueramulett jetzt schon an – sie führt durch mehrere Dungeons, und ohne Amulett kommt ihr nicht zu Onyxia.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Die drei Raids",
+          "kopf": [
+            "Raid",
+            "Spieler",
+            "Bosse",
+            "Wo"
+          ],
+          "zeilen": [
+            [
+              "Barrow Deeps",
+              "10",
+              "8",
+              "Eingänge am Berg Hyjal, in Winterquell und in Blackmaw Hold"
+            ],
+            [
+              "Hyjalgipfel",
+              "20",
+              "13",
+              "Auf dem Gipfel des Hyjal nahe Nordrassil"
+            ],
+            [
+              "Onyxias Hort",
+              "40",
+              "1 (drei Phasen)",
+              "Düstermarschen"
+            ]
+          ]
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Wöchentlicher Raid-Reset",
+          "kopf": [
+            "Region",
+            "Zeitpunkt"
+          ],
+          "zeilen": [
+            [
+              "Europa",
+              "Mittwoch, 5 Uhr (MEZ)"
+            ],
+            [
+              "Nord- und Lateinamerika",
+              "Dienstag, 7 Uhr PST"
+            ],
+            [
+              "Korea und Taiwan",
+              "Donnerstag, 8 Uhr KST bzw. 7 Uhr CST"
+            ]
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Drachenfeueramulett für Onyxia",
+          "punkte": [
+            "Das Amulett muss nur im Gepäck sein – ausrüsten müsst ihr es nicht.",
+            "Allianz: Start bei Helendis Riverhorn in der Brennenden Steppe, weiter über die Schwarzfelstiefen und Sturmwind bis zu Hochlord Bolvar Fordragon und einem Lauf durch die Obere Schwarzfelsspitze.",
+            "Horde: Start bei Warlord Goretooth im Ödland, weiter über die Untere Schwarzfelsspitze, Orgrimmar und Desolace mit vier Quests „The Test of Skulls“; Abschluss bei Rexxar mit Blut aus der Oberen Schwarzfelsspitze.",
+            "Blizzard empfiehlt, vorher Feuerwiderstand zu sammeln.",
+            "Laut der Fanseite Half-Baked Warcraft dauert die erste Raid-ID in Europa wegen des späten Starts nur gut sechs Tage (bis Mittwoch, 16. Dezember, 5 Uhr)."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard News – World of Warcraft: Forever Raids Go Live December 9",
+          "url": "https://news.blizzard.com/en-us/article/24320506/world-of-warcraft-forever-raids-go-live-december-9"
+        },
+        {
+          "name": "Half-Baked Warcraft – Raids unlock at 3 p.m. PST on 9 December, with a weekly reset in each region",
+          "url": "https://halfbakedwarcraft.com/news/wow-forever-raids-unlock-time-weekly-reset/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Raid launch time confirmed: December 9 at 3 p.m. PST (midnight in Central Europe)",
+          "text": "Blizzard has announced the exact opening time of the first raids: Barrow Deeps, Hyjal Summit and Onyxia's Lair open worldwide at the same moment on December 9 at 3 p.m. PST – that's midnight on Thursday, December 10, in Germany. In Europe, all raids reset every Wednesday at 5 a.m. CET. To enter Onyxia's Lair, every raid member needs the Drakefire Amulet from a longer questline.",
+          "tipp": "Start the Drakefire Amulet questline now – it takes you through several dungeons, and without the amulet you can't get to Onyxia.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "The three raids",
+              "kopf": [
+                "Raid",
+                "Players",
+                "Bosses",
+                "Where"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "10",
+                  "8",
+                  "Entrances in Mount Hyjal, Winterspring and Blackmaw Hold"
+                ],
+                [
+                  "Hyjal Summit",
+                  "20",
+                  "13",
+                  "On the peak of Hyjal near Nordrassil"
+                ],
+                [
+                  "Onyxia's Lair",
+                  "40",
+                  "1 (three phases)",
+                  "Dustwallow Marsh"
+                ]
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Weekly raid reset",
+              "kopf": [
+                "Region",
+                "Time"
+              ],
+              "zeilen": [
+                [
+                  "Europe",
+                  "Wednesday, 5 a.m. CET"
+                ],
+                [
+                  "North and Latin America",
+                  "Tuesday, 7 a.m. PST"
+                ],
+                [
+                  "Korea and Taiwan",
+                  "Thursday, 8 a.m. KST / 7 a.m. CST"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Drakefire Amulet for Onyxia",
+              "punkte": [
+                "The amulet only needs to be in your bags – you don't have to equip it.",
+                "Alliance: starts with Helendis Riverhorn in the Burning Steppes, continues through Blackrock Depths and Stormwind to Highlord Bolvar Fordragon and a run through Upper Blackrock Spire.",
+                "Horde: starts with Warlord Goretooth in the Badlands, continues through Lower Blackrock Spire, Orgrimmar and Desolace with four \"The Test of Skulls\" quests; ends with Rexxar and blood from Upper Blackrock Spire.",
+                "Blizzard recommends gathering fire resistance beforehand.",
+                "According to the fan site Half-Baked Warcraft, the first raid lockout in Europe lasts only a little over six days because of the late start (until Wednesday, December 16, 5 a.m. CET)."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "L'heure d'ouverture des raids est connue : le 10 décembre à minuit (heure de Paris)",
+          "text": "Blizzard a annoncé l'heure exacte d'ouverture des premiers raids : Barrow Deeps, le Sommet d'Hyjal et le Repaire d'Onyxia ouvrent simultanément dans le monde entier le 9 décembre à 15 h PST – soit le jeudi 10 décembre à minuit en France. En Europe, tous les raids sont réinitialisés chaque mercredi à 5 h. Pour entrer dans le Repaire d'Onyxia, chaque membre du raid a besoin du Drakefire Amulet, obtenu au bout d'une longue suite de quêtes.",
+          "tipp": "Commencez dès maintenant la suite de quêtes du Drakefire Amulet – elle passe par plusieurs donjons, et sans l'amulette, pas d'Onyxia.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Les trois raids",
+              "kopf": [
+                "Raid",
+                "Joueurs",
+                "Boss",
+                "Où"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "10",
+                  "8",
+                  "Entrées au mont Hyjal, au Berceau-de-l'Hiver et à Blackmaw Hold"
+                ],
+                [
+                  "Sommet d'Hyjal",
+                  "20",
+                  "13",
+                  "Au sommet d'Hyjal, près de Nordrassil"
+                ],
+                [
+                  "Repaire d'Onyxia",
+                  "40",
+                  "1 (trois phases)",
+                  "Marécage d'Âprefange"
+                ]
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Réinitialisation hebdomadaire des raids",
+              "kopf": [
+                "Région",
+                "Moment"
+              ],
+              "zeilen": [
+                [
+                  "Europe",
+                  "Mercredi, 5 h (heure de Paris)"
+                ],
+                [
+                  "Amérique du Nord et latine",
+                  "Mardi, 7 h PST"
+                ],
+                [
+                  "Corée et Taïwan",
+                  "Jeudi, 8 h KST / 7 h CST"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Drakefire Amulet pour Onyxia",
+              "punkte": [
+                "L'amulette doit seulement se trouver dans vos sacs – inutile de l'équiper.",
+                "Alliance : début auprès d'Helendis Riverhorn dans les Steppes ardentes, puis les Profondeurs de Rochenoire et Hurlevent jusqu'au généralissime Bolvar Fordragon et un passage au Pic Rochenoire supérieur.",
+                "Horde : début auprès de Warlord Goretooth dans les Terres ingrates, puis le Pic Rochenoire inférieur, Orgrimmar et Désolace avec quatre quêtes « The Test of Skulls » ; fin auprès de Rexxar avec du sang provenant du Pic Rochenoire supérieur.",
+                "Blizzard conseille de réunir de la résistance au feu à l'avance.",
+                "Selon le site de fans Half-Baked Warcraft, le premier verrouillage de raid en Europe ne dure qu'un peu plus de six jours à cause de l'ouverture tardive (jusqu'au mercredi 16 décembre, 5 h)."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Ya hay hora para las bandas: abren el 10 de diciembre a medianoche (hora peninsular)",
+          "text": "Blizzard ha anunciado la hora exacta de apertura de las primeras bandas: Barrow Deeps, la Cima Hyjal y la Guarida de Onyxia abren a la vez en todo el mundo el 9 de diciembre a las 15:00 PST, es decir, el jueves 10 de diciembre a medianoche en Alemania y España. En Europa, todas las bandas se reinician cada miércoles a las 5:00. Para entrar en la Guarida de Onyxia, cada miembro de la banda necesita el Drakefire Amulet de una larga cadena de misiones.",
+          "tipp": "Empezad ya la cadena de misiones del Drakefire Amulet: pasa por varias mazmorras y sin el amuleto no podréis llegar a Onyxia.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Las tres bandas",
+              "kopf": [
+                "Banda",
+                "Jugadores",
+                "Jefes",
+                "Dónde"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "10",
+                  "8",
+                  "Entradas en el Monte Hyjal, Cuna del Invierno y Blackmaw Hold"
+                ],
+                [
+                  "Cima Hyjal",
+                  "20",
+                  "13",
+                  "En la cumbre de Hyjal, cerca de Nordrassil"
+                ],
+                [
+                  "Guarida de Onyxia",
+                  "40",
+                  "1 (tres fases)",
+                  "Marjal Revolcafango"
+                ]
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Reinicio semanal de bandas",
+              "kopf": [
+                "Región",
+                "Momento"
+              ],
+              "zeilen": [
+                [
+                  "Europa",
+                  "Miércoles, 5:00 (CET)"
+                ],
+                [
+                  "Norteamérica y Latinoamérica",
+                  "Martes, 7:00 PST"
+                ],
+                [
+                  "Corea y Taiwán",
+                  "Jueves, 8:00 KST / 7:00 CST"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Drakefire Amulet para Onyxia",
+              "punkte": [
+                "Basta con llevar el amuleto en las bolsas: no hace falta equiparlo.",
+                "Alianza: empieza con Helendis Riverhorn en las Estepas Ardientes y sigue por las Profundidades de Roca Negra y Ventormenta hasta el alto señor Bolvar Fordragon y una incursión en la Cumbre de Roca Negra Superior.",
+                "Horda: empieza con Warlord Goretooth en las Tierras Inhóspitas y sigue por la Cumbre de Roca Negra Inferior, Orgrimmar y Desolace con cuatro misiones «The Test of Skulls»; termina con Rexxar y sangre de la Cumbre de Roca Negra Superior.",
+                "Blizzard recomienda reunir resistencia al fuego de antemano.",
+                "Según la web de fans Half-Baked Warcraft, el primer bloqueo de banda en Europa dura solo algo más de seis días por la apertura tardía (hasta el miércoles 16 de diciembre a las 5:00)."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Время открытия рейдов известно: в Европе — в ночь на 10 декабря",
+          "text": "Blizzard назвала точное время открытия первых рейдов: Barrow Deeps, Вершина Хиджала и Логово Ониксии откроются одновременно по всему миру 9 декабря в 15:00 PST — в Германии это полночь на четверг, 10 декабря (в Москве — 02:00). В Европе все рейды сбрасываются каждую среду в 5:00 по CET. Чтобы войти в Логово Ониксии, каждому участнику рейда нужен Drakefire Amulet из длинной цепочки заданий.",
+          "tipp": "Начинайте цепочку на Drakefire Amulet уже сейчас — она проходит через несколько подземелий, а без амулета к Ониксии не попасть.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Три рейда",
+              "kopf": [
+                "Рейд",
+                "Игроков",
+                "Боссов",
+                "Где"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "10",
+                  "8",
+                  "Входы на горе Хиджал, в Зимних Ключах и в Blackmaw Hold"
+                ],
+                [
+                  "Вершина Хиджала",
+                  "20",
+                  "13",
+                  "На вершине Хиджала возле Нордрассила"
+                ],
+                [
+                  "Логово Ониксии",
+                  "40",
+                  "1 (три фазы)",
+                  "Пылевые топи"
+                ]
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Еженедельный сброс рейдов",
+              "kopf": [
+                "Регион",
+                "Время"
+              ],
+              "zeilen": [
+                [
+                  "Европа",
+                  "Среда, 5:00 по CET"
+                ],
+                [
+                  "Северная и Латинская Америка",
+                  "Вторник, 7:00 PST"
+                ],
+                [
+                  "Корея и Тайвань",
+                  "Четверг, 8:00 KST / 7:00 CST"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Drakefire Amulet для Ониксии",
+              "punkte": [
+                "Амулет достаточно носить в сумке — надевать его не нужно.",
+                "Альянс: начало у Helendis Riverhorn в Пылающих степях, далее через Глубины Черной горы и Штормград к верховному лорду Болвару Фордрагону и походу в Вершину Черной горы (верхнюю часть).",
+                "Орда: начало у Warlord Goretooth в Бесплодных землях, далее через нижнюю часть Вершины Черной горы, Оргриммар и Пустоши с четырьмя заданиями «The Test of Skulls»; завершение у Рексара с кровью из верхней части Вершины Черной горы.",
+                "Blizzard советует заранее собрать сопротивление огню.",
+                "По данным фан-сайта Half-Baked Warcraft, первое рейдовое сохранение в Европе из-за позднего открытия продлится чуть больше шести дней (до среды, 16 декабря, 5:00 по CET)."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-04-hotfixes-3-dezember",
+      "datum": "2026-12-04",
+      "kat": "Patch",
+      "titel": "Hotfixes vom 3. Dezember: Tribut-Buffs aus Düsterbruch enden jetzt beim Tod",
+      "text": "Mit den Hotfixes vom 3. Dezember verschwinden die Buffs aus dem Tributlauf in Düsterbruch, sobald ihr sterbt. Außerdem behebt Blizzard mehrere Fehler bei Vergeltungs-Paladinen, Schurken und Dämonologie-Hexenmeistern. In Stratholme öffnet Baron Rivendare nach seinem Tod oder einem Reset wieder das äußere Fallgitter.",
+      "tipp": "Wer mit den Tribut-Buffs aus Düsterbruch farmt oder levelt, sollte jetzt vorsichtiger spielen – ein Tod kostet die Buffs.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Klassen",
+          "punkte": [
+            "Paladin (Vergeltung): Auge um Auge trifft jetzt den Gegner, der euch kritisch getroffen hat – nicht mehr euer aktuelles Ziel. Kritische Heilungen über Zeit lösen es nicht mehr aus.",
+            "Paladin (Vergeltung): Sanctified Judgements gibt zusammen mit Benediction kein überschüssiges Mana mehr zurück.",
+            "Schurke (Meucheln): Unerbittliche Stöße wird nicht mehr fälschlich immer wie 5/5 Punkte behandelt.",
+            "Schurke (Täuschung): Vorbereitung setzt jetzt richtig die Abklingzeiten von Messerstich (Shank) zurück.",
+            "Hexenmeister (Dämonologie): Dämonische Ägide lässt Dämonenhaut und Dämonenrüstung beim Betreten oder Verlassen einer Instanz nicht mehr verschwinden."
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Sonstiges",
+          "punkte": [
+            "Düsterbruch: Die Tribut-Buffs bleiben nach dem Tod nicht mehr erhalten.",
+            "Stratholme: Baron Rivendare öffnet nach seinem Tod oder einem Reset das äußere Fallgitter.",
+            "Sturmwind: Ein Ausrufer verkündet jetzt, dass Helden der Allianz Rend Blackhand besiegt haben.",
+            "Der Discombobulator Ray wirft seine Ziele jetzt vom Reittier.",
+            "Anglerwettbewerb im Schlingendorntal: Die Tastyfish-Schwärme erscheinen bis zum Ende des Events weiter, auch wenn die Gewinner schon feststehen.",
+            "Die Quest „A Crumpled-Up Note“ droppt in den Schwarzfelstiefen nicht mehr fälschlich für Horde-Spieler."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard News – WoW: Forever Hotfixes, 3. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026"
+        },
+        {
+          "name": "Blizzard-Forum US (Kaivax) – WoW: Forever Hotfixes, 3. Dezember 2026",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Hotfixes from December 3: Dire Maul tribute buffs now end on death",
+          "text": "With the December 3 hotfixes, the buffs from a Dire Maul tribute run now disappear as soon as you die. Blizzard also fixed several bugs for Retribution Paladins, Rogues and Demonology Warlocks. In Stratholme, Baron Rivendare once again opens the outer portcullis after his death or a reset.",
+          "tipp": "If you farm or level with the Dire Maul tribute buffs, play a bit more carefully now – dying costs you the buffs.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Classes",
+              "punkte": [
+                "Paladin (Retribution): Eye for an Eye now damages the enemy that critically hit you – no longer your current target. Critical heal-over-time ticks no longer trigger it.",
+                "Paladin (Retribution): Sanctified Judgements no longer returns excess mana when combined with Benediction.",
+                "Rogue (Assassination): Relentless Strikes is no longer wrongly treated as always having 5/5 points.",
+                "Rogue (Subtlety): Preparation now properly resets the cooldowns of Shank.",
+                "Warlock (Demonology): Demonic Aegis no longer makes Demon Skin and Demon Armor fall off when entering or leaving an instance."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Other",
+              "punkte": [
+                "Dire Maul: tribute buffs no longer persist through death.",
+                "Stratholme: Baron Rivendare opens the outer portcullis after his death or a reset.",
+                "Stormwind: a crier now announces that Alliance heroes have slain Rend Blackhand.",
+                "The Discombobulator Ray now dismounts its targets.",
+                "Stranglethorn Fishing Extravaganza: Tastyfish schools keep spawning until the event ends, even after the winners are declared.",
+                "The quest \"A Crumpled-Up Note\" no longer drops incorrectly for Horde players in Blackrock Depths."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Correctifs du 3 décembre : les buffs du tribut de Hache-Tripes disparaissent désormais à la mort",
+          "text": "Avec les correctifs du 3 décembre, les buffs obtenus lors d'un tribut à Hache-Tripes disparaissent dès que vous mourez. Blizzard corrige aussi plusieurs bugs pour les paladins Vindicte, les voleurs et les démonistes Démonologie. À Stratholme, le baron Vaillefendre rouvre la herse extérieure après sa mort ou une réinitialisation.",
+          "tipp": "Si vous farmez ou montez de niveau avec les buffs du tribut de Hache-Tripes, jouez plus prudemment – une mort vous les fait perdre.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Classes",
+              "punkte": [
+                "Paladin (Vindicte) : Œil pour œil touche désormais l'ennemi qui vous a infligé un coup critique – et non plus votre cible actuelle. Les soins sur la durée critiques ne le déclenchent plus.",
+                "Paladin (Vindicte) : Sanctified Judgements ne rend plus de mana excédentaire en combinaison avec Benediction.",
+                "Voleur (Assassinat) : Coups impitoyables n'est plus traité à tort comme ayant toujours 5/5 points.",
+                "Voleur (Finesse) : Préparation réinitialise désormais correctement les temps de recharge de Shank.",
+                "Démoniste (Démonologie) : Égide démoniaque ne fait plus disparaître Peau de démon et Armure démoniaque en entrant ou en sortant d'une instance."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Divers",
+              "punkte": [
+                "Hache-Tripes : les buffs du tribut ne sont plus conservés après la mort.",
+                "Stratholme : le baron Vaillefendre ouvre la herse extérieure après sa mort ou une réinitialisation.",
+                "Hurlevent : un crieur annonce désormais que des héros de l'Alliance ont vaincu Rend Main-Noire.",
+                "Le Discombobulator Ray fait désormais descendre ses cibles de leur monture.",
+                "Concours de pêche de Strangleronce : les bancs de Tastyfish continuent d'apparaître jusqu'à la fin de l'événement, même une fois les gagnants désignés.",
+                "La quête « A Crumpled-Up Note » ne tombe plus à tort pour les joueurs de la Horde dans les Profondeurs de Rochenoire."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Correcciones del 3 de diciembre: los beneficios del tributo de La Masacre terminan al morir",
+          "text": "Con las correcciones del 3 de diciembre, los beneficios de una carrera de tributo en La Masacre desaparecen en cuanto mueres. Blizzard también corrige varios errores de paladines Reprensión, pícaros y brujos Demonología. En Stratholme, el barón Osahendido vuelve a abrir el rastrillo exterior tras su muerte o un reinicio.",
+          "tipp": "Si farmeas o subes de nivel con los beneficios del tributo de La Masacre, juega con más cuidado: morir te los quita.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Clases",
+              "punkte": [
+                "Paladín (Reprensión): Ojo por ojo ahora daña al enemigo que te asestó el golpe crítico, ya no a tu objetivo actual. Las sanaciones periódicas críticas ya no lo activan.",
+                "Paladín (Reprensión): Sanctified Judgements ya no devuelve maná sobrante junto con Benediction.",
+                "Pícaro (Asesinato): Golpes implacables ya no se trata por error como si tuviera siempre 5/5 puntos.",
+                "Pícaro (Sutileza): Preparación ahora reinicia correctamente los tiempos de reutilización de Shank.",
+                "Brujo (Demonología): Égida demoníaca ya no hace desaparecer Piel de demonio y Armadura demoníaca al entrar o salir de una instancia."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Otros",
+              "punkte": [
+                "La Masacre: los beneficios del tributo ya no se mantienen tras la muerte.",
+                "Stratholme: el barón Osahendido abre el rastrillo exterior tras su muerte o un reinicio.",
+                "Ventormenta: un pregonero anuncia ahora que héroes de la Alianza han derrotado a Rend Puño Negro.",
+                "El Discombobulator Ray ahora desmonta a sus objetivos.",
+                "Concurso de pesca de Tuercespina: los bancos de Tastyfish siguen apareciendo hasta el final del evento, aunque ya haya ganadores.",
+                "La misión «A Crumpled-Up Note» ya no cae por error a jugadores de la Horda en las Profundidades de Roca Negra."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Хотфиксы от 3 декабря: баффы за дань в Забытом городе теперь пропадают после смерти",
+          "text": "С хотфиксами от 3 декабря баффы за прохождение Забытого города с данью исчезают, как только вы умираете. Кроме того, Blizzard исправила несколько ошибок у паладинов «Воздаяния», разбойников и чернокнижников «Демонологии». В Стратхольме барон Ривендер снова открывает внешнюю решетку после своей смерти или сброса.",
+          "tipp": "Если вы фармите или качаетесь с баффами за дань в Забытом городе, играйте осторожнее — смерть лишает вас баффов.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Классы",
+              "punkte": [
+                "Паладин («Воздаяние»): «Око за око» теперь бьет врага, который нанес вам критический удар, а не вашу текущую цель. Критические периодические исцеления его больше не вызывают.",
+                "Паладин («Воздаяние»): Sanctified Judgements вместе с Benediction больше не возвращает лишнюю ману.",
+                "Разбойник («Ликвидация»): «Беспощадные удары» больше не считаются по ошибке всегда изученными на 5/5.",
+                "Разбойник («Скрытность»): «Подготовка» теперь правильно сбрасывает восстановление Shank.",
+                "Чернокнижник («Демонология»): «Демоническая эгида» больше не снимает «Демоническую кожу» и «Демонический доспех» при входе в подземелье или выходе из него."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Прочее",
+              "punkte": [
+                "Забытый город: баффы за дань больше не сохраняются после смерти.",
+                "Стратхольм: барон Ривендер открывает внешнюю решетку после своей смерти или сброса.",
+                "Штормград: глашатай теперь объявляет, что герои Альянса убили Ренда Чернорука.",
+                "Discombobulator Ray теперь сбрасывает цели с транспорта.",
+                "Рыболовный турнир в Тернистой долине: косяки Tastyfish появляются до конца события, даже когда победители уже определены.",
+                "Задание «A Crumpled-Up Note» больше не выпадает по ошибке игрокам Орды в Глубинах Черной горы."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-04-tier-set-boni-ueberarbeitet",
+      "datum": "2026-12-04",
+      "kat": "Klassen",
+      "titel": "Tier-Set-Boni für den ersten Raid überarbeitet – laut Wowhead schon live",
+      "text": "Laut Wowhead (keine eigene Ankündigung von Blizzard) wurden die Set-Boni der ersten Tier-Sets per Hotfix auf den Live-Servern geändert – betroffen sind Sets aller neun Klassen. Blizzard hatte die alten Boni laut Wowhead als Platzhalter bezeichnet. Wowhead weist darauf hin, dass es noch nicht die endgültigen Werte sein müssen.",
+      "tipp": "Plant euren Raid-Kader noch nicht fest um einzelne Set-Boni herum – die Werte können sich bis zum Raid-Start noch ändern.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Beispiele für neue Boni (laut Wowhead, vorläufig)",
+          "punkte": [
+            "Druide (Wächter), 3 Teile: Wiedergeburt in Bären- und Terrorbärgestalt wirkbar, dort 2 Sek. kürzere Zauberzeit; Herausforderndes Gebrüll 300 Sek. kürzere Abklingzeit.",
+            "Druide (Wächter), 5 Teile: Berserker 15 Sek. und Baumrinde 20 Sek. kürzere Abklingzeit.",
+            "Druide (Wiederherstellung), 3 Teile: Baumrinde 10 Sek. kürzere Abklingzeit; Wiedergeburt 15 Meter mehr Reichweite und halbe Manakosten.",
+            "Jäger, 3 Teile: Frostfalle und Eiskältefalle 3 Sek. kürzere Abklingzeit.",
+            "Krieger (Schutz), 3 Teile: Einschreiten 10 Sek. und Herausfordernder Ruf 300 Sek. kürzere Abklingzeit.",
+            "Krieger (Schutz), 5 Teile: Schildwall 30 Sek. und Letztes Gefecht 60 Sek. kürzere Abklingzeit."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead – Tier Set Bonuses Updated for WoW: Forever's First Raid Tier",
+          "url": "https://wowhead.com/forever/news/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier-384092"
+        },
+        {
+          "name": "GameLeap – WoW: Forever Crafted Tier Set Stats Revealed Ahead of First Raid",
+          "url": "https://www.gameleap.com/articles/wow-forever-crafted-tier-set-stats-revealed-ahead-of-first-raid"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Classes",
+          "titel": "Tier set bonuses for the first raid reworked – already live according to Wowhead",
+          "text": "According to Wowhead (no announcement of its own from Blizzard), the set bonuses of the first tier sets have been changed on live servers via hotfix – sets for all nine classes are affected. According to Wowhead, Blizzard had called the old bonuses placeholders. Wowhead notes that these may not be the final values yet.",
+          "tipp": "Don't build your raid roster around individual set bonuses yet – the values may still change before the raids open.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Examples of new bonuses (according to Wowhead, preliminary)",
+              "punkte": [
+                "Druid (Guardian), 3 pieces: Rebirth can be cast in Bear and Dire Bear Form with a 2 sec shorter cast time there; Challenging Roar cooldown reduced by 300 sec.",
+                "Druid (Guardian), 5 pieces: Berserk cooldown reduced by 15 sec and Barkskin by 20 sec.",
+                "Druid (Restoration), 3 pieces: Barkskin cooldown reduced by 10 sec; Rebirth gains 15 yards of range and costs half the mana.",
+                "Hunter, 3 pieces: Frost Trap and Freezing Trap cooldowns reduced by 3 sec.",
+                "Warrior (Protection), 3 pieces: Intervene cooldown reduced by 10 sec and Challenging Shout by 300 sec.",
+                "Warrior (Protection), 5 pieces: Shield Wall cooldown reduced by 30 sec and Last Stand by 60 sec."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Classes",
+          "titel": "Bonus des ensembles de palier du premier raid retravaillés – déjà en jeu selon Wowhead",
+          "text": "Selon Wowhead (sans annonce propre de Blizzard), les bonus des premiers ensembles de palier ont été modifiés par correctif sur les serveurs live – des ensembles des neuf classes sont concernés. Toujours selon Wowhead, Blizzard avait qualifié les anciens bonus de provisoires. Wowhead précise que ce ne sont peut-être pas encore les valeurs définitives.",
+          "tipp": "Ne construisez pas encore votre groupe de raid autour de bonus d'ensemble précis – les valeurs peuvent encore changer avant l'ouverture des raids.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Exemples de nouveaux bonus (selon Wowhead, provisoire)",
+              "punkte": [
+                "Druide (Gardien), 3 pièces : Renaissance utilisable en forme d'ours et d'ours redoutable, avec 2 s de temps d'incantation en moins ; temps de recharge de Rugissement provocateur réduit de 300 s.",
+                "Druide (Gardien), 5 pièces : temps de recharge de Berserk réduit de 15 s et d'Écorce de 20 s.",
+                "Druide (Restauration), 3 pièces : temps de recharge d'Écorce réduit de 10 s ; Renaissance gagne 15 mètres de portée et coûte moitié moins de mana.",
+                "Chasseur, 3 pièces : temps de recharge de Piège de givre et Piège givrant réduit de 3 s.",
+                "Guerrier (Protection), 3 pièces : temps de recharge d'Intervention réduit de 10 s et de Cri de défi de 300 s.",
+                "Guerrier (Protection), 5 pièces : temps de recharge de Mur protecteur réduit de 30 s et de Dernier rempart de 60 s."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Clases",
+          "titel": "Bonificaciones de los conjuntos de nivel de la primera banda rehechas: ya activas según Wowhead",
+          "text": "Según Wowhead (sin anuncio propio de Blizzard), las bonificaciones de los primeros conjuntos de nivel se han cambiado mediante corrección en los servidores en vivo; afectan a conjuntos de las nueve clases. Según Wowhead, Blizzard había calificado las bonificaciones antiguas de provisionales. Wowhead advierte que quizá aún no sean los valores definitivos.",
+          "tipp": "No montéis todavía vuestra banda en torno a bonificaciones de conjunto concretas: los valores aún pueden cambiar antes de que abran las bandas.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Ejemplos de nuevas bonificaciones (según Wowhead, provisional)",
+              "punkte": [
+                "Druida (Guardián), 3 piezas: Renacer se puede lanzar en forma de oso y oso temible, con 2 s menos de tiempo de lanzamiento; Rugido desafiante reduce su reutilización en 300 s.",
+                "Druida (Guardián), 5 piezas: Rabia reduce su reutilización en 15 s y Piel de corteza en 20 s.",
+                "Druida (Restauración), 3 piezas: Piel de corteza reduce su reutilización en 10 s; Renacer gana 15 metros de alcance y cuesta la mitad de maná.",
+                "Cazador, 3 piezas: Trampa de escarcha y Trampa congelante reducen su reutilización en 3 s.",
+                "Guerrero (Protección), 3 piezas: Intervenir reduce su reutilización en 10 s y Grito desafiante en 300 s.",
+                "Guerrero (Protección), 5 piezas: Muro de escudo reduce su reutilización en 30 s y Última carga en 60 s."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Классы",
+          "titel": "Бонусы комплектов первого рейда переработаны — по данным Wowhead, уже в игре",
+          "text": "По данным Wowhead (собственного объявления Blizzard нет), бонусы первых рейдовых комплектов изменены хотфиксом на основных серверах — затронуты комплекты всех девяти классов. По словам Wowhead, Blizzard называла старые бонусы временными. Wowhead отмечает, что это могут быть еще не окончательные значения.",
+          "tipp": "Пока не стройте состав рейда вокруг отдельных бонусов комплектов — до открытия рейдов значения еще могут измениться.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Примеры новых бонусов (по данным Wowhead, предварительно)",
+              "punkte": [
+                "Друид («Страж»), 3 предмета: «Возрождение» можно применять в облике медведя и лютого медведя, время применения там на 2 сек. меньше; восстановление «Вызывающего рева» сокращено на 300 сек.",
+                "Друид («Страж»), 5 предметов: восстановление «Берсерка» сокращено на 15 сек., «Дубовой кожи» — на 20 сек.",
+                "Друид («Исцеление»), 3 предмета: восстановление «Дубовой кожи» сокращено на 10 сек.; дальность «Возрождения» увеличена на 15 м, расход маны уменьшен вдвое.",
+                "Охотник, 3 предмета: восстановление «Ледяной ловушки» и «Замораживающей ловушки» сокращено на 3 сек.",
+                "Воин («Защита»), 3 предмета: восстановление «Вмешательства» сокращено на 10 сек., «Вызывающего крика» — на 300 сек.",
+                "Воин («Защита»), 5 предметов: восстановление «Глухой обороны» сокращено на 30 сек., «Ни шагу назад» — на 60 сек."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-03-ptr-im-launcher",
       "datum": "2026-12-03",
       "kat": "System",
-      "top": true,
       "titel": "WoW Forever PTR taucht im Battle.net-Launcher auf – Vorschau aufs nächste Update rückt näher",
       "text": "Laut Wowhead lässt sich im Battle.net-Launcher jetzt ein „WoW: Forever PTR“ auswählen, der alte Beta-Eintrag ist verschwunden. Die Testserver selbst sind aber noch nicht auf den nächsten Stand gebracht, testen kann man also noch nichts. Eine offizielle Ankündigung von Blizzard dazu gibt es bisher nicht.",
       "tipp": "Wer den PTR ausprobieren will, kann ihn im Launcher schon installieren – lohnen wird es sich aber erst, wenn Blizzard die Testserver aktualisiert.",
@@ -9292,470 +9947,6 @@
               ]
             }
           ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-serverstart",
-      "datum": "2026-11-02",
-      "kat": "Start",
-      "titel": "Forever startet in der Nacht auf Donnerstag",
-      "text": "Die Server öffnen am Donnerstag, 5. November, um 0:00 Uhr deutscher Zeit. Charaktere aus der Beta werden nicht übernommen – alle fangen bei Stufe 1 an.",
-      "tipp": "Spiel und Addons schon am Mittwochabend aktualisieren, dann kannst du pünktlich loslegen.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "Playnews – Startzeit",
-          "url": "https://www.playnews.gg/en/release-dates/world-of-warcraft-forever-launch-time-11-p-m-on-4-november-names-from-27-october"
-        },
-        {
-          "name": "Warcraft Tavern – Beta-Infos",
-          "url": "https://www.warcrafttavern.com/forever/guides/beta/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Launch",
-          "titel": "Forever launches in the night to Thursday",
-          "text": "The servers open on Thursday, November 5, at 0:00 German time (CET). Characters from the beta are not carried over – everyone starts at level 1.",
-          "tipp": "Update the game and your addons on Wednesday evening, then you can start right on time.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Lancement",
-          "titel": "Forever démarre dans la nuit de mercredi à jeudi",
-          "text": "Les serveurs ouvrent jeudi 5 novembre à 0 h 00, heure allemande. Les personnages de la bêta ne sont pas conservés : tout le monde repart du niveau 1.",
-          "tipp": "Mets à jour le jeu et tes addons dès mercredi soir pour pouvoir te lancer pile à l'heure.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Lanzamiento",
-          "titel": "Forever arranca en la madrugada del jueves",
-          "text": "Los servidores abren el jueves 5 de noviembre a las 0:00, hora alemana. Los personajes de la beta no se conservan: todos empiezan en el nivel 1.",
-          "tipp": "Actualiza el juego y los addons el miércoles por la noche para poder empezar puntual.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Запуск",
-          "titel": "Forever стартует в ночь на четверг",
-          "text": "Серверы откроются в четверг, 5 ноября, в 0:00 по немецкому времени. Персонажи из беты не переносятся — все начинают с 1-го уровня.",
-          "tipp": "Обновите игру и аддоны уже в среду вечером, тогда сможете начать вовремя.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-neun-dungeons",
-      "datum": "2026-11-02",
-      "kat": "Dungeons",
-      "titel": "9 neue Dungeons von Stufe 13 bis 60",
-      "text": "Den Anfang macht Hall of Thanes unter Eisenschmiede (13–18), den Abschluss Shaper’s Terrace im Krater von Un’Goro (58–60).",
-      "tipp": "Hall of Thanes ist der erste neue Dungeon – ideal als Gruppenabend um Stufe 15.",
-      "video": {
-        "youtube": "dZb8FNAU9uc",
-        "kanal": "Quissy",
-        "titel": "WoW Forever: All 9 New Dungeons, Locations & Levels"
-      },
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Alle neuen Dungeons",
-          "kopf": [
-            "Dungeon",
-            "Stufe",
-            "Ort"
-          ],
-          "zeilen": [
-            [
-              "Hall of Thanes",
-              "13–18",
-              "Unter Eisenschmiede, Dun Morogh"
-            ],
-            [
-              "Ruins of Lordaeron",
-              "15–20",
-              "Über Unterstadt, Tirisfal"
-            ],
-            [
-              "Excavation Site",
-              "24–29",
-              "Sumpfland"
-            ],
-            [
-              "City of Dalaran",
-              "28–33",
-              "Alteracgebirge"
-            ],
-            [
-              "The Drowned City",
-              "35–40",
-              "Vor der Küste des Schlingendorntals"
-            ],
-            [
-              "Krol’dok Stronghold",
-              "40–45",
-              "Riverglades"
-            ],
-            [
-              "Alcaz Prison",
-              "48–53",
-              "Insel Alcaz, Düstermarschen"
-            ],
-            [
-              "Blackmaw Hold",
-              "55–60",
-              "Azshara"
-            ],
-            [
-              "Shaper’s Terrace",
-              "58–60",
-              "Krater von Un’Goro"
-            ]
-          ]
-        },
-        {
-          "typ": "text",
-          "titel": "Gut zu wissen",
-          "text": "Für Excavation Site stand in der Beta noch 26–31 – die Stufen können sich also leicht verschieben. Eine Dungeonsuche mit Teleport gibt es nicht, ihr müsst selbst hinlaufen."
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Timesaver – Dungeons und XP-Änderungen",
-          "url": "https://timesaver.gg/blog/wow-forever-leveling-explained-beta"
-        },
-        {
-          "name": "Video: Quissy auf YouTube",
-          "url": "https://www.youtube.com/watch?v=dZb8FNAU9uc"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Dungeons",
-          "titel": "9 new dungeons from level 13 to 60",
-          "text": "First up is Hall of Thanes beneath Ironforge (13–18), last is Shaper’s Terrace in Un’Goro Crater (58–60).",
-          "tipp": "Hall of Thanes is the first new dungeon – ideal for a group evening around level 15.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "All new dungeons",
-              "kopf": [
-                "Dungeon",
-                "Level",
-                "Location"
-              ],
-              "zeilen": [
-                [
-                  "Hall of Thanes",
-                  "13–18",
-                  "Beneath Ironforge, Dun Morogh"
-                ],
-                [
-                  "Ruins of Lordaeron",
-                  "15–20",
-                  "Above the Undercity, Tirisfal"
-                ],
-                [
-                  "Excavation Site",
-                  "24–29",
-                  "Wetlands"
-                ],
-                [
-                  "City of Dalaran",
-                  "28–33",
-                  "Alterac Mountains"
-                ],
-                [
-                  "The Drowned City",
-                  "35–40",
-                  "Off the coast of Stranglethorn Vale"
-                ],
-                [
-                  "Krol’dok Stronghold",
-                  "40–45",
-                  "Riverglades"
-                ],
-                [
-                  "Alcaz Prison",
-                  "48–53",
-                  "Alcaz Island, Dustwallow Marsh"
-                ],
-                [
-                  "Blackmaw Hold",
-                  "55–60",
-                  "Azshara"
-                ],
-                [
-                  "Shaper’s Terrace",
-                  "58–60",
-                  "Un’Goro Crater"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Good to know",
-              "text": "In the beta, Excavation Site was still listed as 26–31 – so the levels may shift slightly. There is no dungeon finder with teleport, you have to walk there yourselves."
-            }
-          ],
-          "video_titel": "WoW Forever: All 9 New Dungeons, Locations & Levels"
-        },
-        "fr": {
-          "kat": "Donjons",
-          "titel": "9 nouveaux donjons du niveau 13 au 60",
-          "text": "Hall of Thanes sous Forgefer (13-18) ouvre la marche, Shaper's Terrace dans le cratère d'Un'Goro (58-60) la termine.",
-          "tipp": "Hall of Thanes est le premier nouveau donjon : idéal pour une soirée en groupe vers le niveau 15.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Tous les nouveaux donjons",
-              "kopf": [
-                "Donjon",
-                "Niveau",
-                "Lieu"
-              ],
-              "zeilen": [
-                [
-                  "Hall of Thanes",
-                  "13-18",
-                  "Sous Forgefer, Dun Morogh"
-                ],
-                [
-                  "Ruins of Lordaeron",
-                  "15-20",
-                  "Au-dessus de Fossoyeuse, Tirisfal"
-                ],
-                [
-                  "Excavation Site",
-                  "24-29",
-                  "Marais des Chagrins"
-                ],
-                [
-                  "City of Dalaran",
-                  "28-33",
-                  "Montagnes d'Alterac"
-                ],
-                [
-                  "The Drowned City",
-                  "35-40",
-                  "Au large de la vallée de Strangleronce"
-                ],
-                [
-                  "Krol'dok Stronghold",
-                  "40-45",
-                  "Riverglades"
-                ],
-                [
-                  "Alcaz Prison",
-                  "48-53",
-                  "Île d'Alcaz, Marécage d'Âprefange"
-                ],
-                [
-                  "Blackmaw Hold",
-                  "55-60",
-                  "Azshara"
-                ],
-                [
-                  "Shaper's Terrace",
-                  "58-60",
-                  "Cratère d'Un'Goro"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Bon à savoir",
-              "text": "Dans la bêta, Excavation Site était encore indiqué à 26-31 : les niveaux peuvent donc légèrement changer. Il n'y a pas de recherche de donjon avec téléportation, il faut s'y rendre soi-même."
-            }
-          ],
-          "video_titel": "WoW Forever: All 9 New Dungeons, Locations & Levels"
-        },
-        "es": {
-          "kat": "Mazmorras",
-          "titel": "9 mazmorras nuevas del nivel 13 al 60",
-          "text": "La primera es Hall of Thanes, bajo Forjaz (13-18), y la última, Shaper’s Terrace, en el Cráter de Un’Goro (58-60).",
-          "tipp": "Hall of Thanes es la primera mazmorra nueva: ideal para una noche en grupo hacia el nivel 15.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Todas las mazmorras nuevas",
-              "kopf": [
-                "Mazmorra",
-                "Nivel",
-                "Ubicación"
-              ],
-              "zeilen": [
-                [
-                  "Hall of Thanes",
-                  "13-18",
-                  "Bajo Forjaz, Dun Morogh"
-                ],
-                [
-                  "Ruins of Lordaeron",
-                  "15-20",
-                  "Sobre Entrañas, Claros de Tirisfal"
-                ],
-                [
-                  "Excavation Site",
-                  "24-29",
-                  "Humedales"
-                ],
-                [
-                  "City of Dalaran",
-                  "28-33",
-                  "Montañas de Alterac"
-                ],
-                [
-                  "The Drowned City",
-                  "35-40",
-                  "Frente a la costa de la Vega de Tuercespina"
-                ],
-                [
-                  "Krol’dok Stronghold",
-                  "40-45",
-                  "Riverglades"
-                ],
-                [
-                  "Alcaz Prison",
-                  "48-53",
-                  "Isla de Alcaz, Marjal Revolcafango"
-                ],
-                [
-                  "Blackmaw Hold",
-                  "55-60",
-                  "Azshara"
-                ],
-                [
-                  "Shaper’s Terrace",
-                  "58-60",
-                  "Cráter de Un’Goro"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Conviene saber",
-              "text": "En la beta, Excavation Site figuraba aún como 26-31, así que los niveles pueden variar ligeramente. No hay buscador de mazmorras con teletransporte: tendréis que ir andando."
-            }
-          ],
-          "video_titel": "WoW Forever: las 9 mazmorras nuevas, ubicaciones y niveles"
-        },
-        "ru": {
-          "kat": "Подземелья",
-          "titel": "9 новых подземелий с 13-го по 60-й уровень",
-          "text": "Первым идёт Hall of Thanes под Стальгорном (13–18), последним — Shaper’s Terrace в кратере Ун’Горо (58–60).",
-          "tipp": "Hall of Thanes — первое новое подземелье, отличный вариант для вечера с группой около 15-го уровня.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Все новые подземелья",
-              "kopf": [
-                "Подземелье",
-                "Уровень",
-                "Расположение"
-              ],
-              "zeilen": [
-                [
-                  "Hall of Thanes",
-                  "13–18",
-                  "Под Стальгорном, Дун Морог"
-                ],
-                [
-                  "Ruins of Lordaeron",
-                  "15–20",
-                  "Над Подгородом, Тирисфальские леса"
-                ],
-                [
-                  "Excavation Site",
-                  "24–29",
-                  "Болотина"
-                ],
-                [
-                  "City of Dalaran",
-                  "28–33",
-                  "Альтеракские горы"
-                ],
-                [
-                  "The Drowned City",
-                  "35–40",
-                  "У побережья Тернистой долины"
-                ],
-                [
-                  "Krol’dok Stronghold",
-                  "40–45",
-                  "Riverglades"
-                ],
-                [
-                  "Alcaz Prison",
-                  "48–53",
-                  "Остров Альказ, Пылевые топи"
-                ],
-                [
-                  "Blackmaw Hold",
-                  "55–60",
-                  "Азшара"
-                ],
-                [
-                  "Shaper’s Terrace",
-                  "58–60",
-                  "Кратер Ун’Горо"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Полезно знать",
-              "text": "Для Excavation Site в бете было указано 26–31, так что уровни могут немного сдвинуться. Поиска подземелий с телепортом нет — добираться придётся самим."
-            }
-          ],
-          "video_titel": "WoW Forever: All 9 New Dungeons, Locations & Levels"
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-raids",
-      "datum": "2026-11-02",
-      "kat": "Raids",
-      "titel": "Erste Raids am 9. Dezember",
-      "text": "Barrow Deeps (10 Spieler), Hyjal Summit (20 Spieler) und Onyxias Hort (40 Spieler) öffnen am 9. Dezember.",
-      "tipp": "Gut fünf Wochen Zeit, um entspannt auf 60 zu kommen – kein Grund zur Hektik.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "GamerFuzion – Launch Guide",
-          "url": "https://www.gamerfuzion.com/world-of-warcraft-forever-launch-times-classic-vs-enhanced-preset-rulesets-hardcore/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Raids",
-          "titel": "First raids on December 9",
-          "text": "Barrow Deeps (10 players), Hyjal Summit (20 players) and Onyxia’s Lair (40 players) open on December 9.",
-          "tipp": "A good five weeks to reach 60 at a relaxed pace – no reason to rush.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Raids",
-          "titel": "Premiers raids le 9 décembre",
-          "text": "Barrow Deeps (10 joueurs), Hyjal Summit (20 joueurs) et le Repaire d'Onyxia (40 joueurs) ouvrent le 9 décembre.",
-          "tipp": "Tu as bien cinq semaines pour atteindre le niveau 60 sans stress : inutile de te presser.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Bandas",
-          "titel": "Primeras bandas el 9 de diciembre",
-          "text": "Barrow Deeps (10 jugadores), Hyjal Summit (20 jugadores) y la Guarida de Onyxia (40 jugadores) abren el 9 de diciembre.",
-          "tipp": "Tienes más de cinco semanas para llegar al 60 sin agobios: no hay motivo para ir con prisas.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Рейды",
-          "titel": "Первые рейды — 9 декабря",
-          "text": "Barrow Deeps (10 игроков), Hyjal Summit (20 игроков) и Логово Ониксии (40 игроков) откроются 9 декабря.",
-          "tipp": "Больше пяти недель, чтобы спокойно докачаться до 60-го уровня — поводов для спешки нет.",
-          "inhalt": []
         }
       }
     }
