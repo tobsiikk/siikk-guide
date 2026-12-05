@@ -1,12 +1,727 @@
 {
-  "stand": "2026-12-04",
+  "stand": "2026-12-05",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-05-klassen-tuning-4-7-dezember",
+      "datum": "2026-12-05",
+      "kat": "Klassen",
+      "top": true,
+      "titel": "Großes Klassen-Tuning vor dem Raidstart: Jäger schwächer, Schurken deutlich stärker",
+      "text": "Blizzard hat am 4. Dezember eine Runde Klassen-Anpassungen angekündigt, weil sich bei Spielern auf Stufe 60 große Unterschiede gezeigt haben. Die Jäger-Nerfs sind schon mit den Hotfixes vom 4. Dezember live, der Rest soll bis Montag, 7. Dezember, folgen. Schurken, Schatten-Priester und Schamanen machen mehr Schaden, Paladin- und Bären-Tanks werden umgebaut.",
+      "tipp": "Testet euer Raid-Setup schon vor dem 10. Dezember – vor allem Jäger, denn Salve hat jetzt eine Abklingzeit und Einsamer Wolf bringt weniger.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "text",
+          "titel": "Wann gilt was?",
+          "text": "Die Jäger-Änderungen stehen in Blizzards Hotfix-Liste vom 4. Dezember und sind damit live. Für die übrigen Klassen nennt Blizzard keinen genauen Tag – sie sollen spätestens mit den Hotfixes am Montag, 7. Dezember, kommen. Laut Kaivax ist weiteres Tuning möglich, wenn mehr Spieler Stufe 60 erreichen und bessere Ausrüstung tragen."
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Die Änderungen im Überblick",
+          "kopf": [
+            "Klasse",
+            "Fähigkeit/Talent",
+            "Neu"
+          ],
+          "zeilen": [
+            [
+              "Jäger",
+              "Arkaner Schuss (alle Ränge)",
+              "rund 30 % weniger Schaden"
+            ],
+            [
+              "Jäger",
+              "Falke beschwören",
+              "rund 25 % weniger Schaden"
+            ],
+            [
+              "Jäger",
+              "Mal des Jägers (höchster Rang)",
+              "90 Distanzangriffskraft (vorher 143)"
+            ],
+            [
+              "Jäger",
+              "Aura des Volltreffers (höchster Rang)",
+              "90 Distanzangriffskraft (vorher 100)"
+            ],
+            [
+              "Jäger",
+              "Einsamer Wolf",
+              "15 % mehr Schaden (vorher 20 %)"
+            ],
+            [
+              "Jäger",
+              "Salve / Streichertritt",
+              "Salve 30 Sek. Abklingzeit; Streichertritt teilt sich die Abklingzeit mit Gezielter Schuss und Mehrfachschuss"
+            ],
+            [
+              "Schurke",
+              "Ausweiden / Tödliches Gift / Sofort wirkendes Gift",
+              "+11 % / +35 % / +20 %"
+            ],
+            [
+              "Schurke",
+              "Erdrosseln und Blutung",
+              "je +18 %"
+            ],
+            [
+              "Schurke (Meucheln)",
+              "Verstümmeln",
+              "100 % Waffenschaden (vorher 90 %), +50 % gegen vergiftete Ziele (vorher 20 %)"
+            ],
+            [
+              "Schurke (Kampf)",
+              "Aggression",
+              "10/20/30 % (vorher 5/10/15 %)"
+            ],
+            [
+              "Schurke (Täuschung)",
+              "Blutsturz",
+              "145 % Waffenschaden (vorher 100 %), mit Dolch 210 % (vorher 145 %); Blutung und Erdrosseln +40 % (vorher 15 %)"
+            ],
+            [
+              "Paladin (Schutz)",
+              "Zorn der Gerechtigkeit",
+              "+80 % Bedrohung (vorher 33 %); Verbesserter Zorn der Gerechtigkeit 4/8/12 % (vorher 3/6/9 %)"
+            ],
+            [
+              "Paladin (Schutz)",
+              "Siegel des Furors, Richturteil des Furors, Heiliger Schild",
+              "rund 18 % weniger Schaden; Siegel des Furors wandelt 100 % des Schadens in Absorption um (vorher 50 %)"
+            ],
+            [
+              "Paladin (Heilig)",
+              "Heiliger Schock / Eid des Lichts",
+              "rund 20 % mehr Grundheilung / rund 50 % stärker"
+            ],
+            [
+              "Druide (Bär)",
+              "Natürliche Reaktion / Dickes Fell",
+              "2/4/6/8/10 % Ausweichen (vorher 1/2/3/4/5 %) / 1/2/3 Rüstung pro Stufe (vorher 0,66/1,33/2)"
+            ],
+            [
+              "Druide (Bär)",
+              "Zermalmen, Aufschlitzen, Urbiss",
+              "weniger Bedrohung; Aufschlitzen dafür 20 % Waffenschaden pro Stapel (vorher 10 %)"
+            ],
+            [
+              "Priester (Schatten)",
+              "Schattenwirken / Verbessertes Gedankenschinden",
+              "3 % pro Stapel (vorher 2 %) / 18/25 % pro Tick (vorher 10/20 %)"
+            ],
+            [
+              "Schamane (Elementar)",
+              "Ruf des Donners / Blitzbeherrschung",
+              "Blitzschlag und Kettenblitzschlag 50 % weniger Mana / 2 Min. Abklingzeit (vorher 3 Min.)"
+            ],
+            [
+              "Schamane (Verstärkung)",
+              "Waffe des Mahlstroms",
+              "je nach Stapelzahl +1/3/5/7/9 % Zaubertrefferchance und +3/6/9/12/15 % Blitzschlag-Schaden"
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard-Forum (Kaivax): Class Tuning Incoming – 4. und 7. Dezember",
+          "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971"
+        },
+        {
+          "name": "Blizzard News – WoW: Forever Hotfixes, 4. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Classes",
+          "titel": "Big class tuning before raid launch: Hunters weaker, Rogues much stronger",
+          "text": "On December 4 Blizzard announced a round of class adjustments because players at level 60 showed large gaps between classes. The Hunter nerfs are already live with the December 4 hotfixes, the rest is due by Monday, December 7. Rogues, Shadow Priests and Shamans deal more damage, while Paladin and Bear tanks are being reworked.",
+          "tipp": "Test your raid setup before December 10 – especially Hunters, since Volley now has a cooldown and Lone Wolf gives less.",
+          "inhalt": [
+            {
+              "typ": "text",
+              "titel": "What applies when?",
+              "text": "The Hunter changes are listed in Blizzard's December 4 hotfix notes and are therefore live. For the other classes Blizzard gives no exact day – they are due with the hotfixes on Monday, December 7, at the latest. According to Kaivax, further tuning is possible as more players reach level 60 and get better gear."
+            },
+            {
+              "typ": "tabelle",
+              "titel": "The changes at a glance",
+              "kopf": [
+                "Class",
+                "Ability/Talent",
+                "New"
+              ],
+              "zeilen": [
+                [
+                  "Hunter",
+                  "Arcane Shot (all ranks)",
+                  "about 30% less damage"
+                ],
+                [
+                  "Hunter",
+                  "Summon Hawk",
+                  "about 25% less damage"
+                ],
+                [
+                  "Hunter",
+                  "Hunter's Mark (max rank)",
+                  "90 ranged attack power (previously 143)"
+                ],
+                [
+                  "Hunter",
+                  "Trueshot Aura (max rank)",
+                  "90 ranged attack power (previously 100)"
+                ],
+                [
+                  "Hunter",
+                  "Lone Wolf",
+                  "15% more damage (previously 20%)"
+                ],
+                [
+                  "Hunter",
+                  "Volley / Strider Kick",
+                  "Volley 30 sec cooldown; Strider Kick shares a cooldown with Aimed Shot and Multi-Shot"
+                ],
+                [
+                  "Rogue",
+                  "Eviscerate / Deadly Poison / Instant Poison",
+                  "+11% / +35% / +20%"
+                ],
+                [
+                  "Rogue",
+                  "Garrote and Rupture",
+                  "+18% each"
+                ],
+                [
+                  "Rogue (Assassination)",
+                  "Mutilate",
+                  "100% weapon damage (previously 90%), +50% vs. poisoned targets (previously 20%)"
+                ],
+                [
+                  "Rogue (Combat)",
+                  "Aggression",
+                  "10/20/30% (previously 5/10/15%)"
+                ],
+                [
+                  "Rogue (Subtlety)",
+                  "Hemorrhage",
+                  "145% weapon damage (previously 100%), 210% with a dagger (previously 145%); Rupture and Garrote +40% (previously 15%)"
+                ],
+                [
+                  "Paladin (Protection)",
+                  "Righteous Fury",
+                  "+80% threat (previously 33%); Improved Righteous Fury 4/8/12% (previously 3/6/9%)"
+                ],
+                [
+                  "Paladin (Protection)",
+                  "Seal of Fury, Judgement of Fury, Holy Shield",
+                  "about 18% less damage; Seal of Fury converts 100% of its damage into an absorb (previously 50%)"
+                ],
+                [
+                  "Paladin (Holy)",
+                  "Holy Shock / Oath of Light",
+                  "about 20% more base healing / about 50% stronger"
+                ],
+                [
+                  "Druid (Bear)",
+                  "Natural Reaction / Thick Hide",
+                  "2/4/6/8/10% dodge (previously 1/2/3/4/5%) / 1/2/3 armor per level (previously 0.66/1.33/2)"
+                ],
+                [
+                  "Druid (Bear)",
+                  "Maul, Lacerate, Primal Bite",
+                  "less threat; Lacerate now 20% weapon damage per stack (previously 10%)"
+                ],
+                [
+                  "Priest (Shadow)",
+                  "Shadow Weaving / Improved Mind Flay",
+                  "3% per stack (previously 2%) / 18/25% per tick (previously 10/20%)"
+                ],
+                [
+                  "Shaman (Elemental)",
+                  "Call of Thunder / Lightning Mastery",
+                  "Lightning Bolt and Chain Lightning cost 50% less mana / 2 min cooldown (previously 3 min)"
+                ],
+                [
+                  "Shaman (Enhancement)",
+                  "Maelstrom Weapon",
+                  "depending on stacks +1/3/5/7/9% spell hit and +3/6/9/12/15% Lightning Bolt damage"
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Classes",
+          "titel": "Gros équilibrage avant l'ouverture des raids : chasseurs affaiblis, voleurs nettement renforcés",
+          "text": "Le 4 décembre, Blizzard a annoncé une série d'ajustements de classes, car les joueurs niveau 60 ont révélé de grands écarts. Les nerfs du chasseur sont déjà en jeu avec les correctifs du 4 décembre, le reste doit suivre d'ici le lundi 7 décembre. Les voleurs, les prêtres Ombre et les chamans infligent plus de dégâts, tandis que les tanks paladin et ours sont retravaillés.",
+          "tipp": "Testez votre configuration de raid avant le 10 décembre – surtout les chasseurs, car Salve a maintenant un temps de recharge et Loup solitaire rapporte moins.",
+          "inhalt": [
+            {
+              "typ": "text",
+              "titel": "Qu'est-ce qui s'applique quand ?",
+              "text": "Les changements du chasseur figurent dans la liste de correctifs de Blizzard du 4 décembre et sont donc en jeu. Pour les autres classes, Blizzard ne donne pas de jour précis – ils doivent arriver au plus tard avec les correctifs du lundi 7 décembre. Selon Kaivax, d'autres ajustements sont possibles quand davantage de joueurs atteindront le niveau 60 avec un meilleur équipement."
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Les changements en un coup d'œil",
+              "kopf": [
+                "Classe",
+                "Technique/Talent",
+                "Nouveau"
+              ],
+              "zeilen": [
+                [
+                  "Chasseur",
+                  "Tir des arcanes (tous les rangs)",
+                  "environ 30 % de dégâts en moins"
+                ],
+                [
+                  "Chasseur",
+                  "Invocation d'un faucon",
+                  "environ 25 % de dégâts en moins"
+                ],
+                [
+                  "Chasseur",
+                  "Marque du chasseur (rang max)",
+                  "90 de puissance d'attaque à distance (auparavant 143)"
+                ],
+                [
+                  "Chasseur",
+                  "Aura de précision (rang max)",
+                  "90 de puissance d'attaque à distance (auparavant 100)"
+                ],
+                [
+                  "Chasseur",
+                  "Loup solitaire",
+                  "15 % de dégâts en plus (auparavant 20 %)"
+                ],
+                [
+                  "Chasseur",
+                  "Salve / Coup de pied du trotteur",
+                  "Salve : 30 s de recharge ; Coup de pied du trotteur partage sa recharge avec Visée et Flèches multiples"
+                ],
+                [
+                  "Voleur",
+                  "Éviscération / Poison mortel / Poison instantané",
+                  "+11 % / +35 % / +20 %"
+                ],
+                [
+                  "Voleur",
+                  "Garrot et Rupture",
+                  "+18 % chacun"
+                ],
+                [
+                  "Voleur (Assassinat)",
+                  "Mutilation",
+                  "100 % des dégâts de l'arme (auparavant 90 %), +50 % contre les cibles empoisonnées (auparavant 20 %)"
+                ],
+                [
+                  "Voleur (Combat)",
+                  "Agressivité",
+                  "10/20/30 % (auparavant 5/10/15 %)"
+                ],
+                [
+                  "Voleur (Finesse)",
+                  "Hémorragie",
+                  "145 % des dégâts de l'arme (auparavant 100 %), 210 % avec une dague (auparavant 145 %) ; Rupture et Garrot +40 % (auparavant 15 %)"
+                ],
+                [
+                  "Paladin (Protection)",
+                  "Fureur vertueuse",
+                  "+80 % de menace (auparavant 33 %) ; Fureur vertueuse améliorée 4/8/12 % (auparavant 3/6/9 %)"
+                ],
+                [
+                  "Paladin (Protection)",
+                  "Sceau de fureur, Jugement de fureur, Bouclier sacré",
+                  "environ 18 % de dégâts en moins ; Sceau de fureur convertit 100 % de ses dégâts en absorption (auparavant 50 %)"
+                ],
+                [
+                  "Paladin (Sacré)",
+                  "Horion sacré / Serment de lumière",
+                  "environ 20 % de soins de base en plus / environ 50 % plus puissant"
+                ],
+                [
+                  "Druide (Ours)",
+                  "Réaction naturelle / Cuir épais",
+                  "2/4/6/8/10 % d'esquive (auparavant 1/2/3/4/5 %) / 1/2/3 d'armure par niveau (auparavant 0,66/1,33/2)"
+                ],
+                [
+                  "Druide (Ours)",
+                  "Mutiler, Lacérer, Morsure primordiale",
+                  "moins de menace ; Lacérer passe à 20 % des dégâts de l'arme par cumul (auparavant 10 %)"
+                ],
+                [
+                  "Prêtre (Ombre)",
+                  "Tissage de l'ombre / Fouet mental amélioré",
+                  "3 % par cumul (auparavant 2 %) / 18/25 % par tick (auparavant 10/20 %)"
+                ],
+                [
+                  "Chaman (Élémentaire)",
+                  "Appel du tonnerre / Maîtrise de la foudre",
+                  "Éclair et Chaîne d'éclairs coûtent 50 % de mana en moins / 2 min de recharge (auparavant 3 min)"
+                ],
+                [
+                  "Chaman (Amélioration)",
+                  "Arme du Maelström",
+                  "selon les cumuls +1/3/5/7/9 % de toucher des sorts et +3/6/9/12/15 % de dégâts d'Éclair"
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Clases",
+          "titel": "Gran ajuste de clases antes de las bandas: cazadores más débiles, pícaros mucho más fuertes",
+          "text": "El 4 de diciembre Blizzard anunció una ronda de ajustes de clases porque los jugadores de nivel 60 mostraron grandes diferencias. Los nerfeos del cazador ya están activos con las revisiones del 4 de diciembre y el resto llegará como tarde el lunes 7 de diciembre. Pícaros, sacerdotes de Sombra y chamanes hacen más daño, y los tanques paladín y oso se rediseñan.",
+          "tipp": "Probad vuestra configuración de banda antes del 10 de diciembre, sobre todo los cazadores: Descarga ahora tiene reutilización y Lobo solitario aporta menos.",
+          "inhalt": [
+            {
+              "typ": "text",
+              "titel": "¿Qué se aplica y cuándo?",
+              "text": "Los cambios del cazador aparecen en la lista de revisiones de Blizzard del 4 de diciembre, así que ya están activos. Para las demás clases Blizzard no da un día exacto: llegarán como muy tarde con las revisiones del lunes 7 de diciembre. Según Kaivax, habrá más ajustes posibles cuando más jugadores lleguen al nivel 60 con mejor equipo."
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Los cambios de un vistazo",
+              "kopf": [
+                "Clase",
+                "Habilidad/Talento",
+                "Nuevo"
+              ],
+              "zeilen": [
+                [
+                  "Cazador",
+                  "Disparo Arcano (todos los rangos)",
+                  "alrededor de un 30 % menos de daño"
+                ],
+                [
+                  "Cazador",
+                  "Invocar halcón",
+                  "alrededor de un 25 % menos de daño"
+                ],
+                [
+                  "Cazador",
+                  "Marca del cazador (rango máximo)",
+                  "90 de poder de ataque a distancia (antes 143)"
+                ],
+                [
+                  "Cazador",
+                  "Aura de disparo certero (rango máximo)",
+                  "90 de poder de ataque a distancia (antes 100)"
+                ],
+                [
+                  "Cazador",
+                  "Lobo solitario",
+                  "15 % más de daño (antes 20 %)"
+                ],
+                [
+                  "Cazador",
+                  "Descarga / Patada de zancudo",
+                  "Descarga 30 s de reutilización; Patada de zancudo comparte reutilización con Disparo apuntado y Disparo múltiple"
+                ],
+                [
+                  "Pícaro",
+                  "Eviscerar / Veneno mortal / Veneno instantáneo",
+                  "+11 % / +35 % / +20 %"
+                ],
+                [
+                  "Pícaro",
+                  "Garrote y Ruptura",
+                  "+18 % cada uno"
+                ],
+                [
+                  "Pícaro (Asesinato)",
+                  "Mutilar",
+                  "100 % de daño de arma (antes 90 %), +50 % contra objetivos envenenados (antes 20 %)"
+                ],
+                [
+                  "Pícaro (Combate)",
+                  "Agresión",
+                  "10/20/30 % (antes 5/10/15 %)"
+                ],
+                [
+                  "Pícaro (Sutileza)",
+                  "Hemorragia",
+                  "145 % de daño de arma (antes 100 %), 210 % con daga (antes 145 %); Ruptura y Garrote +40 % (antes 15 %)"
+                ],
+                [
+                  "Paladín (Protección)",
+                  "Furia recta",
+                  "+80 % de amenaza (antes 33 %); Furia recta mejorada 4/8/12 % (antes 3/6/9 %)"
+                ],
+                [
+                  "Paladín (Protección)",
+                  "Sello de furia, Sentencia de furia, Escudo Sagrado",
+                  "alrededor de un 18 % menos de daño; Sello de furia convierte el 100 % de su daño en absorción (antes 50 %)"
+                ],
+                [
+                  "Paladín (Sagrado)",
+                  "Choque Sagrado / Juramento de luz",
+                  "alrededor de un 20 % más de sanación base / alrededor de un 50 % más fuerte"
+                ],
+                [
+                  "Druida (Oso)",
+                  "Reacción natural / Pellejo grueso",
+                  "2/4/6/8/10 % de esquiva (antes 1/2/3/4/5 %) / 1/2/3 de armadura por nivel (antes 0,66/1,33/2)"
+                ],
+                [
+                  "Druida (Oso)",
+                  "Magullar, Lacerar, Mordisco primigenio",
+                  "menos amenaza; Lacerar ahora 20 % de daño de arma por acumulación (antes 10 %)"
+                ],
+                [
+                  "Sacerdote (Sombra)",
+                  "Tejido de las Sombras / Tortura mental mejorada",
+                  "3 % por acumulación (antes 2 %) / 18/25 % por tick (antes 10/20 %)"
+                ],
+                [
+                  "Chamán (Elemental)",
+                  "Llamada del trueno / Maestría en relámpagos",
+                  "Descarga de relámpagos y Cadena de relámpagos cuestan un 50 % menos de maná / 2 min de reutilización (antes 3 min)"
+                ],
+                [
+                  "Chamán (Mejora)",
+                  "Arma vorágine",
+                  "según las acumulaciones +1/3/5/7/9 % de golpe con hechizos y +3/6/9/12/15 % de daño de Descarga de relámpagos"
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Классы",
+          "titel": "Большая балансировка перед рейдами: охотники слабее, разбойники заметно сильнее",
+          "text": "4 декабря Blizzard анонсировала раунд изменений классов, потому что на 60-м уровне проявился большой разрыв между ними. Ослабления охотников уже действуют с хотфиксами от 4 декабря, остальное появится не позднее понедельника, 7 декабря. Разбойники, жрецы Тьмы и шаманы наносят больше урона, а танки-паладины и медведи переработаны.",
+          "tipp": "Проверьте рейдовую сборку до 10 декабря — особенно охотникам: у Града стрел теперь есть восстановление, а Одинокий волк даёт меньше.",
+          "inhalt": [
+            {
+              "typ": "text",
+              "titel": "Что и когда действует?",
+              "text": "Изменения охотников указаны в списке хотфиксов Blizzard от 4 декабря и уже действуют. Для остальных классов Blizzard не называет точный день — они появятся не позднее хотфиксов в понедельник, 7 декабря. По словам Kaivax, возможна дальнейшая балансировка, когда больше игроков достигнут 60-го уровня и получат лучшую экипировку."
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Изменения вкратце",
+              "kopf": [
+                "Класс",
+                "Способность/талант",
+                "Новое"
+              ],
+              "zeilen": [
+                [
+                  "Охотник",
+                  "Чародейский выстрел (все ранги)",
+                  "примерно на 30% меньше урона"
+                ],
+                [
+                  "Охотник",
+                  "Призыв ястреба",
+                  "примерно на 25% меньше урона"
+                ],
+                [
+                  "Охотник",
+                  "Метка охотника (макс. ранг)",
+                  "90 силы атаки дальнего боя (раньше 143)"
+                ],
+                [
+                  "Охотник",
+                  "Аура меткого выстрела (макс. ранг)",
+                  "90 силы атаки дальнего боя (раньше 100)"
+                ],
+                [
+                  "Охотник",
+                  "Одинокий волк",
+                  "+15% урона (раньше 20%)"
+                ],
+                [
+                  "Охотник",
+                  "Град стрел / Пинок долгонога",
+                  "Град стрел — восстановление 30 сек.; Пинок долгонога делит восстановление с Прицельным выстрелом и Залпом"
+                ],
+                [
+                  "Разбойник",
+                  "Потрошение / Смертельный яд / Быстродействующий яд",
+                  "+11% / +35% / +20%"
+                ],
+                [
+                  "Разбойник",
+                  "Гаррота и Рваная рана",
+                  "по +18%"
+                ],
+                [
+                  "Разбойник (Ликвидация)",
+                  "Расправа",
+                  "100% урона оружием (раньше 90%), +50% по отравленным целям (раньше 20%)"
+                ],
+                [
+                  "Разбойник (Бой)",
+                  "Агрессивность",
+                  "10/20/30% (раньше 5/10/15%)"
+                ],
+                [
+                  "Разбойник (Скрытность)",
+                  "Кровоизлияние",
+                  "145% урона оружием (раньше 100%), с кинжалом 210% (раньше 145%); Рваная рана и Гаррота +40% (раньше 15%)"
+                ],
+                [
+                  "Паладин (Защита)",
+                  "Праведное неистовство",
+                  "+80% угрозы (раньше 33%); Улучшенная праведная ярость 4/8/12% (раньше 3/6/9%)"
+                ],
+                [
+                  "Паладин (Защита)",
+                  "Печать ярости, Правосудие ярости, Щит небес",
+                  "примерно на 18% меньше урона; Печать ярости превращает 100% урона в поглощение (раньше 50%)"
+                ],
+                [
+                  "Паладин (Свет)",
+                  "Шок небес / Клятва Света",
+                  "примерно на 20% больше базового исцеления / примерно на 50% сильнее"
+                ],
+                [
+                  "Друид (Медведь)",
+                  "Природная реакция / Толстая шкура",
+                  "2/4/6/8/10% уклонения (раньше 1/2/3/4/5%) / 1/2/3 брони за уровень (раньше 0,66/1,33/2)"
+                ],
+                [
+                  "Друид (Медведь)",
+                  "Трепка, Растерзать, Первобытный укус",
+                  "меньше угрозы; Растерзать теперь 20% урона оружием за стак (раньше 10%)"
+                ],
+                [
+                  "Жрец (Тьма)",
+                  "Плетение Тьмы / Улучшенная пытка разума",
+                  "3% за стак (раньше 2%) / 18/25% за тик (раньше 10/20%)"
+                ],
+                [
+                  "Шаман (Стихии)",
+                  "Зов грома / Мастерство молний",
+                  "Молния и Цепная молния стоят на 50% меньше маны / восстановление 2 мин. (раньше 3 мин.)"
+                ],
+                [
+                  "Шаман (Совершенствование)",
+                  "Оружие Водоворота",
+                  "в зависимости от стаков +1/3/5/7/9% к шансу попадания заклинаниями и +3/6/9/12/15% к урону Молнии"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-05-hotfixes-4-dezember",
+      "datum": "2026-12-05",
+      "kat": "Patch",
+      "titel": "Hotfixes vom 4. Dezember: Jäger-Nerfs sind live, Elder Bloodmane bannt keine Buffs mehr",
+      "text": "Mit den Hotfixes vom 4. Dezember sind die angekündigten Schadenssenkungen für alle Jäger-Spezialisierungen im Spiel. In Blackmaw Hold kann Elder Bloodmane mit Purge keine Buffs von Spielern mehr entfernen. Außerdem ist Reginald Windsor während der Quest „The Great Masquerade“ jetzt immun gegen Kopfnuss und ähnliche Effekte.",
+      "tipp": "Wer Blackmaw Hold mit Weltbuffs läuft, muss bei Elder Bloodmane jetzt nicht mehr um seine Buffs bangen.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Alle Änderungen",
+          "punkte": [
+            "Jäger: Schaden aller Spezialisierungen gesenkt – die Werte stehen in der Meldung zum Klassen-Tuning.",
+            "Jäger: Die Tooltips zu Streichertritt sollen in einem späteren Hotfix angepasst werden.",
+            "Blackmaw Hold: Purge von Elder Bloodmane entfernt keine Spieler-Buffs mehr.",
+            "Quest „The Great Masquerade“: Reginald Windsor ist immun gegen Kopfnuss und ähnliche Effekte."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard News – WoW: Forever Hotfixes, 4. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026"
+        },
+        {
+          "name": "Bluetracker – WoW: Forever Hotfixes, 4. Dezember 2026",
+          "url": "https://www.bluetracker.gg/wow/topic/eu-en/24315281-wow-forever-hotfixes-december-4-2026/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Hotfixes from December 4: Hunter nerfs are live, Elder Bloodmane no longer purges buffs",
+          "text": "With the December 4 hotfixes, the announced damage reductions for all Hunter specs are in the game. In Blackmaw Hold, Elder Bloodmane's Purge can no longer remove player buffs. Reginald Windsor is also now immune to Sap and similar effects during the quest \"The Great Masquerade\".",
+          "tipp": "If you run Blackmaw Hold with world buffs, you no longer have to worry about losing them to Elder Bloodmane.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "All changes",
+              "punkte": [
+                "Hunter: damage of all specs reduced – the numbers are in the class tuning news.",
+                "Hunter: the Strider Kick tooltips will be updated in a later hotfix.",
+                "Blackmaw Hold: Elder Bloodmane's Purge no longer removes player buffs.",
+                "Quest \"The Great Masquerade\": Reginald Windsor is immune to Sap and similar effects."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Correctifs du 4 décembre : nerfs du chasseur en jeu, Elder Bloodmane ne dissipe plus les buffs",
+          "text": "Avec les correctifs du 4 décembre, les baisses de dégâts annoncées pour toutes les spécialisations de chasseur sont en jeu. Dans Blackmaw Hold, Purge d'Elder Bloodmane ne peut plus retirer les buffs des joueurs. De plus, Reginald Windsor est désormais insensible à Assommer et aux effets similaires pendant la quête « The Great Masquerade ».",
+          "tipp": "Si vous faites Blackmaw Hold avec des buffs mondiaux, plus besoin de craindre de les perdre face à Elder Bloodmane.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Tous les changements",
+              "punkte": [
+                "Chasseur : dégâts de toutes les spécialisations réduits – les valeurs sont dans l'actu sur l'équilibrage des classes.",
+                "Chasseur : les infobulles de Coup de pied du trotteur seront mises à jour dans un correctif ultérieur.",
+                "Blackmaw Hold : Purge d'Elder Bloodmane ne retire plus les buffs des joueurs.",
+                "Quête « The Great Masquerade » : Reginald Windsor est insensible à Assommer et aux effets similaires."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Revisiones del 4 de diciembre: nerfeos del cazador activos, Elder Bloodmane ya no purga beneficios",
+          "text": "Con las revisiones del 4 de diciembre ya están en el juego las reducciones de daño anunciadas para todas las especializaciones de cazador. En Blackmaw Hold, la Purga de Elder Bloodmane ya no puede quitar beneficios a los jugadores. Además, Reginald Windsor es ahora inmune a Porrazo y efectos similares durante la misión «The Great Masquerade».",
+          "tipp": "Si haces Blackmaw Hold con beneficios de mundo, ya no tienes que temer perderlos con Elder Bloodmane.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Todos los cambios",
+              "punkte": [
+                "Cazador: daño de todas las especializaciones reducido; las cifras están en la noticia del ajuste de clases.",
+                "Cazador: las descripciones de Patada de zancudo se actualizarán en una revisión posterior.",
+                "Blackmaw Hold: la Purga de Elder Bloodmane ya no quita beneficios a los jugadores.",
+                "Misión «The Great Masquerade»: Reginald Windsor es inmune a Porrazo y efectos similares."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Хотфиксы от 4 декабря: ослабления охотников в игре, Elder Bloodmane больше не снимает баффы",
+          "text": "С хотфиксами от 4 декабря в игре появились объявленные снижения урона для всех специализаций охотника. В Blackmaw Hold Очищение Elder Bloodmane больше не снимает баффы с игроков. Кроме того, Реджинальд Виндзор во время задания «The Great Masquerade» теперь невосприимчив к Ошеломлению и похожим эффектам.",
+          "tipp": "Если вы ходите в Blackmaw Hold с мировыми баффами, Elder Bloodmane их больше не снимет.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Все изменения",
+              "punkte": [
+                "Охотник: урон всех специализаций снижен — цифры в новости о балансировке классов.",
+                "Охотник: подсказки Пинка долгонога обновят в одном из следующих хотфиксов.",
+                "Blackmaw Hold: Очищение Elder Bloodmane больше не снимает баффы с игроков.",
+                "Задание «The Great Masquerade»: Реджинальд Виндзор невосприимчив к Ошеломлению и похожим эффектам."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-04-raid-start-und-reset",
       "datum": "2026-12-04",
       "kat": "Raids",
-      "top": true,
       "titel": "Raid-Start steht fest: Bei uns geht es in der Nacht zum 10. Dezember um 0 Uhr los",
       "text": "Blizzard hat die genaue Startzeit der ersten Raids genannt: Barrow Deeps, Hyjalgipfel und Onyxias Hort öffnen weltweit gleichzeitig am 9. Dezember um 15 Uhr PST – in Deutschland ist das Donnerstag, 10. Dezember, um 0 Uhr. In Europa werden alle Raids jeden Mittwoch um 5 Uhr zurückgesetzt. Für Onyxias Hort braucht jedes Raidmitglied das Drachenfeueramulett aus einer längeren Questreihe.",
       "tipp": "Fangt die Questreihe für das Drachenfeueramulett jetzt schon an – sie führt durch mehrere Dungeons, und ohne Amulett kommt ihr nicht zu Onyxia.",
@@ -9507,443 +10222,6 @@
                 "Предпочитаемый язык можно позже изменить в настройках.",
                 "У персонажей есть имя и фамилия; сочетание уникально для всех типов серверов и принадлежит только вам.",
                 "Неподобающие имена, по данным MeinMMO, могут привести к потере аккаунта."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-layering-gruppen",
-      "datum": "2026-11-02",
-      "kat": "System",
-      "titel": "Layering: Beim Gruppenbeitritt entscheidest du selbst, wann du wechselst",
-      "text": "Im offiziellen Podcast hat Blizzard Änderungen am Layering für den Start erklärt. Wer einer Gruppe oder Gilde beitritt, bekommt künftig eine Abfrage mit Zeitfenster und wechselt erst dann in deren Welt – in der Beta passierte das sofort, was Blizzard als Fehler bezeichnet.",
-      "tipp": "Wenn du gerade mitten im Kampf bist, lass dir mit dem Wechsel ruhig Zeit, bis die Abfrage abläuft.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Weitere Details aus dem Podcast",
-          "punkte": [
-            "Zonen oder kleine Zonengruppen teilen sich Layer; Blizzard kann das nach dem Start anpassen.",
-            "Spielerobergrenzen pro Zone sind einstellbar – im Westfall und im Brachland wurden sie in der Beta gesenkt.",
-            "Das Spiel versucht, dich zu Gruppe, Gilde und Spielern mit gleicher Spielsprache zu setzen.",
-            "Wer auf deiner Ignorieren-Liste steht, bleibt trotzdem in deiner Welt.",
-            "PvE- und PvP-Spieler können zum Start nicht zusammen in Gruppen spielen.",
-            "Während der Startwoche gibt es keine neue Podcast-Folge."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "MMOHuts",
-          "url": "https://mmohuts.com/news/wow-forever-podcast-details-layering-changes-ahead-of-november-launch"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Layering: when joining a group, you decide when to switch",
-          "text": "In the official podcast, Blizzard explained changes to layering for launch. When you join a group or guild, you'll now get a prompt with a time window and only switch to their world then – in the beta this happened instantly, which Blizzard calls a bug.",
-          "tipp": "If you're in the middle of a fight, feel free to wait with the switch until the prompt runs out.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "More details from the podcast",
-              "punkte": [
-                "Zones or small groups of zones share layers; Blizzard can adjust this after launch.",
-                "Player caps per zone are adjustable – in Westfall and the Barrens they were lowered in the beta.",
-                "The game tries to put you together with your group, guild and players with the same game language.",
-                "Players on your ignore list still stay in your world.",
-                "PvE and PvP players can't group up together at launch.",
-                "There won't be a new podcast episode during launch week."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Layering : en rejoignant un groupe, tu décides toi-même quand tu changes de couche",
-          "text": "Dans le podcast officiel, Blizzard a expliqué les changements apportés au layering pour le lancement. Quand on rejoint un groupe ou une guilde, une demande avec une fenêtre de temps apparaîtra désormais, et on ne change de monde qu'ensuite. Dans la bêta, cela se faisait immédiatement, ce que Blizzard qualifie de bug.",
-          "tipp": "Si tu es en plein combat, prends ton temps pour changer de couche, jusqu'à l'expiration de la demande.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Autres détails du podcast",
-              "punkte": [
-                "Les zones ou petits groupes de zones partagent des layers ; Blizzard peut ajuster cela après le lancement.",
-                "Les plafonds de joueurs par zone sont réglables : dans la Marche de l'Ouest et Les Tarides, ils ont été abaissés pendant la bêta.",
-                "Le jeu essaie de te placer avec ton groupe, ta guilde et les joueurs qui parlent la même langue.",
-                "Les joueurs de ta liste d'ignorés restent quand même dans ton monde.",
-                "Les joueurs JcE et JcJ ne peuvent pas jouer ensemble en groupe au lancement.",
-                "Il n'y aura pas de nouvel épisode du podcast pendant la semaine du lancement."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Layering: al unirte a un grupo decides tú cuándo cambiar",
-          "text": "En el pódcast oficial, Blizzard explicó los cambios al layering para el lanzamiento. Quien se una a un grupo o hermandad recibirá un aviso con un margen de tiempo y solo entonces pasará a su mundo; en la beta ocurría al instante, algo que Blizzard califica de error.",
-          "tipp": "Si estás en pleno combate, tómate tu tiempo para cambiar hasta que caduque el aviso.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Más detalles del pódcast",
-              "punkte": [
-                "Las zonas o pequeños grupos de zonas comparten layer; Blizzard puede ajustarlo después del lanzamiento.",
-                "Los límites de jugadores por zona son configurables: en la beta se redujeron en Páramos de Poniente y Los Baldíos.",
-                "El juego intenta colocarte con tu grupo, tu hermandad y jugadores con tu mismo idioma de juego.",
-                "Quien esté en tu lista de ignorados seguirá estando en tu mundo.",
-                "Los jugadores JcE y JcJ no pueden formar grupo juntos al inicio.",
-                "Durante la semana del lanzamiento no habrá episodio nuevo del pódcast."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Layering: при вступлении в группу вы сами решаете, когда переходить",
-          "text": "В официальном подкасте Blizzard объяснила изменения в layering к запуску. Тот, кто вступает в группу или гильдию, теперь получает запрос с временным окном и переходит в их мир только после него — в бете это происходило сразу, и Blizzard назвала это ошибкой.",
-          "tipp": "Если вы в разгаре боя, не торопитесь с переходом, пока запрос не истечёт.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Другие подробности из подкаста",
-              "punkte": [
-                "Зоны или небольшие группы зон делят общие слои; после запуска Blizzard может это изменить.",
-                "Лимиты игроков в каждой зоне настраиваются — в Западном Крае и Бесплодных землях их снизили ещё в бете.",
-                "Игра старается поместить вас к группе, гильдии и игрокам с тем же языком игры.",
-                "Игроки из вашего списка игнорируемых всё равно остаются в вашем мире.",
-                "PvE- и PvP-игроки на старте не могут играть вместе в группах.",
-                "В течение первой недели после запуска нового выпуска подкаста не будет."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-classic-oder-enhanced",
-      "datum": "2026-11-02",
-      "kat": "Start",
-      "titel": "Classic oder Enhanced? Die Auswahl beim ersten Login erklärt",
-      "text": "Beim ersten Einloggen fragt Forever, wie das Spiel aussehen soll: wie früher oder mit modernem Komfort. Wir zeigen, was sich unterscheidet – und warum du dich damit nicht festlegst.",
-      "tipp": "Unsicher? Blizzard empfiehlt Enhanced. Jede Einstellung kannst du später im Spielmenü unter Optionen ändern.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "text",
-          "titel": "Kurz erklärt",
-          "text": "Die Voreinstellung legt nur fest, mit welchen Einstellungen du startest. Alles lässt sich später im Spielmenü unter Optionen ändern. Ob Charaktere in HD oder SD dargestellt werden, kannst du sogar für jeden Charakter einzeln wählen."
-        },
-        {
-          "typ": "tabelle",
-          "titel": "Der Unterschied",
-          "kopf": [
-            "Einstellung",
-            "Classic",
-            "Enhanced"
-          ],
-          "zeilen": [
-            [
-              "Charaktermodelle",
-              "Standard (SD)",
-              "Hochauflösend (HD)"
-            ],
-            [
-              "Questziele auf der Karte",
-              "Aus",
-              "An"
-            ],
-            [
-              "Eine große Tasche",
-              "Aus",
-              "An"
-            ],
-            [
-              "Transmog",
-              "Aus",
-              "An"
-            ],
-            [
-              "Tastenbelegung A/D",
-              "Drehen",
-              "Seitwärts laufen"
-            ],
-            [
-              "Anordnung der Oberfläche",
-              "Klassisch",
-              "Zentriert"
-            ]
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Was passt zu dir?",
-          "punkte": [
-            "Du willst das Gefühl von 2004: Nimm Classic. Quests suchst du selbst, Taschen sortierst du selbst, A/D dreht die Kamera.",
-            "Du spielst abends nur ein Stündchen: Nimm Enhanced. Questziele auf der Karte und eine große Tasche sparen viel Zeit.",
-            "Einzelne Dinge wie die HD-Modelle kannst du jederzeit dazuschalten – egal, womit du startest."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "GamerFuzion – Launch Guide: Classic vs Enhanced",
-          "url": "https://www.gamerfuzion.com/world-of-warcraft-forever-launch-times-classic-vs-enhanced-preset-rulesets-hardcore/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Launch",
-          "titel": "Classic or Enhanced? The choice at your first login explained",
-          "text": "When you log in for the first time, Forever asks how the game should look: like back then or with modern comfort. We show what's different – and why this doesn't lock you in.",
-          "tipp": "Not sure? Blizzard recommends Enhanced. You can change every setting later in the game menu under Options.",
-          "inhalt": [
-            {
-              "typ": "text",
-              "titel": "In short",
-              "text": "The preset only decides which settings you start with. Everything can be changed later in the game menu under Options. You can even choose HD or SD models separately for each character."
-            },
-            {
-              "typ": "tabelle",
-              "titel": "The difference",
-              "kopf": [
-                "Setting",
-                "Classic",
-                "Enhanced"
-              ],
-              "zeilen": [
-                [
-                  "Character models",
-                  "Standard (SD)",
-                  "High definition (HD)"
-                ],
-                [
-                  "Quest objectives on the map",
-                  "Off",
-                  "On"
-                ],
-                [
-                  "One big bag",
-                  "Off",
-                  "On"
-                ],
-                [
-                  "Transmog",
-                  "Off",
-                  "On"
-                ],
-                [
-                  "A/D key bindings",
-                  "Turn",
-                  "Strafe"
-                ],
-                [
-                  "Interface layout",
-                  "Classic",
-                  "Centered"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "What suits you?",
-              "punkte": [
-                "You want the 2004 feeling: pick Classic. You find quests yourself, sort your bags yourself, and A/D turns the camera.",
-                "You only play for an hour in the evening: pick Enhanced. Quest objectives on the map and one big bag save a lot of time.",
-                "You can switch on single things like the HD models at any time – no matter what you start with."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Lancement",
-          "titel": "Classic ou Enhanced ? Le choix à la première connexion expliqué",
-          "text": "À la première connexion, Forever te demande à quoi doit ressembler le jeu : comme à l'époque ou avec le confort moderne. On t'explique les différences, et pourquoi ce choix ne t'enferme pas.",
-          "tipp": "Un doute ? Blizzard recommande Enhanced. Tu pourras modifier chaque réglage plus tard dans le menu du jeu, sous Options.",
-          "inhalt": [
-            {
-              "typ": "text",
-              "titel": "En bref",
-              "text": "Ce préréglage détermine seulement avec quels réglages tu démarres. Tout peut être modifié plus tard dans le menu du jeu, sous Options. Tu peux même choisir pour chaque personnage s'il est affiché en HD ou en SD."
-            },
-            {
-              "typ": "tabelle",
-              "titel": "La différence",
-              "kopf": [
-                "Réglage",
-                "Classic",
-                "Enhanced"
-              ],
-              "zeilen": [
-                [
-                  "Modèles de personnages",
-                  "Standard (SD)",
-                  "Haute définition (HD)"
-                ],
-                [
-                  "Objectifs de quête sur la carte",
-                  "Désactivé",
-                  "Activé"
-                ],
-                [
-                  "Un seul grand sac",
-                  "Désactivé",
-                  "Activé"
-                ],
-                [
-                  "Transmog",
-                  "Désactivé",
-                  "Activé"
-                ],
-                [
-                  "Touches A/D",
-                  "Tourner",
-                  "Marcher latéralement"
-                ],
-                [
-                  "Disposition de l'interface",
-                  "Classique",
-                  "Centrée"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Qu'est-ce qui te convient ?",
-              "punkte": [
-                "Tu veux retrouver la sensation de 2004 : prends Classic. Tu cherches les quêtes toi-même, tu tries tes sacs toi-même, A/D fait tourner la caméra.",
-                "Tu ne joues qu'une petite heure le soir : prends Enhanced. Les objectifs de quête sur la carte et un grand sac font gagner beaucoup de temps.",
-                "Certaines options comme les modèles HD peuvent être activées à tout moment, quel que soit ton choix de départ."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Lanzamiento",
-          "titel": "¿Classic o Enhanced? La elección del primer inicio de sesión, explicada",
-          "text": "En el primer inicio de sesión, Forever te pregunta cómo quieres que sea el juego: como antes o con comodidades modernas. Te mostramos qué cambia y por qué no te compromete a nada.",
-          "tipp": "¿Dudas? Blizzard recomienda Enhanced. Puedes cambiar cualquier ajuste más tarde en el menú del juego, en Opciones.",
-          "inhalt": [
-            {
-              "typ": "text",
-              "titel": "Explicación rápida",
-              "text": "El preajuste solo determina con qué configuración empiezas. Todo se puede cambiar después en el menú del juego, en Opciones. Incluso puedes elegir por personaje si se muestran en HD o en SD."
-            },
-            {
-              "typ": "tabelle",
-              "titel": "La diferencia",
-              "kopf": [
-                "Ajuste",
-                "Classic",
-                "Enhanced"
-              ],
-              "zeilen": [
-                [
-                  "Modelos de personaje",
-                  "Estándar (SD)",
-                  "Alta definición (HD)"
-                ],
-                [
-                  "Objetivos de misión en el mapa",
-                  "No",
-                  "Sí"
-                ],
-                [
-                  "Una sola bolsa grande",
-                  "No",
-                  "Sí"
-                ],
-                [
-                  "Transfiguración",
-                  "No",
-                  "Sí"
-                ],
-                [
-                  "Teclas A/D",
-                  "Girar",
-                  "Moverse lateralmente"
-                ],
-                [
-                  "Disposición de la interfaz",
-                  "Clásica",
-                  "Centrada"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "¿Qué te conviene?",
-              "punkte": [
-                "Quieres la sensación de 2004: elige Classic. Buscas las misiones tú mismo, ordenas las bolsas tú mismo y A/D gira la cámara.",
-                "Solo juegas una horita por la noche: elige Enhanced. Los objetivos de misión en el mapa y una bolsa grande ahorran mucho tiempo.",
-                "Puedes activar cosas sueltas, como los modelos HD, cuando quieras, empieces con lo que empieces."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Запуск",
-          "titel": "Classic или Enhanced? Разбираем выбор при первом входе",
-          "text": "При первом входе Forever спрашивает, как должна выглядеть игра: как раньше или с современными удобствами. Показываем, чем они отличаются, и почему этот выбор вас ни к чему не обязывает.",
-          "tipp": "Не уверены? Blizzard рекомендует Enhanced. Любую настройку можно позже изменить в игровом меню в разделе «Настройки».",
-          "inhalt": [
-            {
-              "typ": "text",
-              "titel": "Коротко",
-              "text": "Предустановка лишь определяет, с какими настройками вы начнёте. Всё можно позже изменить в игровом меню в разделе «Настройки». Отображение персонажей в HD или SD можно даже выбирать отдельно для каждого персонажа."
-            },
-            {
-              "typ": "tabelle",
-              "titel": "В чём разница",
-              "kopf": [
-                "Настройка",
-                "Classic",
-                "Enhanced"
-              ],
-              "zeilen": [
-                [
-                  "Модели персонажей",
-                  "Стандартные (SD)",
-                  "Высокое разрешение (HD)"
-                ],
-                [
-                  "Цели заданий на карте",
-                  "Выкл.",
-                  "Вкл."
-                ],
-                [
-                  "Одна большая сумка",
-                  "Выкл.",
-                  "Вкл."
-                ],
-                [
-                  "Трансмогрификация",
-                  "Выкл.",
-                  "Вкл."
-                ],
-                [
-                  "Клавиши A/D",
-                  "Поворот",
-                  "Движение боком"
-                ],
-                [
-                  "Расположение интерфейса",
-                  "Классическое",
-                  "По центру"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Что подойдёт вам?",
-              "punkte": [
-                "Хотите ощущения 2004 года: берите Classic. Задания ищете сами, сумки сортируете сами, A/D поворачивают камеру.",
-                "Играете вечером всего часок: берите Enhanced. Цели заданий на карте и одна большая сумка экономят много времени.",
-                "Отдельные вещи вроде HD-моделей можно включить в любой момент — независимо от того, с чего вы начали."
               ]
             }
           ]
