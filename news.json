@@ -1,7 +1,57 @@
 {
-  "stand": "2026-12-05",
+  "stand": "2026-12-06",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-06-spielzeit-kauf-verzoegert",
+      "datum": "2026-12-06",
+      "kat": "Bugs",
+      "titel": "Spielzeit gekauft, aber nicht freigeschaltet: Blizzard hat den Fehler behoben",
+      "text": "Am 4. Dezember wurde bei einigen Spielern gekaufte Spielzeit für WoW Forever erst mit langer Verzögerung gutgeschrieben. Laut Blizzard ist das Problem inzwischen behoben, neue Käufe sollen wieder ohne Wartezeit ankommen. Blizzard hat sich für die Unannehmlichkeiten entschuldigt.",
+      "tipp": "Fehlt euch gekaufte Spielzeit trotzdem noch, prüft euren Battle.net-Account und wendet euch an den Blizzard-Kundendienst.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Wowhead – Blizzard Fixed Game Time Purchasing Issue",
+          "url": "https://www.wowhead.com/forever/news/blizzard-fixed-game-time-purchasing-issue-384109"
+        },
+        {
+          "name": "Blizzard-Forum – Subscription Purchase Issue - December 4",
+          "url": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601/1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Bugs",
+          "titel": "Game time bought but not applied: Blizzard has fixed the issue",
+          "text": "On December 4, some players had to wait a long time before game time they bought for WoW Forever was added to their accounts. According to Blizzard the problem has now been resolved, and new purchases should arrive without delay again. Blizzard apologized for the inconvenience.",
+          "tipp": "If game time you paid for is still missing, check your Battle.net account and contact Blizzard Customer Support.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Bugs",
+          "titel": "Temps de jeu acheté mais pas crédité : Blizzard a corrigé le problème",
+          "text": "Le 4 décembre, certains joueurs ont dû attendre longtemps avant que le temps de jeu acheté pour WoW Forever soit ajouté à leur compte. Selon Blizzard, le problème est désormais résolu et les nouveaux achats devraient de nouveau arriver sans délai. Blizzard s'est excusé pour la gêne occasionnée.",
+          "tipp": "S'il vous manque encore du temps de jeu payé, vérifiez votre compte Battle.net et contactez le support client de Blizzard.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Errores",
+          "titel": "Tiempo de juego comprado pero sin aplicar: Blizzard ha solucionado el problema",
+          "text": "El 4 de diciembre, algunos jugadores tuvieron que esperar mucho hasta que el tiempo de juego comprado para WoW Forever se añadió a su cuenta. Según Blizzard, el problema ya está resuelto y las nuevas compras deberían llegar de nuevo sin retraso. Blizzard pidió disculpas por las molestias.",
+          "tipp": "Si todavía te falta tiempo de juego que pagaste, revisa tu cuenta de Battle.net y contacta con el soporte de Blizzard.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "Ошибки",
+          "titel": "Игровое время куплено, но не зачислено: Blizzard исправила ошибку",
+          "text": "4 декабря у некоторых игроков купленное игровое время для WoW Forever зачислялось на аккаунт с большой задержкой. По словам Blizzard, проблема уже устранена, и новые покупки снова должны приходить без ожидания. Blizzard извинилась за неудобства.",
+          "tipp": "Если оплаченное игровое время всё ещё не появилось, проверьте свой аккаунт Battle.net и обратитесь в службу поддержки Blizzard.",
+          "inhalt": []
+        }
+      }
+    },
     {
       "id": "2026-12-05-klassen-tuning-4-7-dezember",
       "datum": "2026-12-05",
@@ -10116,112 +10166,6 @@
                 "Анонсировано без сроков: новые рейды и подземелья, обновления PvP, новые задания для уровней 1–60, хардкор и переработанный известный рейд.",
                 "Домом останутся Восточные королевства и Калимдор, новые столицы не планируются.",
                 "Короткие вылазки в Нордскол или Пандарию упоминались лишь как идея — ничего из этого не анонсировано."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-keine-deutschen-server",
-      "datum": "2026-11-02",
-      "kat": "System",
-      "titel": "Keine deutschen Server – die Sprache entscheidet",
-      "text": "In Forever wählst du keinen einzelnen Server, sondern nur einen Servertyp; alle Spieler eines Typs teilen sich in Europa einen großen Mega-Server. Eigene deutsche Realms gibt es laut MeinMMO nicht – stattdessen werden die Welten nach der eingestellten Sprache aufgeteilt.",
-      "tipp": "Stell vor dem ersten Login Deutsch als bevorzugte Sprache ein, dann triffst du vor allem deutschsprachige Spieler.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Das Wichtigste zur Serverwahl",
-          "punkte": [
-            "Der Servertyp (Normal, PvP, Rollenspiel, Rollenspiel-PvP) ist pro Charakter verbindlich – wechseln geht nicht, nur mit einem neuen Charakter.",
-            "In Schlachtfeldern triffst du auch Spieler anderer Servertypen.",
-            "Die bevorzugte Sprache lässt sich später in den Optionen ändern.",
-            "Charaktere haben Vor- und Nachnamen; die Kombination gilt über alle Servertypen hinweg und gehört nur dir.",
-            "Unpassende Namen können laut MeinMMO bis zum Verlust des Accounts führen."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "MeinMMO",
-          "url": "https://mein-mmo.de/wow-forever-wahl-des-servers-funktioniert/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "No German servers – your language decides",
-          "text": "In Forever you don't pick a single server, only a server type; in Europe, all players of a type share one big mega-server. According to MeinMMO there are no separate German realms – instead, the worlds are split by the language you have set.",
-          "tipp": "Set your preferred language before your first login, then you'll mostly meet players who speak it.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "The essentials about choosing a server",
-              "punkte": [
-                "The server type (Normal, PvP, Roleplay, Roleplay PvP) is fixed per character – you can't switch, only with a new character.",
-                "In battlegrounds you also meet players from other server types.",
-                "The preferred language can be changed later in the options.",
-                "Characters have first and last names; the combination applies across all server types and belongs only to you.",
-                "According to MeinMMO, inappropriate names can even lead to losing your account."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Pas de serveurs allemands : c'est la langue qui décide",
-          "text": "Dans Forever, tu ne choisis pas un serveur précis, seulement un type de serveur ; tous les joueurs d'un même type en Europe partagent un grand méga-serveur. Selon MeinMMO, il n'y a pas de royaumes allemands dédiés : les mondes sont répartis selon la langue choisie.",
-          "tipp": "Avant ta première connexion, règle ta langue préférée sur le français : tu croiseras ainsi surtout des joueurs francophones.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "L'essentiel sur le choix du serveur",
-              "punkte": [
-                "Le type de serveur (Normal, JcJ, Jeu de rôle, Jeu de rôle JcJ) est définitif pour chaque personnage : impossible d'en changer, seulement de créer un nouveau personnage.",
-                "Dans les champs de bataille, tu croises aussi des joueurs d'autres types de serveurs.",
-                "La langue préférée peut être modifiée plus tard dans les options.",
-                "Les personnages ont un prénom et un nom ; la combinaison est valable sur tous les types de serveurs et t'appartient.",
-                "Selon MeinMMO, les noms inappropriés peuvent aller jusqu'à entraîner la perte du compte."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Sin servidores alemanes: manda el idioma",
-          "text": "En Forever no eliges un servidor concreto, sino solo un tipo de servidor; todos los jugadores de un mismo tipo comparten un gran megaservidor en Europa. Según MeinMMO, no hay reinos alemanes propios: los mundos se dividen según el idioma configurado.",
-          "tipp": "Antes de iniciar sesión por primera vez, configura el alemán como idioma preferido y te cruzarás sobre todo con jugadores germanohablantes.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Lo esencial sobre la elección de servidor",
-              "punkte": [
-                "El tipo de servidor (Normal, JcJ, Rol, Rol JcJ) es definitivo para cada personaje: no se puede cambiar, solo crear un personaje nuevo.",
-                "En los campos de batalla te encontrarás también con jugadores de otros tipos de servidor.",
-                "El idioma preferido se puede cambiar más tarde en las opciones.",
-                "Los personajes tienen nombre y apellido; la combinación es válida en todos los tipos de servidor y es solo tuya.",
-                "Según MeinMMO, los nombres inapropiados pueden acarrear incluso la pérdida de la cuenta."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Немецких серверов нет — всё решает язык",
-          "text": "В Forever вы выбираете не отдельный сервер, а только тип сервера; все игроки одного типа в Европе делят один большой мегасервер. Отдельных немецких игровых миров, по данным MeinMMO, не будет — вместо этого миры делятся по выбранному языку.",
-          "tipp": "Перед первым входом выберите немецкий в качестве предпочитаемого языка, тогда вы будете встречать в основном немецкоговорящих игроков.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Главное о выборе сервера",
-              "punkte": [
-                "Тип сервера (обычный, PvP, ролевой, ролевой PvP) привязан к персонажу — сменить его нельзя, только создать нового персонажа.",
-                "На полях боя вы встретите и игроков с других типов серверов.",
-                "Предпочитаемый язык можно позже изменить в настройках.",
-                "У персонажей есть имя и фамилия; сочетание уникально для всех типов серверов и принадлежит только вам.",
-                "Неподобающие имена, по данным MeinMMO, могут привести к потере аккаунта."
               ]
             }
           ]
