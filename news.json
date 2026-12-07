@@ -1,7 +1,180 @@
 {
-  "stand": "2026-12-06",
+  "stand": "2026-12-07",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-07-raid-podcast-onyxia-immunitaeten",
+      "datum": "2026-12-07",
+      "kat": "Raids",
+      "top": true,
+      "titel": "Raid-Podcast: Onyxia doch leicht verändert, kein Raidboss ist immun gegen Schaden",
+      "text": "Kurz vor dem Raid-Start haben die Entwickler im offiziellen WoW-Forever-Podcast weitere Details verraten. Laut Wowhead sagte Senior Game Designer Rowan Ryder, Onyxias Hort sei keine 1:1-Kopie des Originals: Der Kampf wurde auf Forever abgestimmt und der Tiefe Atem überarbeitet, soll sich aber ähnlich spielen. Außerdem hat keiner der Bosse in den drei ersten Raids eine Schadens-Immunität.",
+      "tipp": "Plant für Onyxia anfangs mit vollen 40 Spielern – kleinere Gruppen sollen laut Blizzard erst mit besserer Ausrüstung realistisch werden.",
+      "video": {
+        "youtube": "SmBvffj7unk",
+        "titel": "WoW Forever's First Raid: What the Devs Revealed (Bosses, Rep Gates, Spider Fight)"
+      },
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Das Wichtigste aus dem Podcast",
+          "punkte": [
+            "Onyxias Hort: laut Rowan Ryder „einige ziemlich subtile Änderungen“ – Werte für Forever angepasst und der Tiefe Atem aufgeräumt (laut Wowhead).",
+            "Laut Jay Hartman solltet ihr zu Beginn mit vollen 40 Spielern kommen; wenn die Spieler stärker werden, soll Onyxia auch mit weniger Leuten machbar sein.",
+            "Kein Boss in Barrow Deeps, Hyjalgipfel und Onyxias Hort ist immun gegen Schaden – Blutungen von Schurken und Wildheitsdruiden wirken überall. Trash-Gegner können aber teilweise immun sein.",
+            "Mindestens ein Boss ist mit einer bestimmten Klasse deutlich leichter, Pflicht ist sie aber nicht. Verlangsamen sowie Flüche oder Gifte entfernen kann auch im 10er helfen.",
+            "Barrow Deeps: Bis sich die Tür zu den letzten drei Bossen öffnet, dauert es laut Lead Encounter Designer Michael Nuthals „wahrscheinlich mehr als eine Woche“; wann genau, ist von Spieler zu Spieler verschieden.",
+            "Alle drei Raids werden wöchentlich zurückgesetzt – auch der 10-Spieler-Raid Barrow Deeps, anders als die kleinen Raids in Classic mit drei Tagen."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead – Blizzard Clarifies Onyxia Encounter in Latest WoW: Forever Podcast",
+          "url": "https://www.wowhead.com/forever/news/blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast-384076"
+        },
+        {
+          "name": "Blizzard-Forum – The WoW Forever Podcast: Episode 9 - Get Ready for Raiding",
+          "url": "https://us.forums.blizzard.com/en/wow/t/2437758/1"
+        },
+        {
+          "name": "wowforever.be – Podcast episode 9: the Barrow Deeps door takes over a week",
+          "url": "https://wowforever.be/news/podcast-episode-9-the-barrow-deeps-door-takes-over-a-week/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Raid podcast: Onyxia slightly changed after all, no raid boss is immune to damage",
+          "text": "Shortly before the raids open, the developers shared more details on the official WoW Forever podcast. According to Wowhead, Senior Game Designer Rowan Ryder said Onyxia's Lair is not a 1:1 copy of the original: the fight has been tuned for Forever and Deep Breath reworked, but it should still play similarly. On top of that, none of the bosses in the first three raids has a damage immunity.",
+          "tipp": "Plan on a full 40 players for Onyxia at first – according to Blizzard, smaller groups should only become realistic with better gear.",
+          "video_titel": "WoW Forever's First Raid: What the Devs Revealed (Bosses, Rep Gates, Spider Fight)",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Key points from the podcast",
+              "punkte": [
+                "Onyxia's Lair: according to Rowan Ryder, \"some fairly subtle changes\" – tuning adjusted for Forever and Deep Breath cleaned up (according to Wowhead).",
+                "According to Jay Hartman, you should bring a full 40 players at first; as players get stronger, Onyxia should become doable with fewer people.",
+                "No boss in Barrow Deeps, Hyjal Summit and Onyxia's Lair is immune to damage – Rogue and Feral Druid bleeds work everywhere. Some trash mobs can still be immune.",
+                "At least one boss is much easier with a certain class, but it isn't required. Slows and curse or poison removal can help even in the 10-player raid.",
+                "Barrow Deeps: according to Lead Encounter Designer Michael Nuthals, it will \"probably\" take more than a week until the door to the last three bosses opens; the exact timing differs from player to player.",
+                "All three raids reset weekly – including the 10-player Barrow Deeps, unlike the small raids in Classic with their three-day reset."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Podcast raids : Onyxia légèrement modifiée finalement, aucun boss de raid n'est immunisé aux dégâts",
+          "text": "Peu avant l'ouverture des raids, les développeurs ont donné de nouveaux détails dans le podcast officiel de WoW Forever. D'après Wowhead, le Senior Game Designer Rowan Ryder a expliqué que le Repaire d'Onyxia n'est pas une copie 1:1 de l'original : le combat a été ajusté pour Forever et le Souffle profond retravaillé, mais il devrait se jouer de façon similaire. En plus, aucun boss des trois premiers raids n'a d'immunité aux dégâts.",
+          "tipp": "Prévoyez 40 joueurs au complet pour Onyxia au début – selon Blizzard, des groupes plus petits ne deviendront réalistes qu'avec un meilleur équipement.",
+          "video_titel": "Le premier raid de WoW Forever : ce que les développeurs ont révélé (boss, réputation, combat contre l'araignée)",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "L'essentiel du podcast",
+              "punkte": [
+                "Repaire d'Onyxia : selon Rowan Ryder, « quelques changements assez subtils » – valeurs ajustées pour Forever et Souffle profond nettoyé (d'après Wowhead).",
+                "Selon Jay Hartman, il faut venir à 40 joueurs au complet au début ; à mesure que les joueurs se renforcent, Onyxia devrait être faisable avec moins de monde.",
+                "Aucun boss de Barrow Deeps, du Sommet d'Hyjal et du Repaire d'Onyxia n'est immunisé aux dégâts – les saignements des voleurs et des druides farouches fonctionnent partout. Certains monstres de trash peuvent toutefois être immunisés.",
+                "Au moins un boss est nettement plus facile avec une certaine classe, mais elle n'est pas obligatoire. Ralentissements et retrait de malédictions ou de poisons peuvent aider, même en raid à 10.",
+                "Barrow Deeps : selon le Lead Encounter Designer Michael Nuthals, il faudra « probablement » plus d'une semaine avant que la porte des trois derniers boss s'ouvre ; le moment exact varie d'un joueur à l'autre.",
+                "Les trois raids sont réinitialisés chaque semaine – y compris Barrow Deeps à 10 joueurs, contrairement aux petits raids de Classic réinitialisés tous les trois jours."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Podcast de bandas: Onyxia sí cambia un poco y ningún jefe de banda es inmune al daño",
+          "text": "Poco antes de que abran las bandas, los desarrolladores dieron más detalles en el podcast oficial de WoW Forever. Según Wowhead, el Senior Game Designer Rowan Ryder dijo que la Guarida de Onyxia no es una copia 1:1 del original: el combate se ha ajustado para Forever y Aliento profundo se ha rehecho, aunque debería jugarse de forma parecida. Además, ninguno de los jefes de las tres primeras bandas tiene inmunidad al daño.",
+          "tipp": "Al principio, planificad Onyxia con 40 jugadores completos: según Blizzard, los grupos más pequeños solo serán realistas con mejor equipo.",
+          "video_titel": "La primera banda de WoW Forever: lo que revelaron los desarrolladores (jefes, reputación, combate de la araña)",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Lo más importante del podcast",
+              "punkte": [
+                "Guarida de Onyxia: según Rowan Ryder, «algunos cambios bastante sutiles»: valores ajustados para Forever y Aliento profundo pulido (según Wowhead).",
+                "Según Jay Hartman, al principio conviene ir con 40 jugadores completos; a medida que los jugadores se hagan más fuertes, Onyxia debería poder hacerse con menos gente.",
+                "Ningún jefe de Barrow Deeps, la Cima Hyjal y la Guarida de Onyxia es inmune al daño: los sangrados de pícaros y druidas feral funcionan en todos. Algunos bichos de trash sí pueden ser inmunes.",
+                "Al menos un jefe es mucho más fácil con cierta clase, pero no es obligatoria. Ralentizar y quitar maldiciones o venenos puede ayudar incluso en la banda de 10.",
+                "Barrow Deeps: según el Lead Encounter Designer Michael Nuthals, «probablemente» pasará más de una semana hasta que se abra la puerta de los tres últimos jefes; el momento exacto varía de un jugador a otro.",
+                "Las tres bandas se reinician cada semana, incluida Barrow Deeps de 10 jugadores, a diferencia de las bandas pequeñas de Classic, que se reinician cada tres días."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Рейдовый подкаст: Ониксия всё же немного изменена, ни один рейдовый босс не имеет иммунитета к урону",
+          "text": "Незадолго до открытия рейдов разработчики поделились новыми подробностями в официальном подкасте WoW Forever. По данным Wowhead, старший геймдизайнер Rowan Ryder сказал, что Логово Ониксии — не копия оригинала 1:1: бой настроен под Forever, а Глубокий вдох переработан, но играться он должен похоже. Кроме того, ни у одного босса в первых трёх рейдах нет иммунитета к урону.",
+          "tipp": "Поначалу планируйте Ониксию полным составом из 40 игроков — по словам Blizzard, меньшие группы станут реальными только с лучшей экипировкой.",
+          "video_titel": "Первый рейд WoW Forever: что рассказали разработчики (боссы, репутация, бой с пауком)",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Главное из подкаста",
+              "punkte": [
+                "Логово Ониксии: по словам Rowan Ryder, «несколько довольно тонких изменений» — параметры подогнаны под Forever, Глубокий вдох доработан (по данным Wowhead).",
+                "По словам Jay Hartman, поначалу стоит приходить полным составом из 40 игроков; по мере роста силы игроков Ониксию можно будет пройти и меньшим числом.",
+                "Ни один босс в Barrow Deeps, на Вершине Хиджала и в Логове Ониксии не имеет иммунитета к урону — кровотечения разбойников и друидов-ферал работают везде. Часть трэша при этом может быть невосприимчива.",
+                "Как минимум один босс заметно проще с определённым классом, но он не обязателен. Замедления и снятие проклятий или ядов могут помочь даже в рейде на 10.",
+                "Barrow Deeps: по словам ведущего дизайнера боёв Michael Nuthals, до открытия двери к последним трём боссам пройдёт «вероятно» больше недели; точный срок у каждого игрока свой.",
+                "Все три рейда сбрасываются раз в неделю — включая Barrow Deeps на 10 игроков, в отличие от малых рейдов Classic со сбросом раз в три дня."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-07-dunkelmond-kartendecks-spaeter",
+      "datum": "2026-12-07",
+      "kat": "Events",
+      "titel": "Dunkelmond-Jahrmarkt: Kartendecks gibt es in WoW Forever noch nicht",
+      "text": "Wer schon Dunkelmond-Karten sammelt, muss sich gedulden: Laut einer Antwort von Blizzard (Yryadorne) im EU-Forum sollen die Kartendecks so früh im Spiel noch nicht verfügbar sein. Die Decks lassen sich daher nicht zusammensetzen, und die zugehörigen Quests starten nicht; laut Warcraft Tavern kommen Decks und die Schmuckstücke für Stufe 60 später, ein Datum gibt es nicht. Der Jahrmarkt selbst steht laut Warcraft Tavern ab dem 7. Dezember in Mulgore.",
+      "tipp": "Gefundene Dunkelmond-Karten nicht verkaufen – legt sie auf die Bank, bis Blizzard die Decks freischaltet.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Warcraft Tavern – Darkmoon Card Decks Are Not Yet Available in WoW Forever",
+          "url": "https://www.warcrafttavern.com/forever/news/darkmoon-card-decks-are-not-yet-available-in-wow-forever/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Events",
+          "titel": "Darkmoon Faire: card decks aren't available in WoW Forever yet",
+          "text": "If you're already collecting Darkmoon cards, you'll have to be patient: according to a Blizzard reply (Yryadorne) on the EU forums, the card decks aren't supposed to be available this early in the game. That means the decks can't be assembled and their quests won't start; according to Warcraft Tavern, the decks and their level 60 trinkets will come later, with no date given. According to Warcraft Tavern, the Faire itself is in Mulgore from December 7.",
+          "tipp": "Don't sell Darkmoon cards you find – put them in the bank until Blizzard unlocks the decks.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Événements",
+          "titel": "Foire de Sombrelune : les decks de cartes ne sont pas encore disponibles dans WoW Forever",
+          "text": "Si vous collectionnez déjà les cartes de Sombrelune, il faudra patienter : selon une réponse de Blizzard (Yryadorne) sur le forum EU, les decks ne sont pas censés être disponibles si tôt dans le jeu. Les decks ne peuvent donc pas être assemblés et leurs quêtes ne se lancent pas ; d'après Warcraft Tavern, les decks et leurs bijoux niveau 60 arriveront plus tard, sans date annoncée. Toujours d'après Warcraft Tavern, la Foire elle-même s'installe à Mulgore à partir du 7 décembre.",
+          "tipp": "Ne vendez pas les cartes de Sombrelune que vous trouvez – gardez-les en banque jusqu'à ce que Blizzard débloque les decks.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Eventos",
+          "titel": "Feria de la Luna Negra: los mazos de cartas aún no están disponibles en WoW Forever",
+          "text": "Si ya estáis coleccionando cartas de la Luna Negra, tocará esperar: según una respuesta de Blizzard (Yryadorne) en el foro de la UE, los mazos no deberían estar disponibles tan pronto en el juego. Por eso no se pueden completar los mazos y sus misiones no se activan; según Warcraft Tavern, los mazos y sus abalorios de nivel 60 llegarán más adelante, sin fecha. También según Warcraft Tavern, la Feria se instala en Mulgore a partir del 7 de diciembre.",
+          "tipp": "No vendáis las cartas de la Luna Negra que encontréis: guardadlas en el banco hasta que Blizzard active los mazos.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "События",
+          "titel": "Ярмарка Новолуния: колоды карт в WoW Forever пока недоступны",
+          "text": "Если вы уже собираете карты Новолуния, придётся подождать: по ответу Blizzard (Yryadorne) на форуме EU, колоды не должны быть доступны так рано. Поэтому собрать колоду нельзя, а связанные задания не запускаются; по данным Warcraft Tavern, колоды и аксессуары 60-го уровня появятся позже, дата не названа. По данным Warcraft Tavern, сама ярмарка с 7 декабря стоит в Мулгоре.",
+          "tipp": "Не продавайте найденные карты Новолуния — храните их в банке, пока Blizzard не откроет колоды.",
+          "inhalt": []
+        }
+      }
+    },
     {
       "id": "2026-12-06-spielzeit-kauf-verzoegert",
       "datum": "2026-12-06",
@@ -56,7 +229,6 @@
       "id": "2026-12-05-klassen-tuning-4-7-dezember",
       "datum": "2026-12-05",
       "kat": "Klassen",
-      "top": true,
       "titel": "Großes Klassen-Tuning vor dem Raidstart: Jäger schwächer, Schurken deutlich stärker",
       "text": "Blizzard hat am 4. Dezember eine Runde Klassen-Anpassungen angekündigt, weil sich bei Spielern auf Stufe 60 große Unterschiede gezeigt haben. Die Jäger-Nerfs sind schon mit den Hotfixes vom 4. Dezember live, der Rest soll bis Montag, 7. Dezember, folgen. Schurken, Schatten-Priester und Schamanen machen mehr Schaden, Paladin- und Bären-Tanks werden umgebaut.",
       "tipp": "Testet euer Raid-Setup schon vor dem 10. Dezember – vor allem Jäger, denn Salve hat jetzt eine Abklingzeit und Einsamer Wolf bringt weniger.",
@@ -10008,167 +10180,6 @@
           "text": "Согласно уведомлению в лаунчере Battle.net, в среду, 4 ноября, с 19:00 по немецкому времени Forever будет недоступна из-за технических работ. Около полуночи она должна заработать — как раз к времени старта.",
           "tipp": "Скачайте обновления игры до 19:00, тогда в полночь останется только нажать «Играть».",
           "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-03-schamanen-protest",
-      "datum": "2026-11-03",
-      "kat": "Klassen",
-      "titel": "Schamanen-Discord aus Protest gesperrt",
-      "text": "Laut PC Games haben die Moderatoren des Classic-Schamanen-Discords den Server gesperrt: Man kann beitreten, aber nichts mehr schreiben. Damit wollen sie offenbar Druck machen, damit Blizzard die Änderungen zurücknimmt. Eine Reaktion von Blizzard gibt es noch nicht.",
-      "tipp": "Wenn du Schamane spielen willst, probier die neuen Talente erst selbst aus, bevor du umplanst.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "PC Games",
-          "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Forever-Klassenaenderungen-Balancing-Schamanen-Discord-gesperrt-1558750/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Classes",
-          "titel": "Shaman Discord locked in protest",
-          "text": "According to PC Games, the moderators of the Classic shaman Discord have locked the server: you can join, but you can no longer write. Apparently they want to put pressure on Blizzard to reverse the changes. Blizzard has not responded yet.",
-          "tipp": "If you want to play a shaman, try the new talents yourself first before changing your plans.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Classes",
-          "titel": "Discord des chamans fermé en signe de protestation",
-          "text": "Selon PC Games, les modérateurs du Discord des chamans Classic ont verrouillé le serveur : on peut le rejoindre, mais plus rien n'y est écrit. Ils veulent apparemment faire pression sur Blizzard pour qu'il annule les changements. Blizzard n'a pas encore réagi.",
-          "tipp": "Si tu veux jouer chaman, teste d'abord les nouveaux talents toi-même avant de tout replanifier.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Clases",
-          "titel": "El Discord de chamanes, bloqueado en señal de protesta",
-          "text": "Según PC Games, los moderadores del Discord de chamanes de Classic han bloqueado el servidor: se puede entrar, pero ya no se puede escribir. Al parecer quieren presionar a Blizzard para que revierta los cambios. Blizzard aún no ha reaccionado.",
-          "tipp": "Si quieres jugar chamán, prueba tú mismo los nuevos talentos antes de replantearte nada.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Классы",
-          "titel": "Дискорд шаманов закрыт в знак протеста",
-          "text": "По данным PC Games, модераторы дискорда шаманов Classic закрыли сервер: зайти можно, а писать — нет. Судя по всему, так они хотят надавить на Blizzard, чтобы та отменила изменения. Реакции Blizzard пока нет.",
-          "tipp": "Если хотите играть за шамана, сначала сами попробуйте новые таланты, а потом уже перестраивайте планы.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-02-updates-alle-vier-monate",
-      "datum": "2026-11-02",
-      "kat": "System",
-      "titel": "Große Updates etwa alle vier Monate",
-      "text": "Laut Designer Kris Zierhut (Interview mit IGN) soll Forever ungefähr alle vier Monate ein großes Update bekommen – also rund drei pro Jahr. Dazwischen sind kleinere Freischaltungen über einen Event-Kalender geplant; was genau kommt, ist noch nicht bekannt.",
-      "tipp": "Kein Grund zur Eile: Bei diesem Tempo hast du zwischen den Updates genug Zeit, in Ruhe zu leveln und Dungeons nachzuholen.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Was bisher bekannt ist",
-          "punkte": [
-            "Großes Update etwa alle 17 Wochen (ca. drei pro Jahr) – ob das eine feste Regel oder nur ein Ziel ist, ist offen.",
-            "Kleinere Inhalte sollen ein, zwei oder drei Monate nach einem Patch über einen Event-Kalender freigeschaltet werden.",
-            "Die ersten Raids öffnen am 9. Dezember; das erste große Update wird laut IGN im Frühjahr 2027 erwartet – ein Datum hat Blizzard nicht bestätigt.",
-            "Angekündigt ohne Termin: weitere Raids und Dungeons, PvP-Updates, neue Quests für Stufe 1–60, Hardcore und ein überarbeiteter bekannter Raid.",
-            "Die Östlichen Königreiche und Kalimdor bleiben die Heimat, neue Hauptstädte sind nicht geplant.",
-            "Kurze Ausflüge nach Nordend oder Pandaria wurden nur als Idee erwähnt – nichts davon ist angekündigt."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "GamerFuzion (nach IGN)",
-          "url": "https://www.gamerfuzion.com/world-of-warcraft-forever-update-schedule-every-four-months-northrend-pandaria/"
-        },
-        {
-          "name": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-update-schedule-will-be-a-little-more-laid-back-than-the-main-mmo/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Big updates about every four months",
-          "text": "According to designer Kris Zierhut (interview with IGN), Forever is supposed to get a big update roughly every four months – so about three per year. In between, smaller unlocks are planned via an event calendar; what exactly will come is not known yet.",
-          "tipp": "No need to rush: at this pace you have enough time between updates to level calmly and catch up on dungeons.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "What is known so far",
-              "punkte": [
-                "A big update about every 17 weeks (about three per year) – whether that is a fixed rule or just a goal is open.",
-                "Smaller content is supposed to be unlocked one, two or three months after a patch via an event calendar.",
-                "The first raids open on December 9; according to IGN the first big update is expected in spring 2027 – Blizzard has not confirmed a date.",
-                "Announced without a date: more raids and dungeons, PvP updates, new quests for levels 1–60, Hardcore and a reworked well-known raid.",
-                "The Eastern Kingdoms and Kalimdor remain home, no new capital cities are planned.",
-                "Short trips to Northrend or Pandaria were only mentioned as an idea – none of it has been announced."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "De grosses mises à jour environ tous les quatre mois",
-          "text": "D'après le designer Kris Zierhut (interview avec IGN), Forever doit recevoir une grosse mise à jour environ tous les quatre mois, soit à peu près trois par an. Entre-temps, des déblocages plus petits sont prévus via un calendrier d'événements ; on ne sait pas encore ce qui viendra exactement.",
-          "tipp": "Pas de panique : à ce rythme, tu as largement le temps de level tranquillement et de rattraper les donjons entre les mises à jour.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Ce que l'on sait pour l'instant",
-              "punkte": [
-                "Une grosse mise à jour toutes les 17 semaines environ (à peu près trois par an) : on ne sait pas s'il s'agit d'une règle fixe ou seulement d'un objectif.",
-                "Des contenus plus petits doivent être débloqués un, deux ou trois mois après un patch via un calendrier d'événements.",
-                "Les premiers raids ouvrent le 9 décembre ; selon IGN, la première grosse mise à jour est attendue au printemps 2027, mais Blizzard n'a confirmé aucune date.",
-                "Annoncés sans date : d'autres raids et donjons, des mises à jour JcJ, de nouvelles quêtes pour les niveaux 1 à 60, le Hardcore et un raid connu remanié.",
-                "Les Royaumes de l'est et Kalimdor restent le terrain de jeu, aucune nouvelle capitale n'est prévue.",
-                "De courtes escapades en Norfendre ou à Pandaria n'ont été évoquées que comme idée : rien n'a été annoncé."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Grandes actualizaciones aproximadamente cada cuatro meses",
-          "text": "Según el diseñador Kris Zierhut (entrevista con IGN), Forever recibirá una gran actualización más o menos cada cuatro meses, es decir, unas tres al año. Entre medias hay previstos desbloqueos menores mediante un calendario de eventos; aún no se sabe qué llegará exactamente.",
-          "tipp": "No hay prisa: a este ritmo tendrás tiempo de sobra entre actualizaciones para subir de nivel con calma y ponerte al día con las mazmorras.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Lo que se sabe hasta ahora",
-              "punkte": [
-                "Gran actualización cada 17 semanas aproximadamente (unas tres al año); no está claro si es una regla fija o solo un objetivo.",
-                "El contenido menor se desbloqueará uno, dos o tres meses después de un parche mediante un calendario de eventos.",
-                "Las primeras bandas abren el 9 de diciembre; según IGN, la primera gran actualización se espera para la primavera de 2027, aunque Blizzard no ha confirmado fecha.",
-                "Anunciado sin fecha: más bandas y mazmorras, actualizaciones de JcJ, nuevas misiones para los niveles 1-60, Hardcore y una banda conocida rehecha.",
-                "Los Reinos del Este y Kalimdor seguirán siendo el hogar; no se planean nuevas capitales.",
-                "Las breves escapadas a Rasganorte o Pandaria solo se mencionaron como idea; no hay nada anunciado."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Крупные обновления примерно раз в четыре месяца",
-          "text": "По словам дизайнера Криса Зирхута (интервью IGN), Forever будет получать крупное обновление примерно раз в четыре месяца — то есть около трёх в год. В промежутках планируются небольшие разблокировки через календарь событий; что именно появится, пока неизвестно.",
-          "tipp": "Спешить некуда: при таком темпе между обновлениями хватит времени спокойно качаться и наверстать подземелья.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Что известно на данный момент",
-              "punkte": [
-                "Крупное обновление примерно раз в 17 недель (около трёх в год) — правило это или просто цель, неизвестно.",
-                "Небольшой контент должен открываться через календарь событий спустя один, два или три месяца после патча.",
-                "Первые рейды откроются 9 декабря; первое крупное обновление, по данным IGN, ожидается весной 2027 года — дату Blizzard не подтверждала.",
-                "Анонсировано без сроков: новые рейды и подземелья, обновления PvP, новые задания для уровней 1–60, хардкор и переработанный известный рейд.",
-                "Домом останутся Восточные королевства и Калимдор, новые столицы не планируются.",
-                "Короткие вылазки в Нордскол или Пандарию упоминались лишь как идея — ничего из этого не анонсировано."
-              ]
-            }
-          ]
         }
       }
     }
