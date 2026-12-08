@@ -1,12 +1,132 @@
 {
-  "stand": "2026-12-07",
+  "stand": "2026-12-08",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-08-hotfixes-7-dezember",
+      "datum": "2026-12-08",
+      "kat": "Patch",
+      "top": true,
+      "titel": "Hotfixes vom 7. Dezember: Klassen-Tuning ist live, Boss-Beute nur noch für Anwesende",
+      "text": "Mit den Hotfixes vom 7. Dezember ist das angekündigte Klassen-Tuning für Schurken, Paladine, Bären-Druiden, Schatten-Priester und Schamanen im Spiel. Außerdem hat Blizzard einige Priester- und Jäger-Talente aus einer frühen Entwicklungsphase gesperrt, die versehentlich wählbar waren – die dort verteilten Punkte wurden zurückerstattet. Seelengebundene Boss-Beute, auch aus der Tributtruhe in Düsterbruch, bekommen jetzt nur noch Spieler, die beim Tod des Bosses dabei waren.",
+      "tipp": "Schaut vor dem Raid-Start kurz in euren Talentbaum – wenn Punkte zurückerstattet wurden, müsst ihr sie neu verteilen.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Die wichtigsten Änderungen",
+          "punkte": [
+            "Klassen: Das am 4. Dezember angekündigte Tuning für Druide, Paladin, Priester, Schurke und Schamane ist live – die Werte stehen in unserer Meldung vom 5. Dezember.",
+            "Klassen: Einige Priester- und Jäger-Talente aus der frühen Entwicklung waren versehentlich erreichbar; Blizzard hat sie entfernt und die Punkte erstattet. Welche Talente es waren, nennt Blizzard nicht.",
+            "Laut Blizzard soll weiteres Tuning folgen, wenn mehr Spieler Stufe 60 erreichen und bessere Ausrüstung haben.",
+            "Dungeons: Seelengebundene Boss-Belohnungen, auch die Tributtruhe in Düsterbruch, gehen nur noch an Spieler, die beim Bosstod anwesend waren.",
+            "Gegenstände: Tränke der Dämonen- und Wildtiertötung geben jetzt auch Distanzangriffskraft; Whitemane's Chapeau verkürzt die Zauberzeit von Wiederbeleben wieder.",
+            "Berufe: Pattern: Cenarion Herb Bag steht jetzt bei Mishta im Angebot.",
+            "Quests: Bei „A Taste of Flame“ (Brennende Steppe) bekommt jetzt die ganze Gruppe die Black Dragonflight Molt; im Ödland gibt es mehr Bussarde für „Badlands Reagent Run“."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard News – WoW: Forever Hotfixes, 7. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026"
+        },
+        {
+          "name": "Wowhead – Off-Screen Talents Fixed, Class Tuning Now Live",
+          "url": "https://www.wowhead.com/forever/news/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december-384134"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Hotfixes from December 7: class tuning is live, boss loot only for players present",
+          "text": "With the hotfixes from December 7, the announced class tuning for Rogues, Paladins, bear Druids, Shadow Priests and Shamans is in the game. Blizzard also locked some Priest and Hunter talents from an early development phase that could be picked by mistake – points spent on them were refunded. Bind-on-Pickup boss loot, including the Tribute chest in Dire Maul, now only goes to players who were present when the boss died.",
+          "tipp": "Check your talent tree before the raids open – if points were refunded, you need to spend them again.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "The most important changes",
+              "punkte": [
+                "Classes: The tuning announced on December 4 for Druid, Paladin, Priest, Rogue and Shaman is live – the numbers are in our news post from December 5.",
+                "Classes: Some Priest and Hunter talents from early development were accessible by mistake; Blizzard removed them and refunded the points. Blizzard doesn't say which talents they were.",
+                "According to Blizzard, more tuning will follow as more players reach level 60 and get better gear.",
+                "Dungeons: Bind-on-Pickup boss rewards, including the Tribute chest in Dire Maul, only go to players who were present when the boss died.",
+                "Items: Potions of Demon Slaying and Beast Slaying now also grant ranged attack power; Whitemane's Chapeau reduces the cast time of Revive again.",
+                "Professions: Pattern: Cenarion Herb Bag is now sold by Mishta.",
+                "Quests: In \"A Taste of Flame\" (Burning Steppes) the whole group now gets the Black Dragonflight Molt; the Badlands have more buzzards for \"Badlands Reagent Run\"."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Correctifs du 7 décembre : l'équilibrage des classes est en jeu, butin de boss réservé aux présents",
+          "text": "Avec les correctifs du 7 décembre, l'équilibrage annoncé pour les voleurs, paladins, druides ours, prêtres Ombre et chamans est en jeu. Blizzard a aussi bloqué certains talents de prêtre et de chasseur issus d'une phase de développement précoce, qui étaient sélectionnables par erreur – les points dépensés ont été remboursés. Le butin de boss lié quand ramassé, y compris le coffre du Tribut à Hache-tripes, ne revient plus qu'aux joueurs présents à la mort du boss.",
+          "tipp": "Jetez un œil à votre arbre de talents avant l'ouverture des raids – si des points ont été remboursés, il faut les redistribuer.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Les changements les plus importants",
+              "punkte": [
+                "Classes : l'équilibrage annoncé le 4 décembre pour druide, paladin, prêtre, voleur et chaman est en jeu – les valeurs figurent dans notre article du 5 décembre.",
+                "Classes : certains talents de prêtre et de chasseur du début du développement étaient accessibles par erreur ; Blizzard les a retirés et a remboursé les points. Blizzard ne précise pas de quels talents il s'agit.",
+                "Selon Blizzard, d'autres ajustements suivront quand davantage de joueurs atteindront le niveau 60 avec un meilleur équipement.",
+                "Donjons : les récompenses de boss liées quand ramassées, y compris le coffre du Tribut à Hache-tripes, ne vont qu'aux joueurs présents à la mort du boss.",
+                "Objets : les potions de Tueur de démons et de Tueur de bêtes donnent maintenant aussi de la puissance d'attaque à distance ; Whitemane's Chapeau réduit de nouveau le temps d'incantation de Ressusciter (Revive).",
+                "Métiers : Pattern: Cenarion Herb Bag est désormais vendu par Mishta.",
+                "Quêtes : dans « A Taste of Flame » (Steppes ardentes), tout le groupe reçoit maintenant la Black Dragonflight Molt ; les Terres ingrates comptent plus de busards pour « Badlands Reagent Run »."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Revisiones del 7 de diciembre: el ajuste de clases ya está activo, botín de jefes solo para los presentes",
+          "text": "Con las revisiones del 7 de diciembre, el ajuste de clases anunciado para pícaros, paladines, druidas oso, sacerdotes de Sombras y chamanes ya está en el juego. Blizzard también bloqueó algunos talentos de sacerdote y cazador de una fase temprana de desarrollo que se podían elegir por error; los puntos gastados en ellos se han devuelto. El botín de jefe que se liga al recogerlo, incluido el cofre del Tributo en La Masacre, ahora solo es para los jugadores presentes cuando murió el jefe.",
+          "tipp": "Revisa tu árbol de talentos antes de que abran las bandas: si te devolvieron puntos, tienes que volver a asignarlos.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Los cambios más importantes",
+              "punkte": [
+                "Clases: el ajuste anunciado el 4 de diciembre para druida, paladín, sacerdote, pícaro y chamán ya está activo; los valores están en nuestra noticia del 5 de diciembre.",
+                "Clases: algunos talentos de sacerdote y cazador de los inicios del desarrollo eran accesibles por error; Blizzard los ha quitado y ha devuelto los puntos. Blizzard no dice de qué talentos se trata.",
+                "Según Blizzard, habrá más ajustes cuando más jugadores lleguen al nivel 60 con mejor equipo.",
+                "Mazmorras: las recompensas de jefe que se ligan al recogerlas, incluido el cofre del Tributo en La Masacre, solo van a los jugadores presentes cuando murió el jefe.",
+                "Objetos: las pociones de Matademonios y Matabestias ahora también dan poder de ataque a distancia; Whitemane's Chapeau vuelve a reducir el tiempo de lanzamiento de Revivir (Revive).",
+                "Profesiones: Pattern: Cenarion Herb Bag ya se vende en la tienda de Mishta.",
+                "Misiones: en «A Taste of Flame» (Estepas Ardientes) ahora todo el grupo recibe la Black Dragonflight Molt; en las Tierras Inhóspitas hay más zopilotes para «Badlands Reagent Run»."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Хотфиксы от 7 декабря: балансировка классов вступила в силу, добыча с боссов только для присутствующих",
+          "text": "С хотфиксами от 7 декабря анонсированная балансировка для разбойников, паладинов, друидов-медведей, жрецов Тьмы и шаманов появилась в игре. Кроме того, Blizzard закрыла некоторые таланты жрецов и охотников из ранней стадии разработки, которые по ошибке можно было выбрать, – вложенные в них очки возвращены. Персональная добыча с боссов, включая сундук «Дани» в Забытом Городе, теперь достаётся только игрокам, присутствовавшим при убийстве босса.",
+          "tipp": "Загляните в дерево талантов до открытия рейдов – если очки вернули, их нужно распределить заново.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Главные изменения",
+              "punkte": [
+                "Классы: балансировка друида, паладина, жреца, разбойника и шамана, анонсированная 4 декабря, вступила в силу – цифры есть в нашей новости от 5 декабря.",
+                "Классы: некоторые таланты жрецов и охотников из ранней разработки были доступны по ошибке; Blizzard убрала их и вернула очки. Какие именно таланты, Blizzard не уточняет.",
+                "По словам Blizzard, новые правки последуют, когда больше игроков достигнут 60-го уровня и получат лучшую экипировку.",
+                "Подземелья: персональные награды с боссов, включая сундук «Дани» в Забытом Городе, получают только игроки, присутствовавшие при убийстве босса.",
+                "Предметы: зелья убийцы демонов и убийцы зверей теперь дают и силу атаки дальнего боя; Whitemane's Chapeau снова сокращает время применения Воскрешения (Revive).",
+                "Профессии: Pattern: Cenarion Herb Bag теперь продаётся у Мишты.",
+                "Задания: в «A Taste of Flame» (Пылающие степи) Black Dragonflight Molt теперь получает вся группа; в Бесплодных землях стало больше стервятников для «Badlands Reagent Run»."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-07-raid-podcast-onyxia-immunitaeten",
       "datum": "2026-12-07",
       "kat": "Raids",
-      "top": true,
       "titel": "Raid-Podcast: Onyxia doch leicht verändert, kein Raidboss ist immun gegen Schaden",
       "text": "Kurz vor dem Raid-Start haben die Entwickler im offiziellen WoW-Forever-Podcast weitere Details verraten. Laut Wowhead sagte Senior Game Designer Rowan Ryder, Onyxias Hort sei keine 1:1-Kopie des Originals: Der Kampf wurde auf Forever abgestimmt und der Tiefe Atem überarbeitet, soll sich aber ähnlich spielen. Außerdem hat keiner der Bosse in den drei ersten Raids eine Schadens-Immunität.",
       "tipp": "Plant für Onyxia anfangs mit vollen 40 Spielern – kleinere Gruppen sollen laut Blizzard erst mit besserer Ausrüstung realistisch werden.",
@@ -10130,56 +10250,6 @@
               ]
             }
           ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-03-wartung-vor-start",
-      "datum": "2026-11-03",
-      "kat": "Start",
-      "titel": "Lange Wartung am Mittwochabend vor dem Start",
-      "text": "Laut einem Hinweis im Battle.net-Launcher ist Forever am Mittwoch, 4. November, ab 19 Uhr deutscher Zeit wegen Wartung nicht erreichbar. Gegen Mitternacht soll es wieder losgehen – passend zur Startzeit.",
-      "tipp": "Lade Spiel-Updates schon vor 19 Uhr herunter, dann musst du um Mitternacht nur noch auf „Spielen“ drücken.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "Blizzard-Forum – Hinweis zur Wartung",
-          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-unavailable-until-6-pm-est-on-nov-4th/2397379"
-        },
-        {
-          "name": "Wowhead",
-          "url": "https://www.wowhead.com/forever/news/long-maintenance-planned-ahead-of-wow-forever-launch-383695"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Launch",
-          "titel": "Long maintenance on Wednesday evening before launch",
-          "text": "According to a notice in the Battle.net launcher, Forever is unavailable for maintenance on Wednesday, November 4, from 7 pm German time. It is supposed to be back around midnight – right on time for launch.",
-          "tipp": "Download game updates before 7 pm, then at midnight you only have to click “Play”.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Lancement",
-          "titel": "Longue maintenance mercredi soir avant le lancement",
-          "text": "D'après un message dans le lanceur Battle.net, Forever sera inaccessible mercredi 4 novembre à partir de 19 h (heure allemande) pour cause de maintenance. Le retour est prévu vers minuit, pile à l'heure du lancement.",
-          "tipp": "Télécharge les mises à jour du jeu avant 19 h, comme ça tu n'auras plus qu'à cliquer sur « Jouer » à minuit.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Lanzamiento",
-          "titel": "Mantenimiento largo el miércoles por la noche, antes del lanzamiento",
-          "text": "Según un aviso del lanzador de Battle.net, Forever no estará disponible el miércoles 4 de noviembre a partir de las 19:00 (hora alemana) por mantenimiento. Debería volver hacia medianoche, justo a la hora del lanzamiento.",
-          "tipp": "Descarga las actualizaciones del juego antes de las 19:00 y a medianoche solo tendrás que pulsar «Jugar».",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Запуск",
-          "titel": "Долгие технические работы в среду вечером перед запуском",
-          "text": "Согласно уведомлению в лаунчере Battle.net, в среду, 4 ноября, с 19:00 по немецкому времени Forever будет недоступна из-за технических работ. Около полуночи она должна заработать — как раз к времени старта.",
-          "tipp": "Скачайте обновления игры до 19:00, тогда в полночь останется только нажать «Играть».",
-          "inhalt": []
         }
       }
     }
