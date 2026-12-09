@@ -1,12 +1,281 @@
 {
-  "stand": "2026-12-08",
+  "stand": "2026-12-09",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-09-hotfixes-8-dezember",
+      "datum": "2026-12-09",
+      "kat": "Patch",
+      "top": true,
+      "titel": "Hotfixes vom 8. Dezember: Mehr Leben für Begleiter, Handwerksaufträge nur noch einmalig",
+      "text": "Blizzard gleicht die höhere Ausdauer vom 1. Dezember weiter aus: Begleiter von Jägern und Dämonen von Hexenmeistern bekommen 25 % mehr Leben, machen aber 20 % weniger Schaden mit automatischen Angriffen. Viele Heil-Gegenstände wie Gesundheitssteine heilen rund 25 % mehr. Die Craftsman's Writs sind jetzt einmalige Quests statt Tagesquests und geben dafür mehr Ruf und Gold.",
+      "tipp": "Wer bisher täglich Craftsman's Writs abgegeben hat, sollte jetzt die zwei neuen Quests bei Dokimi und Marcy Baker mitnehmen – dort gibt es viel Ruf auf einmal.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Die wichtigsten Änderungen",
+          "punkte": [
+            "Jäger und Hexenmeister: Begleiter und Dämonen haben 25 % mehr Grundleben und Lebenszuwachs, Tier heilen und Lebenslinie heilen 25 % mehr. Dafür machen sie 20 % weniger Schaden mit automatischen Angriffen.",
+            "Jäger: Die Trefferchance des Begleiters richtet sich jetzt nach eurer Distanz-Trefferchance; die Schadenssenkung von Falke beschwören wurde etwas abgeschwächt.",
+            "Paladine und Hexenmeister: Wem nach dem Reittier für Stufe 40 die Lehrlings-Reitfertigkeit fehlte, bekommt sie beim Aufsitzen auf das Klassenreittier.",
+            "Heilung: Gesundheitssteine, manche Speisen, Talismane, Kugeln und weitere Gegenstände heilen bzw. absorbieren etwa 25 % mehr.",
+            "Untote: Berührung des Grabes kostet jetzt 4 % statt 5 % des maximalen Lebens als Schaden und heilt 25 % mehr.",
+            "Gegenstände: Unter anderem Iceblade Hacker und der Set-Bonus von Defias Enforcer's Garb lösen nicht mehr durch Angriffe ohne Schaden oder doppelt durch Hinrichten aus."
+          ]
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Craftsman's Writs nach dem Hotfix",
+          "kopf": [
+            "Stufe",
+            "Ruf",
+            "Gold (bis zu)",
+            "Mindeststufe"
+          ],
+          "zeilen": [
+            [
+              "Journeyman",
+              "175",
+              "1",
+              "–"
+            ],
+            [
+              "Expert",
+              "225",
+              "2,5",
+              "20"
+            ],
+            [
+              "Artisan",
+              "300",
+              "6",
+              "35"
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard News – WoW: Forever Hotfixes, 8. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026"
+        },
+        {
+          "name": "Wowhead – Buffs to Pet Health and Changes to Writs",
+          "url": "https://www.wowhead.com/forever/news/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8-384153"
+        },
+        {
+          "name": "Warcraft Tavern – Craftsman's Writs & Pet Adjustments",
+          "url": "https://www.warcrafttavern.com/forever/news/craftsmans-writs-pet-adjustments-wow-forever-hotfixes-for-december-8"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Hotfixes of December 8: More health for pets, Craftsman's Writs are now one-time only",
+          "text": "Blizzard keeps balancing out the higher Stamina from December 1: Hunter pets and Warlock demons get 25% more health but deal 20% less auto-attack damage. Many healing items such as Healthstones heal about 25% more. Craftsman's Writs are now one-time quests instead of dailies and give more reputation and gold in return.",
+          "tipp": "If you used to turn in Craftsman's Writs every day, grab the two new quests from Dokimi and Marcy Baker – they give a lot of reputation at once.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "The most important changes",
+              "punkte": [
+                "Hunters and Warlocks: Pets and demons have 25% more base health and health scaling, and Mend Pet and Health Funnel heal 25% more. In return, they deal 20% less auto-attack damage.",
+                "Hunters: Pet hit chance now follows your ranged hit chance; the Summon Hawk damage reduction has been softened a little.",
+                "Paladins and Warlocks: If you were missing Apprentice Riding after your level 40 mount, you get it when you mount your class mount.",
+                "Healing: Healthstones, some food, talismans, orbs and other items heal or absorb about 25% more.",
+                "Undead: Touch of the Grave now costs 4% instead of 5% of maximum health as damage and heals 25% more.",
+                "Items: Iceblade Hacker and the Defias Enforcer's Garb set bonus, among others, no longer trigger from non-damaging attacks or twice from Execute."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Craftsman's Writs after the hotfix",
+              "kopf": [
+                "Tier",
+                "Reputation",
+                "Gold (up to)",
+                "Required level"
+              ],
+              "zeilen": [
+                [
+                  "Journeyman",
+                  "175",
+                  "1",
+                  "–"
+                ],
+                [
+                  "Expert",
+                  "225",
+                  "2.5",
+                  "20"
+                ],
+                [
+                  "Artisan",
+                  "300",
+                  "6",
+                  "35"
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Correctifs du 8 décembre : plus de vie pour les familiers, les Craftsman's Writs deviennent uniques",
+          "text": "Blizzard continue de compenser la hausse de l'Endurance du 1er décembre : les familiers des chasseurs et les démons des démonistes gagnent 25 % de vie, mais infligent 20 % de dégâts en moins avec leurs attaques automatiques. De nombreux objets de soin comme les pierres de soins soignent environ 25 % de plus. Les Craftsman's Writs sont désormais des quêtes uniques au lieu de journalières et rapportent en échange plus de réputation et d'or.",
+          "tipp": "Si vous rendiez des Craftsman's Writs tous les jours, prenez les deux nouvelles quêtes chez Dokimi et Marcy Baker – elles donnent beaucoup de réputation d'un coup.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Les changements les plus importants",
+              "punkte": [
+                "Chasseurs et démonistes : familiers et démons ont 25 % de vie de base et de progression de vie en plus, et Guérison du familier et Captation de vie soignent 25 % de plus. En contrepartie, ils infligent 20 % de dégâts en moins avec leurs attaques automatiques.",
+                "Chasseurs : la chance de toucher du familier suit désormais votre chance de toucher à distance ; la baisse de dégâts de Summon Hawk a été un peu atténuée.",
+                "Paladins et démonistes : s'il vous manquait la monte d'apprenti après la monture du niveau 40, vous l'obtenez en enfourchant votre monture de classe.",
+                "Soins : pierres de soins, certains aliments, talismans, orbes et autres objets soignent ou absorbent environ 25 % de plus.",
+                "Morts-vivants : Touch of the Grave coûte désormais 4 % au lieu de 5 % de la vie maximum en dégâts et soigne 25 % de plus.",
+                "Objets : entre autres, Iceblade Hacker et le bonus de set de Defias Enforcer's Garb ne se déclenchent plus sur des attaques sans dégâts ni deux fois avec Exécution."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Craftsman's Writs après le correctif",
+              "kopf": [
+                "Rang",
+                "Réputation",
+                "Or (jusqu'à)",
+                "Niveau requis"
+              ],
+              "zeilen": [
+                [
+                  "Journeyman",
+                  "175",
+                  "1",
+                  "–"
+                ],
+                [
+                  "Expert",
+                  "225",
+                  "2,5",
+                  "20"
+                ],
+                [
+                  "Artisan",
+                  "300",
+                  "6",
+                  "35"
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Hotfixes del 8 de diciembre: más salud para las mascotas y los Craftsman's Writs pasan a ser únicos",
+          "text": "Blizzard sigue compensando el aumento de Aguante del 1 de diciembre: las mascotas de los cazadores y los demonios de los brujos obtienen un 25 % más de salud, pero hacen un 20 % menos de daño con ataques automáticos. Muchos objetos de curación, como las piedras de salud, curan alrededor de un 25 % más. Los Craftsman's Writs ahora son misiones únicas en lugar de diarias y a cambio dan más reputación y oro.",
+          "tipp": "Si entregabas Craftsman's Writs a diario, recoge las dos nuevas misiones de Dokimi y Marcy Baker: dan mucha reputación de golpe.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Los cambios más importantes",
+              "punkte": [
+                "Cazadores y brujos: mascotas y demonios tienen un 25 % más de salud base y escalado de salud, y Aliviar mascota y Cauce de salud curan un 25 % más. A cambio, hacen un 20 % menos de daño con ataques automáticos.",
+                "Cazadores: la probabilidad de golpe de la mascota ahora depende de tu probabilidad de golpe a distancia; la reducción de daño de Summon Hawk se ha suavizado un poco.",
+                "Paladines y brujos: si te faltaba la equitación de aprendiz tras la montura de nivel 40, la obtienes al montar tu montura de clase.",
+                "Curación: piedras de salud, algunas comidas, talismanes, orbes y otros objetos curan o absorben alrededor de un 25 % más.",
+                "No-muertos: Touch of the Grave ahora cuesta un 4 % en lugar de un 5 % de la salud máxima como daño y cura un 25 % más.",
+                "Objetos: entre otros, Iceblade Hacker y la bonificación de conjunto de Defias Enforcer's Garb ya no se activan con ataques sin daño ni dos veces con Ejecutar."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Craftsman's Writs tras el hotfix",
+              "kopf": [
+                "Rango",
+                "Reputación",
+                "Oro (hasta)",
+                "Nivel mínimo"
+              ],
+              "zeilen": [
+                [
+                  "Journeyman",
+                  "175",
+                  "1",
+                  "–"
+                ],
+                [
+                  "Expert",
+                  "225",
+                  "2,5",
+                  "20"
+                ],
+                [
+                  "Artisan",
+                  "300",
+                  "6",
+                  "35"
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Хотфиксы от 8 декабря: больше здоровья питомцам, Craftsman's Writs теперь одноразовые",
+          "text": "Blizzard продолжает компенсировать усиление выносливости от 1 декабря: питомцы охотников и демоны чернокнижников получают на 25% больше здоровья, но их автоатаки наносят на 20% меньше урона. Многие лечащие предметы, например камни здоровья, лечат примерно на 25% больше. Craftsman's Writs теперь одноразовые задания вместо ежедневных, зато дают больше репутации и золота.",
+          "tipp": "Если вы каждый день сдавали Craftsman's Writs, возьмите два новых задания у Dokimi и Marcy Baker – они дают много репутации сразу.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Самые важные изменения",
+              "punkte": [
+                "Охотники и чернокнижники: у питомцев и демонов на 25% больше базового здоровья и прироста здоровья, «Лечение питомца» и «Канал здоровья» лечат на 25% больше. Взамен их автоатаки наносят на 20% меньше урона.",
+                "Охотники: шанс попадания питомца теперь зависит от вашего шанса попадания в дальнем бою; ослабление «Summon Hawk» немного смягчено.",
+                "Паладины и чернокнижники: если после маунта 40-го уровня у вас не было навыка верховой езды (ученик), вы получите его, сев на классового маунта.",
+                "Лечение: камни здоровья, часть еды, талисманы, сферы и другие предметы лечат или поглощают примерно на 25% больше.",
+                "Нежить: «Touch of the Grave» теперь отнимает 4% вместо 5% максимального здоровья в виде урона и лечит на 25% больше.",
+                "Предметы: среди прочего Iceblade Hacker и комплектный бонус Defias Enforcer's Garb больше не срабатывают от атак без урона и дважды от «Казни»."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Craftsman's Writs после хотфикса",
+              "kopf": [
+                "Ранг",
+                "Репутация",
+                "Золото (до)",
+                "Мин. уровень"
+              ],
+              "zeilen": [
+                [
+                  "Journeyman",
+                  "175",
+                  "1",
+                  "–"
+                ],
+                [
+                  "Expert",
+                  "225",
+                  "2,5",
+                  "20"
+                ],
+                [
+                  "Artisan",
+                  "300",
+                  "6",
+                  "35"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-08-hotfixes-7-dezember",
       "datum": "2026-12-08",
       "kat": "Patch",
-      "top": true,
       "titel": "Hotfixes vom 7. Dezember: Klassen-Tuning ist live, Boss-Beute nur noch für Anwesende",
       "text": "Mit den Hotfixes vom 7. Dezember ist das angekündigte Klassen-Tuning für Schurken, Paladine, Bären-Druiden, Schatten-Priester und Schamanen im Spiel. Außerdem hat Blizzard einige Priester- und Jäger-Talente aus einer frühen Entwicklungsphase gesperrt, die versehentlich wählbar waren – die dort verteilten Punkte wurden zurückerstattet. Seelengebundene Boss-Beute, auch aus der Tributtruhe in Düsterbruch, bekommen jetzt nur noch Spieler, die beim Tod des Bosses dabei waren.",
       "tipp": "Schaut vor dem Raid-Start kurz in euren Talentbaum – wenn Punkte zurückerstattet wurden, müsst ihr sie neu verteilen.",
@@ -10133,121 +10402,6 @@
               "typ": "text",
               "titel": "Пока не подтверждено официально",
               "text": "Некоторые другие значения (например, усиления охотников от 3 ноября) по данным трекеров взяты из файлов игры. Собственных заметок по ним Blizzard пока не публиковала."
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-03-mehr-schaden-respawns",
-      "datum": "2026-11-03",
-      "kat": "Patch",
-      "titel": "Mehr Schaden, schnellere Respawns, Training kostet rund 206 Gold",
-      "text": "Blizzard verabschiedet sich von den strengen Classic-Schadenswerten: Alle Klassen teilen mehr aus, dafür haben höherstufige Gegner mehr Leben. Zum Start erscheinen Gegner in vielen Gebieten schneller wieder, am schnellsten in den Startgebieten.",
-      "tipp": "Spar dir beim Leveln etwas Gold für den Lehrer auf – alle Klassenfähigkeiten bis Stufe 60 kosten zusammen etwa 206–207 Gold.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Allgemeine Änderungen zum Start",
-          "punkte": [
-            "Klassen machen insgesamt mehr Schaden, höherstufige Gegner haben mehr Leben.",
-            "Training von Stufe 1 bis 60 kostet je nach Klasse 206–207 Gold (Hexenmeister-Grimoires nicht mitgerechnet).",
-            "Schnellere Respawns zum Start; in niedrigen Gebieten sollen sie später wieder langsamer werden.",
-            "Neue Zauber landen nicht mehr automatisch in der Aktionsleiste.",
-            "Neue Taschen werden nicht mehr automatisch angelegt – du musst sie selbst ausrüsten.",
-            "Wurzeleffekte aus Talenten (z. B. Frostbite, Entrapment) teilen sich jetzt abnehmende Wirkung."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Output Lag",
-          "url": "https://outputlag.com/news/wow-forever-drops-classic-power-budgets-two-days-before-launch/"
-        },
-        {
-          "name": "Timesaver – Launch-Patchnotes",
-          "url": "https://timesaver.gg/blog/wow-forever-launch-patch-notes"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "More damage, faster respawns, training costs about 206 gold",
-          "text": "Blizzard is moving away from the strict Classic damage values: all classes deal more damage, but higher-level enemies have more health. At launch, enemies respawn faster in many zones, fastest of all in the starting zones.",
-          "tipp": "Save some gold for your trainer while leveling – all class abilities up to level 60 cost about 206–207 gold in total.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "General changes at launch",
-              "punkte": [
-                "Classes deal more damage overall, higher-level enemies have more health.",
-                "Training from level 1 to 60 costs 206–207 gold depending on the class (warlock grimoires not included).",
-                "Faster respawns at launch; in low-level zones they are supposed to slow down again later.",
-                "New spells are no longer placed on your action bar automatically.",
-                "New bags are no longer equipped automatically – you have to equip them yourself.",
-                "Root effects from talents (e.g. Frostbite, Entrapment) now share diminishing returns."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Plus de dégâts, respawns plus rapides, l'entraînement coûte environ 206 pièces d'or",
-          "text": "Blizzard abandonne les valeurs de dégâts strictes de Classic : toutes les classes infligent plus de dégâts, mais les ennemis de niveau supérieur ont plus de vie. Au lancement, les ennemis réapparaissent plus vite dans de nombreuses zones, surtout dans les zones de départ.",
-          "tipp": "Garde un peu d'or de côté pour le maître de classe pendant le leveling : toutes les capacités de classe jusqu'au niveau 60 coûtent environ 206 à 207 pièces d'or au total.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Changements généraux au lancement",
-              "punkte": [
-                "Les classes infligent globalement plus de dégâts, les ennemis de niveau supérieur ont plus de vie.",
-                "L'entraînement du niveau 1 au 60 coûte 206 à 207 pièces d'or selon la classe (grimoires de démoniste non inclus).",
-                "Respawns plus rapides au lancement ; dans les zones de bas niveau, ils doivent redevenir plus lents par la suite.",
-                "Les nouveaux sorts ne sont plus placés automatiquement dans la barre d'action.",
-                "Les nouveaux sacs ne sont plus équipés automatiquement : tu dois les équiper toi-même.",
-                "Les effets d'immobilisation issus des talents (par ex. Frostbite, Entrapment) partagent désormais des rendements décroissants."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Más daño, reapariciones más rápidas y entrenar cuesta unas 206 de oro",
-          "text": "Blizzard se despide de los estrictos valores de daño de Classic: todas las clases hacen más daño, pero los enemigos de nivel superior tienen más vida. Al inicio, los enemigos reaparecen más rápido en muchas zonas, sobre todo en las zonas iniciales.",
-          "tipp": "Ve ahorrando algo de oro mientras subes de nivel para el instructor: todas las habilidades de clase hasta el nivel 60 cuestan en total unas 206-207 de oro.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Cambios generales del lanzamiento",
-              "punkte": [
-                "Las clases hacen más daño en general y los enemigos de nivel superior tienen más vida.",
-                "Entrenar del nivel 1 al 60 cuesta entre 206 y 207 de oro según la clase (sin contar los grimorios de brujo).",
-                "Reapariciones más rápidas al inicio; en las zonas de nivel bajo se ralentizarán de nuevo más adelante.",
-                "Los hechizos nuevos ya no se colocan automáticamente en la barra de acción.",
-                "Las bolsas nuevas ya no se equipan automáticamente: tendrás que equiparlas tú.",
-                "Los efectos de inmovilización de talentos (p. ej., Frostbite, Entrapment) ahora comparten rendimientos decrecientes."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Больше урона, быстрее респавн, обучение стоит около 206 золотых",
-          "text": "Blizzard отходит от строгих классических значений урона: все классы теперь бьют сильнее, зато у противников более высоких уровней больше здоровья. На старте враги во многих зонах возрождаются быстрее, а быстрее всего — в стартовых зонах.",
-          "tipp": "Откладывайте при прокачке немного золота на учителя — все умения класса до 60-го уровня стоят в сумме около 206–207 золотых.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Общие изменения на старте",
-              "punkte": [
-                "Классы в целом наносят больше урона, у противников высоких уровней больше здоровья.",
-                "Обучение с 1-го по 60-й уровень стоит 206–207 золотых в зависимости от класса (гримуары колдуна не считаются).",
-                "На старте респавн быстрее; в низкоуровневых зонах позже он должен снова замедлиться.",
-                "Новые заклинания больше не попадают на панель команд автоматически.",
-                "Новые сумки больше не надеваются автоматически — экипировать их нужно самому.",
-                "Эффекты обездвиживания из талантов (например, Frostbite, Entrapment) теперь имеют общее убывание эффективности."
-              ]
             }
           ]
         }
