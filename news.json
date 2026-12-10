@@ -1,12 +1,186 @@
 {
-  "stand": "2026-12-09",
+  "stand": "2026-12-10",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-10-hotfixes-9-dezember",
+      "datum": "2026-12-10",
+      "kat": "Patch",
+      "top": true,
+      "titel": "Hotfixes vom 9. Dezember: Weltbuffs nur noch in Hauptstädten, Dunkelmond-Kartendecks funktionieren",
+      "text": "Blizzard ändert, wo die großen Weltbuffs wirken: Segen des Kriegshäuptlings, Might of Stormwind und Schlachtruf der Drachentöter erreichen jetzt Spieler in allen sechs Hauptstädten, in den Startgebieten wie Durotar oder dem Wald von Elwynn aber nicht mehr. Außerdem lassen sich die Dunkelmond-Kartendecks endlich zusammensetzen. Dazu kommen Fehlerbehebungen in Stratholme, bei zwei Verzauberungen und bei mehreren Quests.",
+      "tipp": "Wer Weltbuffs mitnehmen will, wartet jetzt in einer Hauptstadt statt in Klingenhügel oder Goldhain – und wer Dunkelmond-Karten gesammelt hat, kann sein Deck jetzt fertigstellen.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Alle Änderungen",
+          "punkte": [
+            "Weltbuffs: Segen des Kriegshäuptlings, Might of Stormwind und Schlachtruf der Drachentöter wirken in allen Hauptstädten (Orgrimmar, Unterstadt, Donnerfels, Sturmwind, Eisenschmiede, Darnassus).",
+            "Weltbuffs: Segen des Kriegshäuptlings und Might of Stormwind wirken nicht mehr in Durotar, im Brachland, im Wald von Elwynn, in Westfall und im Rotkammgebirge – laut Blizzard, damit niedrigstufige Charaktere nicht dauerhaft verstärkt werden.",
+            "Dunkelmond-Jahrmarkt: Die Kartendecks funktionieren jetzt.",
+            "Stratholme: Premium Grimm Tobacco lässt Ezra Grimm zuverlässig erscheinen; Großkreuzfahrer Dathrohan verwandelt sich immer bei 40 % Leben.",
+            "Verzauberkunst: Armschiene – Geringe Abwehr und Halskette – Abwehr geben jetzt wie angegeben +5 Verteidigung (vorher fälschlich +2).",
+            "Quests: „The Man in the Iron Chains“ kann bei Mason Connery am Eingang des Gefängnisses von Alcaz abgegeben werden; Paladine können „The Bloody Missive“ bei Barkeeperin Lillian im Gasthaus von Theramore kaufen.",
+            "Quests: Bei „Release Them“ in der Sengenden Schlucht kann man das Twilight Artifact viel schneller plündern, Magregan Deepshadow („Amulet of Secrets“) erscheint in anderem Takt, und die Figur bei „Wet Job“ lässt sich mit Gamepad besser anklicken."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard News – WoW: Forever Hotfixes, 9. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-9-2026"
+        },
+        {
+          "name": "Wowhead Blue Tracker – WoW: Forever Hotfixes, 9. Dezember 2026",
+          "url": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-december-9-2026-world-of-warcraft-blizzard-news-24315281"
+        },
+        {
+          "name": "Blizzard-Forum – WoW: Forever Hotfixes (Kaivax)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Hotfixes of December 9: World buffs only in capitals, Darkmoon card decks now work",
+          "text": "Blizzard changes where the big world buffs work: Warchief's Blessing, Might of Stormwind and Rallying Cry of the Dragonslayer now reach players in all six capital cities, but no longer in starting zones such as Durotar or Elwynn Forest. Darkmoon card decks can finally be completed, too. On top of that come fixes in Stratholme, for two enchants and for several quests.",
+          "tipp": "If you want to catch world buffs, wait in a capital city now instead of Razor Hill or Goldshire – and if you collected Darkmoon cards, you can finish your deck now.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "All changes",
+              "punkte": [
+                "World buffs: Warchief's Blessing, Might of Stormwind and Rallying Cry of the Dragonslayer work in all capital cities (Orgrimmar, Undercity, Thunder Bluff, Stormwind, Ironforge, Darnassus).",
+                "World buffs: Warchief's Blessing and Might of Stormwind no longer work in Durotar, the Barrens, Elwynn Forest, Westfall and Redridge – according to Blizzard, so low-level characters aren't permanently powered up.",
+                "Darkmoon Faire: The card decks now work.",
+                "Stratholme: Premium Grimm Tobacco reliably spawns Ezra Grimm; Grand Crusader Dathrohan always transforms at 40% health.",
+                "Enchanting: Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now grant the stated +5 Defense (was incorrectly +2).",
+                "Quests: \"The Man in the Iron Chains\" can be turned in to Mason Connery at the entrance of Alcaz Prison; Paladins can buy \"The Bloody Missive\" from Bartender Lillian at the Theramore Inn.",
+                "Quests: In \"Release Them\" in Searing Gorge you can loot the Twilight Artifact much sooner, Magregan Deepshadow (\"Amulet of Secrets\") has an adjusted respawn time, and the figurine in \"Wet Job\" is easier to click with a gamepad."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Correctifs du 9 décembre : buffs mondiaux uniquement dans les capitales, les decks de Sombrelune fonctionnent",
+          "text": "Blizzard change l'endroit où agissent les grands buffs mondiaux : Bénédiction du chef de guerre, Might of Stormwind et Cri de ralliement du Tueur de dragon touchent désormais les joueurs des six capitales, mais plus ceux des zones de départ comme Durotar ou la forêt d'Elwynn. Les decks de cartes de Sombrelune peuvent enfin être complétés. S'y ajoutent des corrections à Stratholme, pour deux enchantements et plusieurs quêtes.",
+          "tipp": "Pour récupérer les buffs mondiaux, attendez désormais dans une capitale plutôt qu'à Tranchecolline ou Comté-de-l'Or – et si vous avez collecté des cartes de Sombrelune, vous pouvez finir votre deck.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Tous les changements",
+              "punkte": [
+                "Buffs mondiaux : Bénédiction du chef de guerre, Might of Stormwind et Cri de ralliement du Tueur de dragon agissent dans toutes les capitales (Orgrimmar, Fossoyeuse, Les Pitons-du-Tonnerre, Hurlevent, Forgefer, Darnassus).",
+                "Buffs mondiaux : Bénédiction du chef de guerre et Might of Stormwind n'agissent plus en Durotar, dans les Tarides, la forêt d'Elwynn, la Marche de l'Ouest et les Carmines – selon Blizzard, pour que les personnages de bas niveau ne soient pas renforcés en permanence.",
+                "Foire de Sombrelune : les decks de cartes fonctionnent désormais.",
+                "Stratholme : Premium Grimm Tobacco fait apparaître Ezra Grimm de façon fiable ; le grand croisé Dathrohan se transforme toujours à 40 % de vie.",
+                "Enchantement : Enchantement de bracelets (Déviation inférieure) et Enchantement de collier (Déviation) donnent maintenant les +5 en Défense indiqués (au lieu de +2 par erreur).",
+                "Quêtes : « The Man in the Iron Chains » peut être rendue à Mason Connery à l'entrée de la prison d'Alcaz ; les paladins peuvent acheter « The Bloody Missive » à la barmaid Lillian à l'auberge de Theramore.",
+                "Quêtes : dans « Release Them » dans la gorge des Vents brûlants, on peut piller le Twilight Artifact bien plus vite, Magregan Deepshadow (« Amulet of Secrets ») a un temps de réapparition ajusté et la figurine de « Wet Job » est plus facile à cliquer à la manette."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Correcciones del 9 de diciembre: bufos de mundo solo en capitales, ya funcionan los mazos de la Luna Negra",
+          "text": "Blizzard cambia dónde funcionan los grandes bufos de mundo: Bendición del Jefe de Guerra, Might of Stormwind y Grito de batalla del Cazadragones llegan ahora a los jugadores de las seis capitales, pero ya no a zonas iniciales como Durotar o el Bosque de Elwynn. Además, por fin se pueden completar los mazos de cartas de la Luna Negra. También hay arreglos en Stratholme, en dos encantamientos y en varias misiones.",
+          "tipp": "Si queréis pillar bufos de mundo, esperad ahora en una capital en vez de en Cerrotajo o Villadorada; y si habéis reunido cartas de la Luna Negra, ya podéis terminar vuestro mazo.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Todos los cambios",
+              "punkte": [
+                "Bufos de mundo: Bendición del Jefe de Guerra, Might of Stormwind y Grito de batalla del Cazadragones funcionan en todas las capitales (Orgrimmar, Entrañas, Cima del Trueno, Ventormenta, Forjaz, Darnassus).",
+                "Bufos de mundo: Bendición del Jefe de Guerra y Might of Stormwind ya no funcionan en Durotar, Los Baldíos, el Bosque de Elwynn, Páramos de Poniente y las Montañas Crestagrana; según Blizzard, para que los personajes de nivel bajo no queden potenciados para siempre.",
+                "Feria de la Luna Negra: los mazos de cartas ya funcionan.",
+                "Stratholme: Premium Grimm Tobacco hace aparecer a Ezra Grimm de forma fiable; el gran cruzado Dathrohan siempre se transforma al 40 % de salud.",
+                "Encantamiento: Encantar brazales (Desviación inferior) y Encantar collar (Desviación) dan ahora los +5 de Defensa indicados (antes +2 por error).",
+                "Misiones: «The Man in the Iron Chains» se puede entregar a Mason Connery en la entrada de la prisión de Alcaz; los paladines pueden comprar «The Bloody Missive» a la camarera Lillian en la posada de Theramore.",
+                "Misiones: en «Release Them» en la Garganta de Fuego se puede despojar el Twilight Artifact mucho antes, Magregan Deepshadow («Amulet of Secrets») tiene un tiempo de reaparición ajustado y la figurilla de «Wet Job» es más fácil de pulsar con mando."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Хотфиксы от 9 декабря: мировые баффы только в столицах, колоды Новолуния заработали",
+          "text": "Blizzard меняет, где действуют большие мировые баффы: Благословение вождя, Might of Stormwind и Ободряющий клич Драконоборца теперь достаются игрокам во всех шести столицах, но больше не в стартовых зонах вроде Дуротара или Элвиннского леса. Кроме того, колоды карт Новолуния наконец можно собрать. Также исправлены ошибки в Стратхольме, у двух чар и в нескольких заданиях.",
+          "tipp": "Чтобы поймать мировые баффы, ждите теперь в столице, а не у Колючего Холма или в Златоземье – а если вы собирали карты Новолуния, колоду уже можно доделать.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Все изменения",
+              "punkte": [
+                "Мировые баффы: Благословение вождя, Might of Stormwind и Ободряющий клич Драконоборца действуют во всех столицах (Оргриммар, Подгород, Громовой Утёс, Штормград, Стальгорн, Дарнас).",
+                "Мировые баффы: Благословение вождя и Might of Stormwind больше не действуют в Дуротаре, Степях, Элвиннском лесу, Западном крае и Красногорье – по словам Blizzard, чтобы персонажи низкого уровня не получали постоянное усиление.",
+                "Ярмарка Новолуния: колоды карт теперь работают.",
+                "Стратхольм: Premium Grimm Tobacco надёжно призывает Ezra Grimm; верховный рыцарь Датрохан всегда превращается при 40% здоровья.",
+                "Наложение чар: «Чары для наручей – слабое отражение» и «Чары для ожерелья – отражение» теперь дают заявленные +5 к защите (раньше по ошибке +2).",
+                "Задания: «The Man in the Iron Chains» можно сдать Mason Connery у входа в тюрьму Алькац; паладины могут купить «The Bloody Missive» у барменши Лиллиан в таверне Терамора.",
+                "Задания: в «Release Them» в Тлеющем ущелье Twilight Artifact можно забрать гораздо быстрее, у Magregan Deepshadow («Amulet of Secrets») изменено время появления, а фигурку в «Wet Job» проще выбрать с геймпада."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-10-barrow-deeps-ruf-trash",
+      "datum": "2026-12-10",
+      "kat": "Raids",
+      "titel": "Barrow Deeps: Trash gibt Ruf bei den Wächtern – laut Wowhead aber nur bis Freundlich",
+      "text": "Die letzten drei Bosse in Barrow Deeps öffnen sich erst mit genug Ruf bei den Wächtern. Laut Wowhead haben Spieler nach dem Raidstart herausgefunden, dass die Trash-Gegner im Raid je nach Art 5 bis 40 Ruf geben – allerdings nur bis Freundlich. Wie viel Ruf die Tür insgesamt verlangt, hat Blizzard weiterhin nicht gesagt.",
+      "tipp": "Nehmt im ersten Durchlauf allen Trash mit, bevor ihr die Bosse legt – so sammelt eure Gruppe nebenbei Ruf und steht früher vor der verschlossenen Tür.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Wowhead – Farm Reputation with Trash Runs to Unlock Later Raid Bosses Faster",
+          "url": "https://www.wowhead.com/forever/news/farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in-wow-384170"
+        },
+        {
+          "name": "Warcraft Tavern – WoW Forever's First Raids Are Now Live",
+          "url": "https://www.warcrafttavern.com/forever/news/wow-forevers-first-raids-are-now-live"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Barrow Deeps: Trash gives reputation with The Watchers – but only up to Friendly, according to Wowhead",
+          "text": "The last three bosses in Barrow Deeps only open up with enough reputation with The Watchers. According to Wowhead, players found out after the raid launch that trash mobs in the raid give 5 to 40 reputation depending on their type – but only up to Friendly. Blizzard still hasn't said how much reputation the door requires in total.",
+          "tipp": "Clear all trash on your first run before killing the bosses – that way your group earns reputation on the side and reaches the locked door sooner.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Barrow Deeps : le trash donne de la réputation auprès des Watchers – mais seulement jusqu'à Amical, selon Wowhead",
+          "text": "Les trois derniers boss de Barrow Deeps ne s'ouvrent qu'avec assez de réputation auprès des Watchers. Selon Wowhead, des joueurs ont découvert après l'ouverture du raid que les monstres de trash donnent 5 à 40 points de réputation selon leur type – mais seulement jusqu'à Amical. Blizzard n'a toujours pas dit combien de réputation la porte exige au total.",
+          "tipp": "Nettoyez tout le trash lors de votre premier passage avant de tuer les boss – votre groupe gagne ainsi de la réputation au passage et arrive plus tôt devant la porte fermée.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Barrow Deeps: el trash da reputación con The Watchers, pero solo hasta Amistoso, según Wowhead",
+          "text": "Los tres últimos jefes de Barrow Deeps solo se abren con suficiente reputación con The Watchers. Según Wowhead, tras la apertura de la banda los jugadores descubrieron que los enemigos de trash dan entre 5 y 40 de reputación según su tipo, pero solo hasta Amistoso. Blizzard sigue sin decir cuánta reputación exige la puerta en total.",
+          "tipp": "En vuestra primera pasada, limpiad todo el trash antes de matar a los jefes: así el grupo gana reputación de paso y llega antes a la puerta cerrada.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Barrow Deeps: трэш даёт репутацию у The Watchers – но, по данным Wowhead, только до «Дружелюбия»",
+          "text": "Последние три босса в Barrow Deeps открываются только при достаточной репутации у The Watchers. По данным Wowhead, после открытия рейда игроки выяснили, что трэш в рейде даёт от 5 до 40 репутации в зависимости от типа – но только до «Дружелюбия». Сколько всего репутации нужно для двери, Blizzard по-прежнему не сообщила.",
+          "tipp": "В первом заходе зачищайте весь трэш до убийства боссов – так группа попутно набирает репутацию и раньше окажется у запертой двери.",
+          "inhalt": []
+        }
+      }
+    },
     {
       "id": "2026-12-09-hotfixes-8-dezember",
       "datum": "2026-12-09",
       "kat": "Patch",
-      "top": true,
       "titel": "Hotfixes vom 8. Dezember: Mehr Leben für Begleiter, Handwerksaufträge nur noch einmalig",
       "text": "Blizzard gleicht die höhere Ausdauer vom 1. Dezember weiter aus: Begleiter von Jägern und Dämonen von Hexenmeistern bekommen 25 % mehr Leben, machen aber 20 % weniger Schaden mit automatischen Angriffen. Viele Heil-Gegenstände wie Gesundheitssteine heilen rund 25 % mehr. Die Craftsman's Writs sind jetzt einmalige Quests statt Tagesquests und geben dafür mehr Ruf und Gold.",
       "tipp": "Wer bisher täglich Craftsman's Writs abgegeben hat, sollte jetzt die zwei neuen Quests bei Dokimi und Marcy Baker mitnehmen – dort gibt es viel Ruf auf einmal.",
@@ -10098,310 +10272,6 @@
                 "По данным PC Games Hardware, поддержка геймпада всё ещё помечена как бета; для чата по-прежнему нужна клавиатура.",
                 "Старые необновлённые аддоны могут вызывать вылеты или ошибки отображения."
               ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-05-legendaer-taldramir",
-      "datum": "2026-11-05",
-      "kat": "Patch",
-      "titel": "Erste Legendary enthüllt: Taldramir, the Whispering Wood",
-      "text": "Blizzard hat am 4. November in einem Twitch-Stream die erste legendäre Waffe von WoW Forever gezeigt: Taldramir, the Whispering Wood, einen Zweihand-Stab mit deutlichem Druiden-Thema. Wie man ihn bekommt, für welche Klassen er gedacht ist und welche Werte er hat, hat Blizzard laut Wowhead noch nicht verraten. Zuschauer des Streams konnten zum Ende per Twitch-Drop das Spielzeug Pouch of Violet Dust bekommen – die Aktion ist laut Wowhead inzwischen vorbei.",
-      "tipp": "Kein Grund zur Eile: Bevor Details zur Herstellung feststehen, musst du nichts vorbereiten oder horten.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "Wowhead – Taldramir revealed",
-          "url": "https://www.wowhead.com/forever/news/taldramir-the-whispering-wood-revealed-as-wow-forever-legendary-383747"
-        },
-        {
-          "name": "Wowhead – Twitch-Drop Pouch of Violet Dust",
-          "url": "https://www.wowhead.com/forever/news/secret-twitch-drop-awards-pouch-of-violet-dust-toy-in-wow-forever-383748"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "First Legendary revealed: Taldramir, the Whispering Wood",
-          "text": "On November 4, Blizzard showed WoW Forever's first legendary weapon in a Twitch stream: Taldramir, the Whispering Wood, a two-handed staff with a clear druid theme. According to Wowhead, Blizzard hasn't yet revealed how to obtain it, which classes it is meant for, or its stats. Stream viewers could get the Pouch of Violet Dust toy via a Twitch Drop at the end – according to Wowhead, that promotion is now over.",
-          "tipp": "No need to rush: until crafting details are known, there's nothing to prepare or hoard.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Premier légendaire dévoilé : Taldramir, the Whispering Wood",
-          "text": "Le 4 novembre, Blizzard a présenté sur Twitch la première arme légendaire de WoW Forever : Taldramir, the Whispering Wood, un bâton à deux mains au thème clairement druidique. D'après Wowhead, Blizzard n'a pas encore dévoilé comment l'obtenir, à quelles classes il est destiné ni ses statistiques. Les spectateurs du stream pouvaient obtenir à la fin le jouet Pouch of Violet Dust via un Twitch Drop – selon Wowhead, l'opération est désormais terminée.",
-          "tipp": "Pas besoin de te presser : tant que les détails de fabrication ne sont pas connus, inutile de préparer ou d'accumuler quoi que ce soit.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Primera legendaria revelada: Taldramir, the Whispering Wood",
-          "text": "El 4 de noviembre, Blizzard mostró en un directo de Twitch la primera arma legendaria de WoW Forever: Taldramir, the Whispering Wood, un bastón a dos manos con una clara temática de druida. Según Wowhead, Blizzard aún no ha revelado cómo conseguirlo, para qué clases está pensado ni sus estadísticas. Los espectadores del directo podían obtener al final el juguete Pouch of Violet Dust mediante un Twitch Drop; según Wowhead, la promoción ya ha terminado.",
-          "tipp": "Sin prisas: hasta que se conozcan los detalles de fabricación, no hace falta preparar ni acumular nada.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Показан первый легендарный предмет: Taldramir, the Whispering Wood",
-          "text": "4 ноября Blizzard показала на трансляции в Twitch первое легендарное оружие WoW Forever: Taldramir, the Whispering Wood – двуручный посох с явной друидской тематикой. По данным Wowhead, Blizzard пока не раскрыла, как его получить, для каких классов он предназначен и какие у него характеристики. Зрители трансляции в конце могли получить игрушку Pouch of Violet Dust через Twitch Drops – по данным Wowhead, акция уже завершилась.",
-          "tipp": "Спешить некуда: пока нет деталей о создании, ничего готовить или копить не нужно.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-03-klassen-update-vor-start",
-      "datum": "2026-11-03",
-      "kat": "Klassen",
-      "titel": "Großes Klassen-Update kurz vor dem Start",
-      "text": "Mit den Entwicklernotizen vom 2. November hat Blizzard fast jede Spezialisierung verändert. Besonders betroffen sind Schamanen: Lava Burst fällt ersatzlos weg, Riptide heilt nur noch über Zeit. Schurken und Krieger bekommen dagegen neue Fähigkeiten und Talente.",
-      "tipp": "Talente erst nach dem Login in Ruhe neu verteilen – viele Guides aus der Beta stimmen nicht mehr.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Die wichtigsten Änderungen",
-          "kopf": [
-            "Klasse",
-            "Was sich ändert"
-          ],
-          "zeilen": [
-            [
-              "Schamane",
-              "Lava Burst entfernt, dafür Call of Thunder (+5 % kritische Trefferchance für Blitzschlag und Kettenblitzschlag)"
-            ],
-            [
-              "Schamane",
-              "Riptide heilt nur noch über Zeit, kostet rund 40 % weniger Mana, Abklingzeit 12 statt 6 Sekunden"
-            ],
-            [
-              "Schamane",
-              "Stormstrike: 150 % statt 100 % Waffenschaden, Abklingzeit 6 statt 8 Sekunden; Blitzschlag macht mehr Schaden"
-            ],
-            [
-              "Schurke",
-              "Neue Fähigkeit Shank ab Stufe 24; Gifte skalieren doppelt so stark mit Angriffskraft; neues 31-Punkte-Talent Death Mark"
-            ],
-            [
-              "Krieger",
-              "Slam: 15 statt 18 Sekunden Abklingzeit; Verteidigungshaltung erzeugt 80 % statt 30 % Bedrohung"
-            ],
-            [
-              "Krieger",
-              "Neue Talente Reckless Swings und Improved Whirlwind; Zweihandwaffen-Spezialisierung 2/4/6 % statt 1/2/3 %"
-            ]
-          ]
-        },
-        {
-          "typ": "text",
-          "titel": "Noch nicht offiziell",
-          "text": "Einige weitere Werte (z. B. Jäger-Buffs vom 3. November) stammen laut Tracker-Seiten aus den Spieldateien. Blizzard hat dazu noch keine eigenen Notizen veröffentlicht."
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard-Forum – Entwicklernotizen (2. November)",
-          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696"
-        },
-        {
-          "name": "PC Games – Klassenänderungen",
-          "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Forever-Klassenaenderungen-Balancing-Schamanen-Discord-gesperrt-1558750/"
-        },
-        {
-          "name": "ForeverChanges – Patchnotes",
-          "url": "https://foreverchanges.pro/patch-notes"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Classes",
-          "titel": "Big class update right before launch",
-          "text": "With the developer notes from November 2, Blizzard changed almost every specialization. Shamans are hit hardest: Lava Burst is removed without replacement, and Riptide now only heals over time. Rogues and warriors, on the other hand, get new abilities and talents.",
-          "tipp": "Wait until you log in and then reassign your talents calmly – many guides from the beta are no longer correct.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "The most important changes",
-              "kopf": [
-                "Class",
-                "What changes"
-              ],
-              "zeilen": [
-                [
-                  "Shaman",
-                  "Lava Burst removed, replaced by Call of Thunder (+5 % critical strike chance for Lightning Bolt and Chain Lightning)"
-                ],
-                [
-                  "Shaman",
-                  "Riptide now only heals over time, costs about 40 % less mana, cooldown 12 instead of 6 seconds"
-                ],
-                [
-                  "Shaman",
-                  "Stormstrike: 150 % instead of 100 % weapon damage, cooldown 6 instead of 8 seconds; Lightning Bolt deals more damage"
-                ],
-                [
-                  "Rogue",
-                  "New ability Shank from level 24; poisons scale twice as strongly with attack power; new 31-point talent Death Mark"
-                ],
-                [
-                  "Warrior",
-                  "Slam: 15 instead of 18 seconds cooldown; Defensive Stance generates 80 % instead of 30 % threat"
-                ],
-                [
-                  "Warrior",
-                  "New talents Reckless Swings and Improved Whirlwind; Two-Handed Weapon Specialization 2/4/6 % instead of 1/2/3 %"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Not official yet",
-              "text": "Some further values (e.g. hunter buffs from November 3) come from the game files, according to tracker sites. Blizzard has not published its own notes on them yet."
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Classes",
-          "titel": "Grande mise à jour des classes juste avant le lancement",
-          "text": "Avec les notes de développement du 2 novembre, Blizzard a modifié presque toutes les spécialisations. Les chamans sont les plus touchés : Lava Burst disparaît sans remplacement, Riptide ne soigne plus que dans la durée. Les voleurs et les guerriers, eux, reçoivent de nouvelles capacités et de nouveaux talents.",
-          "tipp": "Attends d'être connecté pour redistribuer tes talents tranquillement : beaucoup de guides issus de la bêta ne sont plus à jour.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Les principaux changements",
-              "kopf": [
-                "Classe",
-                "Ce qui change"
-              ],
-              "zeilen": [
-                [
-                  "Chaman",
-                  "Lava Burst supprimé, remplacé par Call of Thunder (+5 % de chances de critique pour Éclair et Chaîne d'éclairs)"
-                ],
-                [
-                  "Chaman",
-                  "Riptide ne soigne plus que dans la durée, coûte environ 40 % de mana en moins, temps de recharge de 12 s au lieu de 6 s"
-                ],
-                [
-                  "Chaman",
-                  "Stormstrike : 150 % des dégâts d'arme au lieu de 100 %, temps de recharge de 6 s au lieu de 8 s ; Éclair inflige plus de dégâts"
-                ],
-                [
-                  "Voleur",
-                  "Nouvelle capacité Shank dès le niveau 24 ; les poisons profitent deux fois plus de la puissance d'attaque ; nouveau talent à 31 points Death Mark"
-                ],
-                [
-                  "Guerrier",
-                  "Slam : temps de recharge de 15 s au lieu de 18 s ; la posture défensive génère 80 % de menace au lieu de 30 %"
-                ],
-                [
-                  "Guerrier",
-                  "Nouveaux talents Reckless Swings et Improved Whirlwind ; spécialisation armes à deux mains 2/4/6 % au lieu de 1/2/3 %"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Pas encore officiel",
-              "text": "Certaines autres valeurs (par ex. les buffs du chasseur du 3 novembre) proviennent des fichiers du jeu, d'après des sites de suivi. Blizzard n'a pas encore publié de notes à ce sujet."
-            }
-          ]
-        },
-        "es": {
-          "kat": "Clases",
-          "titel": "Gran actualización de clases justo antes del lanzamiento",
-          "text": "Con las notas de desarrollo del 2 de noviembre, Blizzard ha modificado casi todas las especializaciones. Los más afectados son los chamanes: Lava Burst desaparece sin sustituto y Riptide solo cura con el tiempo. Pícaros y guerreros, en cambio, reciben nuevas habilidades y talentos.",
-          "tipp": "Reparte los talentos con calma después de iniciar sesión: muchas guías de la beta ya no valen.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Los cambios más importantes",
-              "kopf": [
-                "Clase",
-                "Qué cambia"
-              ],
-              "zeilen": [
-                [
-                  "Chamán",
-                  "Lava Burst eliminado; a cambio, Call of Thunder (+5 % de probabilidad de crítico para Descarga de relámpagos y Cadena de relámpagos)"
-                ],
-                [
-                  "Chamán",
-                  "Riptide solo cura con el tiempo, cuesta un 40 % menos de maná y su reutilización pasa de 6 a 12 segundos"
-                ],
-                [
-                  "Chamán",
-                  "Stormstrike: 150 % de daño de arma en lugar de 100 %, reutilización de 6 s en lugar de 8 s; Descarga de relámpagos hace más daño"
-                ],
-                [
-                  "Pícaro",
-                  "Nueva habilidad Shank desde el nivel 24; los venenos escalan el doble con el poder de ataque; nuevo talento de 31 puntos, Death Mark"
-                ],
-                [
-                  "Guerrero",
-                  "Slam: reutilización de 15 s en lugar de 18 s; la Actitud defensiva genera un 80 % de amenaza en lugar de un 30 %"
-                ],
-                [
-                  "Guerrero",
-                  "Nuevos talentos Reckless Swings e Improved Whirlwind; especialización en armas a dos manos 2/4/6 % en lugar de 1/2/3 %"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Aún no es oficial",
-              "text": "Algunos valores más (por ejemplo, las mejoras al cazador del 3 de noviembre) provienen, según webs de seguimiento, de los archivos del juego. Blizzard todavía no ha publicado notas propias al respecto."
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Классы",
-          "titel": "Масштабное обновление классов перед запуском",
-          "text": "В заметках разработчиков от 2 ноября Blizzard изменила почти все специализации. Сильнее всего досталось шаманам: Lava Burst убрали без замены, а Riptide теперь лечит только со временем. Разбойники и воины, наоборот, получают новые способности и таланты.",
-          "tipp": "Перераспределяйте таланты в спокойной обстановке уже после входа в игру — многие гайды из беты устарели.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Главные изменения",
-              "kopf": [
-                "Класс",
-                "Что меняется"
-              ],
-              "zeilen": [
-                [
-                  "Шаман",
-                  "Lava Burst удалён, вместо него Call of Thunder (+5 % к шансу крита для Молнии и Цепной молнии)"
-                ],
-                [
-                  "Шаман",
-                  "Riptide лечит только со временем, стоит примерно на 40 % меньше маны, восстановление 12 вместо 6 секунд"
-                ],
-                [
-                  "Шаман",
-                  "Stormstrike: 150 % вместо 100 % урона оружием, восстановление 6 вместо 8 секунд; Молния наносит больше урона"
-                ],
-                [
-                  "Разбойник",
-                  "Новая способность Shank с 24-го уровня; яды вдвое сильнее масштабируются от силы атаки; новый талант Death Mark на 31 очко"
-                ],
-                [
-                  "Воин",
-                  "Slam: восстановление 15 вместо 18 секунд; Оборонительная стойка создаёт 80 % вместо 30 % угрозы"
-                ],
-                [
-                  "Воин",
-                  "Новые таланты Reckless Swings и Improved Whirlwind; специализация на двуручном оружии 2/4/6 % вместо 1/2/3 %"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Пока не подтверждено официально",
-              "text": "Некоторые другие значения (например, усиления охотников от 3 ноября) по данным трекеров взяты из файлов игры. Собственных заметок по ним Blizzard пока не публиковала."
             }
           ]
         }
