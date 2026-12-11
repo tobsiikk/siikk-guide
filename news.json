@@ -1,12 +1,613 @@
 {
-  "stand": "2026-12-10",
+  "stand": "2026-12-11",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-11-hotfixes-10-dezember-raid-nerfs",
+      "datum": "2026-12-11",
+      "kat": "Raids",
+      "top": true,
+      "titel": "Hotfixes vom 10. Dezember: Barrow Deeps und Hyjalgipfel werden deutlich leichter",
+      "text": "Nur einen Tag nach dem Raidstart schwächt Blizzard die beiden neuen Raids ab: Alle Gegner in Barrow Deeps und auf dem Hyjalgipfel machen 25 % weniger Nahkampfschaden, viele Bosse haben 10 bis 20 % weniger Leben und schwächere Fähigkeiten. Laut den Entwicklern verursachen viele frühe Bosse zu viel Schaden und verlangen zu viel Heilung. Dazu kommen Fehlerbehebungen für Jägerfallen, mehr Ehre in der Kriegshymnenschlucht und Änderungen in der Schwarzfelsspitze.",
+      "tipp": "Wer am ersten Abend an einem Boss gescheitert ist, sollte es jetzt noch einmal versuchen – Gruppen, die Stratholme oder Scholomance schaffen, sollen laut Blizzard im Raid spürbar vorankommen.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "text",
+          "titel": "Warum Blizzard die Raids abschwächt",
+          "text": "Blizzard wünscht sich eine gleichmäßige Schwierigkeitskurve. Gruppen, die in Endspiel-Dungeons wie Obere Schwarzfelsspitze, Stratholme, Scholomance oder Shaper's Terrace erfolgreich sind, sollen beim ersten Besuch im Hyjalgipfel oder in Barrow Deeps spürbar vorankommen. Bisher machten viele frühe Bosse zu viel Schaden oder hatten zu viel Leben."
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Wichtigste Boss-Änderungen",
+          "kopf": [
+            "Raid",
+            "Boss",
+            "Änderung"
+          ],
+          "zeilen": [
+            [
+              "Barrow Deeps",
+              "Alle Gegner",
+              "25 % weniger Nahkampfschaden"
+            ],
+            [
+              "Barrow Deeps",
+              "Chillhowl",
+              "20 % weniger Leben, Blizzard 10 % schwächer, Stalagmite Upheaval trifft nicht mehr doppelt"
+            ],
+            [
+              "Barrow Deeps",
+              "Khalith the Dreadspinner",
+              "Khalith und Broodweaver Arrax 10 % weniger Leben, Ruinous Blight trifft anfangs 10 % schwächer"
+            ],
+            [
+              "Barrow Deeps",
+              "Elder Tangleclaw",
+              "Boss, alle vier Totems und Crushing Waters 20 % weniger Leben"
+            ],
+            [
+              "Barrow Deeps",
+              "Well of Sorrow",
+              "20 % weniger Leben, Power Overwhelming 20 % schwächer pro Stapel"
+            ],
+            [
+              "Hyjalgipfel",
+              "Alle Gegner",
+              "25 % weniger Nahkampfschaden"
+            ],
+            [
+              "Hyjalgipfel",
+              "Bandalar",
+              "20 % weniger Leben, Treants 20 % weniger Leben, Dornenaura 15 % schwächer"
+            ],
+            [
+              "Hyjalgipfel",
+              "Ancient of Decay",
+              "20 % weniger Leben, Mycosis 20 % schwächer"
+            ],
+            [
+              "Hyjalgipfel",
+              "Anara Chillwind",
+              "20 % weniger Leben, Lunar Cascade 20 % schwächer, Starfall schlägt später ein und zeigt den Einschlagsort an"
+            ],
+            [
+              "Hyjalgipfel",
+              "The Wild King",
+              "Dreamfall 10 % schwächer, Fehler bei Dreamfall und Convoke the Spirits behoben"
+            ]
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Weitere Änderungen",
+          "punkte": [
+            "Jäger: Sprengfalle trifft zuverlässig und löst Einfangen aus; Spreng- und Frostfalle mehrerer Jäger können gleichzeitig auf einem Ziel liegen.",
+            "Schwarzfelsspitze: Rend Schwarzfaust, Feuerwache Glutseher und Lord Valthalak sind jetzt Elite; die chromatischen Elitewachen erscheinen zusammen mit General Drakkisath neu.",
+            "Ruins of Lordaeron: Ghoul Plague wirkt schwächer.",
+            "Kriegshymnenschlucht: Eine eroberte Flagge bringt 180 statt 80 Ehre.",
+            "Draconic Infused Emblem ist jetzt wie vorgesehen nur einmal ausrüstbar.",
+            "Sengende Schlucht: Die Quest „Suntara Stones“ und der Singed Letter hängen jetzt zusammen – wer eins löscht, verliert auch das andere."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard News – WoW: Forever Hotfixes, 10. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-10-2026"
+        },
+        {
+          "name": "Blizzard-Forum – WoW: Forever Hotfixes, 10. Dezember 2026 (Kaivax)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040/23"
+        },
+        {
+          "name": "Wowhead – Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit",
+          "url": "https://www.wowhead.com/forever/news/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit-384190"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Hotfixes of December 10: Barrow Deeps and Hyjal Summit get much easier",
+          "text": "Just one day after the raid launch, Blizzard tones down both new raids: all enemies in Barrow Deeps and Hyjal Summit deal 25% less melee damage, and many bosses have 10 to 20% less health and weaker abilities. According to the developers, many early bosses dealt too much damage and required too much healing. On top of that come fixes for hunter traps, more honor in Warsong Gulch and changes in Blackrock Spire.",
+          "tipp": "If you got stuck on a boss on the first evening, give it another try now – according to Blizzard, groups that can handle Stratholme or Scholomance should make real progress in the raid.",
+          "inhalt": [
+            {
+              "typ": "text",
+              "titel": "Why Blizzard is toning down the raids",
+              "text": "Blizzard wants a steady difficulty curve. Groups that succeed in endgame dungeons such as Upper Blackrock Spire, Stratholme, Scholomance or Shaper's Terrace should make noticeable progress on their first visit to Hyjal Summit or Barrow Deeps. Until now, many early bosses dealt too much damage or had too much health."
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Key boss changes",
+              "kopf": [
+                "Raid",
+                "Boss",
+                "Change"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "All enemies",
+                  "25% less melee damage"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Chillhowl",
+                  "20% less health, Blizzard 10% weaker, Stalagmite Upheaval no longer hits twice"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Khalith the Dreadspinner",
+                  "Khalith and Broodweaver Arrax 10% less health, Ruinous Blight's initial hit 10% weaker"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Elder Tangleclaw",
+                  "Boss, all four totems and Crushing Waters 20% less health"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Well of Sorrow",
+                  "20% less health, Power Overwhelming 20% weaker per stack"
+                ],
+                [
+                  "Hyjal Summit",
+                  "All enemies",
+                  "25% less melee damage"
+                ],
+                [
+                  "Hyjal Summit",
+                  "Bandalar",
+                  "20% less health, Treants 20% less health, Thorns aura 15% weaker"
+                ],
+                [
+                  "Hyjal Summit",
+                  "Ancient of Decay",
+                  "20% less health, Mycosis 20% weaker"
+                ],
+                [
+                  "Hyjal Summit",
+                  "Anara Chillwind",
+                  "20% less health, Lunar Cascade 20% weaker, Starfall lands later and shows where it will hit"
+                ],
+                [
+                  "Hyjal Summit",
+                  "The Wild King",
+                  "Dreamfall 10% weaker, bug with Dreamfall and Convoke the Spirits fixed"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Other changes",
+              "punkte": [
+                "Hunter: Explosive Trap hits reliably and triggers Entrapment; Explosive and Frost Traps from several hunters can now be on one target at the same time.",
+                "Blackrock Spire: Rend Blackhand, Pyroguard Emberseer and Lord Valthalak are now elite; the Chromatic Elite Guards respawn together with General Drakkisath.",
+                "Ruins of Lordaeron: Ghoul Plague is weaker.",
+                "Warsong Gulch: A flag capture now gives 180 honor instead of 80.",
+                "Draconic Infused Emblem is now unique-equipped as intended.",
+                "Searing Gorge: The quest \"Suntara Stones\" and the Singed Letter are now linked – deleting one removes the other."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Correctifs du 10 décembre : Barrow Deeps et le Sommet d'Hyjal deviennent nettement plus faciles",
+          "text": "Un jour seulement après l'ouverture des raids, Blizzard affaiblit les deux nouveaux raids : tous les ennemis de Barrow Deeps et du Sommet d'Hyjal infligent 25 % de dégâts de mêlée en moins, et de nombreux boss ont 10 à 20 % de points de vie en moins et des techniques plus faibles. Selon les développeurs, beaucoup des premiers boss infligeaient trop de dégâts et exigeaient trop de soins. S'y ajoutent des corrections pour les pièges de chasseur, plus d'honneur au Goulet des Chanteguerres et des changements au pic Rochenoire.",
+          "tipp": "Si vous avez calé sur un boss le premier soir, retentez votre chance maintenant – selon Blizzard, les groupes qui réussissent Stratholme ou Scholomance doivent nettement progresser dans le raid.",
+          "inhalt": [
+            {
+              "typ": "text",
+              "titel": "Pourquoi Blizzard affaiblit les raids",
+              "text": "Blizzard veut une courbe de difficulté régulière. Les groupes qui réussissent des donjons de fin de jeu comme le sommet du pic Rochenoire, Stratholme, Scholomance ou Shaper's Terrace doivent nettement progresser lors de leur première visite au Sommet d'Hyjal ou à Barrow Deeps. Jusqu'ici, beaucoup des premiers boss infligeaient trop de dégâts ou avaient trop de points de vie."
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Principaux changements des boss",
+              "kopf": [
+                "Raid",
+                "Boss",
+                "Changement"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "Tous les ennemis",
+                  "25 % de dégâts de mêlée en moins"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Chillhowl",
+                  "20 % de PV en moins, Blizzard 10 % plus faible, Stalagmite Upheaval ne touche plus deux fois"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Khalith the Dreadspinner",
+                  "Khalith et Broodweaver Arrax 10 % de PV en moins, coup initial de Ruinous Blight 10 % plus faible"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Elder Tangleclaw",
+                  "Boss, les quatre totems et Crushing Waters 20 % de PV en moins"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Well of Sorrow",
+                  "20 % de PV en moins, Power Overwhelming 20 % plus faible par cumul"
+                ],
+                [
+                  "Sommet d'Hyjal",
+                  "Tous les ennemis",
+                  "25 % de dégâts de mêlée en moins"
+                ],
+                [
+                  "Sommet d'Hyjal",
+                  "Bandalar",
+                  "20 % de PV en moins, tréants 20 % de PV en moins, aura d'Épines 15 % plus faible"
+                ],
+                [
+                  "Sommet d'Hyjal",
+                  "Ancient of Decay",
+                  "20 % de PV en moins, Mycosis 20 % plus faible"
+                ],
+                [
+                  "Sommet d'Hyjal",
+                  "Anara Chillwind",
+                  "20 % de PV en moins, Lunar Cascade 20 % plus faible, Starfall tombe plus tard et indique son point d'impact"
+                ],
+                [
+                  "Sommet d'Hyjal",
+                  "The Wild King",
+                  "Dreamfall 10 % plus faible, bug de Dreamfall et Convoke the Spirits corrigé"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Autres changements",
+              "punkte": [
+                "Chasseur : Piège explosif touche de façon fiable et déclenche Piège ; les pièges explosifs et de givre de plusieurs chasseurs peuvent désormais être actifs en même temps sur une cible.",
+                "Pic Rochenoire : Rend Main-noire, le Pyrogarde Prophète ardent et Lord Valthalak sont désormais élites ; les gardes d'élite chromatiques réapparaissent avec le général Drakkisath.",
+                "Ruins of Lordaeron : Ghoul Plague est plus faible.",
+                "Goulet des Chanteguerres : la capture d'un drapeau rapporte 180 points d'honneur au lieu de 80.",
+                "Draconic Infused Emblem est désormais unique-équipé comme prévu.",
+                "Gorge des Vents brûlants : la quête « Suntara Stones » et la Singed Letter sont désormais liées – supprimer l'une retire l'autre."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Hotfixes del 10 de diciembre: Barrow Deeps y la Cima Hyjal se vuelven mucho más fáciles",
+          "text": "Solo un día después de la apertura de las bandas, Blizzard rebaja las dos nuevas bandas: todos los enemigos de Barrow Deeps y la Cima Hyjal infligen un 25 % menos de daño cuerpo a cuerpo, y muchos jefes tienen entre un 10 y un 20 % menos de salud y habilidades más débiles. Según los desarrolladores, muchos de los primeros jefes hacían demasiado daño y exigían demasiada sanación. Además hay correcciones para las trampas de cazador, más honor en la Garganta Grito de Guerra y cambios en la Cumbre de Roca Negra.",
+          "tipp": "Si os atascasteis en un jefe la primera noche, volved a intentarlo ahora: según Blizzard, los grupos que superan Stratholme o Scholomance deberían avanzar claramente en la banda.",
+          "inhalt": [
+            {
+              "typ": "text",
+              "titel": "Por qué Blizzard rebaja las bandas",
+              "text": "Blizzard quiere una curva de dificultad constante. Los grupos que tienen éxito en mazmorras de final de juego como la Cumbre de Roca Negra Superior, Stratholme, Scholomance o Shaper's Terrace deberían avanzar claramente en su primera visita a la Cima Hyjal o a Barrow Deeps. Hasta ahora, muchos de los primeros jefes hacían demasiado daño o tenían demasiada salud."
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Cambios principales de los jefes",
+              "kopf": [
+                "Banda",
+                "Jefe",
+                "Cambio"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "Todos los enemigos",
+                  "25 % menos de daño cuerpo a cuerpo"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Chillhowl",
+                  "20 % menos de salud, Ventisca un 10 % más débil, Stalagmite Upheaval ya no golpea dos veces"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Khalith the Dreadspinner",
+                  "Khalith y Broodweaver Arrax un 10 % menos de salud, golpe inicial de Ruinous Blight un 10 % más débil"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Elder Tangleclaw",
+                  "El jefe, los cuatro tótems y Crushing Waters un 20 % menos de salud"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Well of Sorrow",
+                  "20 % menos de salud, Power Overwhelming un 20 % más débil por acumulación"
+                ],
+                [
+                  "Cima Hyjal",
+                  "Todos los enemigos",
+                  "25 % menos de daño cuerpo a cuerpo"
+                ],
+                [
+                  "Cima Hyjal",
+                  "Bandalar",
+                  "20 % menos de salud, ánimas arbóreas un 20 % menos de salud, aura de Espinas un 15 % más débil"
+                ],
+                [
+                  "Cima Hyjal",
+                  "Ancient of Decay",
+                  "20 % menos de salud, Mycosis un 20 % más débil"
+                ],
+                [
+                  "Cima Hyjal",
+                  "Anara Chillwind",
+                  "20 % menos de salud, Lunar Cascade un 20 % más débil, Starfall cae más tarde y muestra dónde impactará"
+                ],
+                [
+                  "Cima Hyjal",
+                  "The Wild King",
+                  "Dreamfall un 10 % más débil, corregido el error con Dreamfall y Convoke the Spirits"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Otros cambios",
+              "punkte": [
+                "Cazador: Trampa explosiva impacta de forma fiable y activa Atrapar; las trampas explosivas y de escarcha de varios cazadores ya pueden estar a la vez sobre un objetivo.",
+                "Cumbre de Roca Negra: Rend Puño Negro, Piroguardián Brasadivino y Lord Valthalak ahora son élite; los guardias de élite cromáticos reaparecen junto con el general Drakkisath.",
+                "Ruins of Lordaeron: Ghoul Plague es más débil.",
+                "Garganta Grito de Guerra: capturar una bandera da 180 de honor en vez de 80.",
+                "Draconic Infused Emblem ahora es único equipado, como estaba previsto.",
+                "La Garganta de Fuego: la misión «Suntara Stones» y la Singed Letter ahora están vinculadas; al borrar una se pierde la otra."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Хотфиксы от 10 декабря: Barrow Deeps и вершина Хиджала стали заметно проще",
+          "text": "Всего через день после открытия рейдов Blizzard ослабляет оба новых рейда: все противники в Barrow Deeps и на вершине Хиджала наносят на 25% меньше урона в ближнем бою, а у многих боссов на 10–20% меньше здоровья и слабее способности. По словам разработчиков, многие ранние боссы наносили слишком много урона и требовали слишком много исцеления. Кроме того, исправлены ловушки охотников, за флаги в Ущелье Песни Войны дают больше чести, а в Пике Черной горы есть изменения.",
+          "tipp": "Если в первый вечер вы застряли на боссе, попробуйте снова – по словам Blizzard, группы, которые проходят Стратхольм или Некроситет, должны заметно продвинуться в рейде.",
+          "inhalt": [
+            {
+              "typ": "text",
+              "titel": "Почему Blizzard ослабляет рейды",
+              "text": "Blizzard хочет плавную кривую сложности. Группы, которые успешно проходят подземелья высокого уровня вроде Верхней части Пика Черной горы, Стратхольма, Некроситета или Shaper's Terrace, должны заметно продвинуться при первом посещении вершины Хиджала или Barrow Deeps. До сих пор многие ранние боссы наносили слишком много урона или имели слишком много здоровья."
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Главные изменения боссов",
+              "kopf": [
+                "Рейд",
+                "Босс",
+                "Изменение"
+              ],
+              "zeilen": [
+                [
+                  "Barrow Deeps",
+                  "Все противники",
+                  "На 25% меньше урона в ближнем бою"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Chillhowl",
+                  "На 20% меньше здоровья, «Снежная буря» слабее на 10%, Stalagmite Upheaval больше не бьёт дважды"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Khalith the Dreadspinner",
+                  "У Khalith и Broodweaver Arrax на 10% меньше здоровья, первый удар Ruinous Blight слабее на 10%"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Elder Tangleclaw",
+                  "У босса, всех четырёх тотемов и Crushing Waters на 20% меньше здоровья"
+                ],
+                [
+                  "Barrow Deeps",
+                  "Well of Sorrow",
+                  "На 20% меньше здоровья, Power Overwhelming слабее на 20% за стак"
+                ],
+                [
+                  "Вершина Хиджала",
+                  "Все противники",
+                  "На 25% меньше урона в ближнем бою"
+                ],
+                [
+                  "Вершина Хиджала",
+                  "Bandalar",
+                  "На 20% меньше здоровья, у древней на 20% меньше здоровья, аура «Шипов» слабее на 15%"
+                ],
+                [
+                  "Вершина Хиджала",
+                  "Ancient of Decay",
+                  "На 20% меньше здоровья, Mycosis слабее на 20%"
+                ],
+                [
+                  "Вершина Хиджала",
+                  "Anara Chillwind",
+                  "На 20% меньше здоровья, Lunar Cascade слабее на 20%, Starfall падает позже и показывает место удара"
+                ],
+                [
+                  "Вершина Хиджала",
+                  "The Wild King",
+                  "Dreamfall слабее на 10%, исправлена ошибка с Dreamfall и Convoke the Spirits"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Другие изменения",
+              "punkte": [
+                "Охотник: «Взрывная ловушка» срабатывает надёжно и активирует «Захват»; взрывные и ледяные ловушки нескольких охотников теперь могут одновременно действовать на одну цель.",
+                "Пик Черной горы: Ренд Чернорук, Пиростраж Угольный Провидец и лорд Валталак теперь элитные; хроматические элитные стражи появляются заново вместе с генералом Драккисатом.",
+                "Ruins of Lordaeron: Ghoul Plague ослаблена.",
+                "Ущелье Песни Войны: захват флага даёт 180 чести вместо 80.",
+                "Draconic Infused Emblem теперь, как и задумано, можно надеть только один.",
+                "Тлеющее ущелье: задание «Suntara Stones» и Singed Letter теперь связаны – удалив одно, вы теряете и другое."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-11-world-first-hyjalgipfel-vexillum",
+      "datum": "2026-12-11",
+      "kat": "Raids",
+      "titel": "Weltweit erste: Gilde Vexillum schafft den Hyjalgipfel",
+      "text": "Laut Wowhead hat die Gilde Vexillum als erste Gruppe weltweit den kompletten Hyjalgipfel abgeschlossen – zuletzt fiel The Wild King. Die Gilde Numen und weitere Gruppen lagen laut Wowhead dicht dahinter. Barrow Deeps war zum Zeitpunkt des Berichts noch von niemandem ganz geschafft.",
+      "tipp": "Lasst euch vom Rennen der Top-Gilden nicht stressen – die Bosse laufen nicht weg, und seit den Hotfixes vom 10. Dezember sind beide Raids leichter.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Wowhead – World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/news/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever-384174"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "World first: Guild Vexillum clears Hyjal Summit",
+          "text": "According to Wowhead, the guild Vexillum was the first group in the world to clear all of Hyjal Summit – The Wild King was the last boss to fall. According to Wowhead, the guild Numen and other groups were close behind. At the time of the report, nobody had fully cleared Barrow Deeps yet.",
+          "tipp": "Don't let the race of the top guilds stress you out – the bosses aren't going anywhere, and since the December 10 hotfixes both raids are easier.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Premier mondial : la guilde Vexillum termine le Sommet d'Hyjal",
+          "text": "Selon Wowhead, la guilde Vexillum est le premier groupe au monde à avoir terminé tout le Sommet d'Hyjal – The Wild King a été le dernier boss vaincu. Toujours selon Wowhead, la guilde Numen et d'autres groupes suivaient de près. Au moment de l'article, personne n'avait encore terminé Barrow Deeps en entier.",
+          "tipp": "Ne vous laissez pas stresser par la course des meilleures guildes – les boss ne vont nulle part, et depuis les correctifs du 10 décembre les deux raids sont plus faciles.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Primeros del mundo: la hermandad Vexillum completa la Cima Hyjal",
+          "text": "Según Wowhead, la hermandad Vexillum ha sido el primer grupo del mundo en completar toda la Cima Hyjal; The Wild King fue el último jefe en caer. Según Wowhead, la hermandad Numen y otros grupos iban muy de cerca. En el momento del artículo, nadie había completado todavía Barrow Deeps entero.",
+          "tipp": "Que la carrera de las mejores hermandades no os agobie: los jefes no se van a ir, y desde los hotfixes del 10 de diciembre ambas bandas son más fáciles.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Первые в мире: гильдия Vexillum прошла вершину Хиджала",
+          "text": "По данным Wowhead, гильдия Vexillum первой в мире полностью прошла вершину Хиджала – последним пал The Wild King. По данным Wowhead, гильдия Numen и другие группы шли совсем рядом. На момент публикации Barrow Deeps ещё никто не прошёл полностью.",
+          "tipp": "Не переживайте из-за гонки топ-гильдий – боссы никуда не денутся, а после хотфиксов от 10 декабря оба рейда стали проще.",
+          "inhalt": []
+        }
+      }
+    },
+    {
+      "id": "2026-12-11-barrow-deeps-ruf-ringe",
+      "datum": "2026-12-11",
+      "kat": "Raids",
+      "titel": "Barrow Deeps: Ruf bei den Wächtern bringt neue Ringe – laut Wowhead",
+      "text": "Laut Wowhead (Beobachtung von Spielern und Redaktion, nicht von Blizzard bestätigt) lohnt sich der Ruf bei den Wächtern nicht nur für die Tür zu den letzten Bossen. Ab Freundlich gibt es bei Nelanna Keeneye die Quest „A Ring of Gems“, die einen Ring für 8 Enchanted Thorium Bar bringt. Ab Wohlwollend sollen weitere Ringe folgen; Namen und Werte nennt Wowhead nicht.",
+      "tipp": "Wer Verzauberkunst oder Schmiedekunst hat oder Freunde damit, legt schon jetzt ein paar Enchanted Thorium Bar für den Ring zur Seite.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Das Wichtigste laut Wowhead",
+          "punkte": [
+            "Fraktion: die Wächter (The Watchers), Ruf gibt es im Raid Barrow Deeps.",
+            "Händlerin: Nelanna Keeneye.",
+            "Ab Freundlich: Quest „A Ring of Gems“ – ein Ring für 8 Enchanted Thorium Bar.",
+            "Ab Wohlwollend: weitere Ringe (noch ohne genaue Angaben).",
+            "Trash gibt nur bis Freundlich Ruf; danach braucht es andere Wege."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead – Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/news/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever-384172"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Barrow Deeps: Reputation with The Watchers unlocks new rings – according to Wowhead",
+          "text": "According to Wowhead (observations by players and its editors, not confirmed by Blizzard), reputation with The Watchers is worth more than just opening the door to the last bosses. At Friendly, Nelanna Keeneye offers the quest \"A Ring of Gems\", which gives a ring for 8 Enchanted Thorium Bars. More rings are said to follow at Honored; Wowhead doesn't give names or stats.",
+          "tipp": "If you or your friends have Enchanting or Blacksmithing, start putting a few Enchanted Thorium Bars aside for the ring now.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Key facts according to Wowhead",
+              "punkte": [
+                "Faction: The Watchers, reputation is earned in the Barrow Deeps raid.",
+                "Vendor: Nelanna Keeneye.",
+                "At Friendly: quest \"A Ring of Gems\" – one ring for 8 Enchanted Thorium Bars.",
+                "At Honored: more rings (no details yet).",
+                "Trash only gives reputation up to Friendly; after that you need other ways."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Barrow Deeps : la réputation auprès des Watchers débloque de nouveaux anneaux – selon Wowhead",
+          "text": "Selon Wowhead (observations de joueurs et de la rédaction, non confirmé par Blizzard), la réputation auprès des Watchers ne sert pas qu'à ouvrir la porte des derniers boss. À Amical, Nelanna Keeneye propose la quête « A Ring of Gems », qui donne un anneau contre 8 Enchanted Thorium Bar. D'autres anneaux suivraient à Honoré ; Wowhead ne donne ni noms ni caractéristiques.",
+          "tipp": "Si vous ou vos amis avez l'enchantement ou la forge, mettez dès maintenant quelques Enchanted Thorium Bar de côté pour l'anneau.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "L'essentiel selon Wowhead",
+              "punkte": [
+                "Faction : les Watchers, la réputation se gagne dans le raid Barrow Deeps.",
+                "Marchande : Nelanna Keeneye.",
+                "À Amical : quête « A Ring of Gems » – un anneau contre 8 Enchanted Thorium Bar.",
+                "À Honoré : d'autres anneaux (pas encore de détails).",
+                "Le trash ne donne de la réputation que jusqu'à Amical ; ensuite, il faut d'autres moyens."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Barrow Deeps: la reputación con The Watchers desbloquea nuevos anillos, según Wowhead",
+          "text": "Según Wowhead (observaciones de jugadores y de la redacción, no confirmado por Blizzard), la reputación con The Watchers sirve para algo más que abrir la puerta de los últimos jefes. En Amistoso, Nelanna Keeneye ofrece la misión «A Ring of Gems», que da un anillo a cambio de 8 Enchanted Thorium Bar. En Honorable habría más anillos; Wowhead no da nombres ni estadísticas.",
+          "tipp": "Si vosotros o vuestros amigos tenéis Encantamiento o Herrería, id guardando ya algunas Enchanted Thorium Bar para el anillo.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Lo más importante según Wowhead",
+              "punkte": [
+                "Facción: The Watchers; la reputación se gana en la banda Barrow Deeps.",
+                "Vendedora: Nelanna Keeneye.",
+                "En Amistoso: misión «A Ring of Gems», un anillo por 8 Enchanted Thorium Bar.",
+                "En Honorable: más anillos (aún sin detalles).",
+                "El trash solo da reputación hasta Amistoso; después hacen falta otras vías."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Barrow Deeps: репутация у The Watchers открывает новые кольца – по данным Wowhead",
+          "text": "По данным Wowhead (наблюдения игроков и редакции, Blizzard не подтверждала), репутация у The Watchers нужна не только для двери к последним боссам. На «Дружелюбии» у Nelanna Keeneye есть задание «A Ring of Gems», за которое дают кольцо в обмен на 8 Enchanted Thorium Bar. На «Уважении» якобы появятся ещё кольца; названий и характеристик Wowhead не приводит.",
+          "tipp": "Если у вас или ваших друзей есть наложение чар или кузнечное дело, уже сейчас отложите несколько Enchanted Thorium Bar для кольца.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Главное по данным Wowhead",
+              "punkte": [
+                "Фракция: The Watchers, репутацию дают в рейде Barrow Deeps.",
+                "Торговец: Nelanna Keeneye.",
+                "На «Дружелюбии»: задание «A Ring of Gems» – одно кольцо за 8 Enchanted Thorium Bar.",
+                "На «Уважении»: ещё кольца (подробностей пока нет).",
+                "Трэш даёт репутацию только до «Дружелюбия»; дальше нужны другие способы."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-10-hotfixes-9-dezember",
       "datum": "2026-12-10",
       "kat": "Patch",
-      "top": true,
       "titel": "Hotfixes vom 9. Dezember: Weltbuffs nur noch in Hauptstädten, Dunkelmond-Kartendecks funktionieren",
       "text": "Blizzard ändert, wo die großen Weltbuffs wirken: Segen des Kriegshäuptlings, Might of Stormwind und Schlachtruf der Drachentöter erreichen jetzt Spieler in allen sechs Hauptstädten, in den Startgebieten wie Durotar oder dem Wald von Elwynn aber nicht mehr. Außerdem lassen sich die Dunkelmond-Kartendecks endlich zusammensetzen. Dazu kommen Fehlerbehebungen in Stratholme, bei zwei Verzauberungen und bei mehreren Quests.",
       "tipp": "Wer Weltbuffs mitnehmen will, wartet jetzt in einer Hauptstadt statt in Klingenhügel oder Goldhain – und wer Dunkelmond-Karten gesammelt hat, kann sein Deck jetzt fertigstellen.",
@@ -9914,366 +10515,6 @@
           "text": "Blizzard сообщает о двух рекордах запуска WoW Forever: наибольшее число одновременно играющих на старте WoW и больше всего вернувшихся игроков за всю историю игры. Конкретных цифр Blizzard не называет. Команда поблагодарила игроков словами «This is all because of you, the players.»",
           "tipp": "Много игроков – это ещё и переполненные стартовые зоны: если вечером не хочется толкотни, качайся в более спокойное время.",
           "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-07-ui-entwicklernotizen",
-      "datum": "2026-11-07",
-      "kat": "System",
-      "titel": "Entwicklernotizen ergänzt: kleine Verbesserungen an Oberfläche und Bedienung",
-      "text": "Laut Wowhead hat Blizzard die Entwicklernotizen zu WoW Forever um Änderungen an Oberfläche und Barrierefreiheit erweitert. Dazu gehören ein Swing-Timer, der auch auf Entfernung sichtbar bleibt, Hinweise auf die Herkunftstasche bei kombinierten Taschen und klickbare Debuff-Symbole auf Namensplaketten.",
-      "tipp": "Nutzt du kombinierte Taschen, achte auf die Hintergründe der Plätze – so siehst du schnell, in welcher Tasche etwas liegt.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Die Änderungen",
-          "punkte": [
-            "Der Swing-Timer bleibt unabhängig von der Entfernung sichtbar, bis der Schlag fertig ist.",
-            "Bei kombinierten Taschen zeigt der Hintergrund jedes Platzes, zu welcher Tasche er gehört.",
-            "Namensplaketten zeigen Elite-Gegner wieder richtig an; Debuff-Symbole darauf kann man durchklicken.",
-            "Zauberbuch und Talentfenster öffnen auf derselben Höhe wie andere Fenster; der Kampfmodus des Zauberbuchs ist kleiner.",
-            "Die PvP-Anzeigetafel wurde überarbeitet; wer am Ehre-Limit einen Spieler tötet, sieht keinen Ehre-Gewinn mehr.",
-            "Im Tastenbelegungsmenü wird beim Überfahren einer Belegung der passende Aktionsleisten-Knopf hervorgehoben."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Wowhead – WoW: Forever Development Notes Updated – UI and Accessibility",
-          "url": "https://www.wowhead.com/forever/news/wow-forever-development-notes-updated-ui-and-accessibility-updates-383741"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Development notes updated: small UI and usability improvements",
-          "text": "According to Wowhead, Blizzard has expanded the WoW Forever development notes with UI and accessibility changes. These include a swing timer that stays visible at range, hints showing the source bag when bags are combined, and click-through debuff icons on nameplates.",
-          "tipp": "If you use combined bags, watch the slot backgrounds – they show at a glance which bag an item is in.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "The changes",
-              "punkte": [
-                "The swing timer stays visible regardless of distance until the swing finishes.",
-                "With combined bags, each slot's background shows which bag it belongs to.",
-                "Nameplates show elite enemies correctly again; debuff icons on them can be clicked through.",
-                "The spellbook and talent frames open at the same height as other panels; the spellbook's combat mode is smaller.",
-                "The PvP scoreboard was updated; killing a player at the honor cap no longer shows honor gained.",
-                "In the keybinds menu, hovering over a binding highlights the matching action bar button."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Notes de développement complétées : petites améliorations de l'interface et de l'ergonomie",
-          "text": "Selon Wowhead, Blizzard a complété les notes de développement de WoW Forever avec des changements d'interface et d'accessibilité. On y trouve un minuteur de frappe qui reste visible à distance, l'indication du sac d'origine avec les sacs combinés et des icônes d'affaiblissement cliquables à travers sur les barres de nom.",
-          "tipp": "Si tu utilises les sacs combinés, regarde le fond des emplacements – tu vois tout de suite dans quel sac se trouve un objet.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Les changements",
-              "punkte": [
-                "Le minuteur de frappe reste visible quelle que soit la distance jusqu'à la fin du coup.",
-                "Avec les sacs combinés, le fond de chaque emplacement indique à quel sac il appartient.",
-                "Les barres de nom affichent de nouveau correctement les ennemis élites ; on peut cliquer à travers leurs icônes d'affaiblissement.",
-                "Le grimoire et la fenêtre des talents s'ouvrent à la même hauteur que les autres fenêtres ; le mode combat du grimoire est plus petit.",
-                "Le tableau des scores JcJ a été revu ; tuer un joueur au plafond d'honneur n'affiche plus de gain d'honneur.",
-                "Dans le menu des raccourcis, survoler un raccourci met en évidence le bouton correspondant de la barre d'action."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Notas de desarrollo ampliadas: pequeñas mejoras de interfaz y manejo",
-          "text": "Según Wowhead, Blizzard ha ampliado las notas de desarrollo de WoW Forever con cambios de interfaz y accesibilidad. Entre ellos hay un temporizador de golpe que sigue visible a distancia, indicaciones de la bolsa de origen con las bolsas combinadas e iconos de perjuicios en las placas de nombre que se pueden atravesar con clics.",
-          "tipp": "Si usas bolsas combinadas, fíjate en el fondo de las casillas: así ves enseguida en qué bolsa está cada cosa.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Los cambios",
-              "punkte": [
-                "El temporizador de golpe sigue visible sin importar la distancia hasta que termina el golpe.",
-                "Con bolsas combinadas, el fondo de cada casilla muestra a qué bolsa pertenece.",
-                "Las placas de nombre vuelven a mostrar bien a los enemigos élite; sus iconos de perjuicios se pueden atravesar con clics.",
-                "El libro de hechizos y la ventana de talentos se abren a la misma altura que otras ventanas; el modo de combate del libro de hechizos es más pequeño.",
-                "Se actualizó el marcador JcJ; matar a un jugador con el tope de honor ya no muestra honor ganado.",
-                "En el menú de atajos, al pasar el ratón sobre un atajo se resalta el botón correspondiente de la barra de acción."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Заметки разработчиков дополнены: небольшие улучшения интерфейса и управления",
-          "text": "По данным Wowhead, Blizzard дополнила заметки разработчиков WoW Forever изменениями интерфейса и доступности. Среди них – таймер замаха, который виден и на расстоянии, подсказки о сумке-источнике при объединённых сумках и иконки дебаффов на индикаторах здоровья, сквозь которые можно кликать.",
-          "tipp": "Если пользуешься объединёнными сумками, смотри на фон ячеек – так сразу видно, в какой сумке лежит предмет.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Изменения",
-              "punkte": [
-                "Таймер замаха остаётся видимым независимо от расстояния, пока удар не завершится.",
-                "При объединённых сумках фон каждой ячейки показывает, к какой сумке она относится.",
-                "Индикаторы здоровья снова правильно показывают элитных противников; сквозь иконки дебаффов на них можно кликать.",
-                "Книга заклинаний и окно талантов открываются на той же высоте, что и другие окна; боевой режим книги заклинаний стал меньше.",
-                "Обновлена таблица результатов PvP; при убийстве игрока на лимите чести полученная честь больше не показывается.",
-                "В меню назначения клавиш при наведении на привязку подсвечивается соответствующая кнопка на панели команд."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-06-hotfixes-5-november",
-      "datum": "2026-11-06",
-      "kat": "Patch",
-      "titel": "Erste Hotfixes nach dem Start: Respawns, Zephras und Läufer der Ebenen",
-      "text": "Blizzard hat am 5. November die ersten Hotfixes seit dem Start von WoW Forever eingespielt. Sie beheben vor allem Respawn-Probleme bei Questzielen, bringen einen Druidenlehrer und Berufstaschen auf die Zephras-Insel und verhindern, dass Tauren auf Schlachtfeldern schon vor dem Start Stapel von Läufer der Ebenen sammeln. Laut Blizzard wird die Liste mit weiteren Hotfixes ergänzt.",
-      "tipp": "Wollte gestern ein Questziel in Durotar oder den Sümpfen des Elends nicht auftauchen, probier es jetzt einfach noch mal.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Die Hotfixes im Überblick",
-          "punkte": [
-            "Durotar: Yarrog Baneshadow erscheint nicht mehr zu langsam wieder.",
-            "Zephras-Insel: Lotheluum Starbreeze bildet jetzt auch Druiden aus.",
-            "Zephras-Insel: Die Händler für Handwerksbedarf verkaufen wieder Lehrlingstaschen für Berufe.",
-            "Düstermarschen: Einige Murlocs erscheinen nicht mehr zu schnell wieder.",
-            "Sümpfe des Elends: Pelluk erscheint jetzt zuverlässig.",
-            "Quest „Escorting Erland“: Deathstalker Erland erscheint deutlich schneller wieder.",
-            "Quest „The Sisterhood of Elune“: fehlerhafter Text korrigiert.",
-            "Milde Gewürze bringen beim Händler nur noch 1 Kupfer statt 2.",
-            "Schlachtfelder: Läufer der Ebenen (Tauren) lässt sich in der Vorbereitungsphase nicht mehr stapeln; wer eine Flagge trägt, verliert die Stapel."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard – WoW: Forever Hotfixes, 5. November 2026",
-          "url": "https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-november-5-2026"
-        },
-        {
-          "name": "Icy Veins – WoW Forever Hotfixes, November 5th",
-          "url": "https://www.icy-veins.com/wow-forever/news/enemy-spawns-items-plainsrunning-fixes-wow-forever-hotfixes-november-5th/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "First hotfixes after launch: spawns, Zephras and Plainsrunning",
-          "text": "On November 5, Blizzard released the first hotfixes since WoW Forever went live. They mostly fix respawn issues for quest targets, add a Druid trainer and profession bags on Zephras Isle, and stop Tauren from building up Plainsrunning stacks in battlegrounds before the start. Blizzard says the list will be extended as further hotfixes go out.",
-          "tipp": "If a quest target in Durotar or the Swamp of Sorrows wouldn't show up yesterday, simply try again now.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "The hotfixes at a glance",
-              "punkte": [
-                "Durotar: Yarrog Baneshadow no longer respawns too slowly.",
-                "Zephras Isle: Lotheluum Starbreeze now trains Druids as well.",
-                "Zephras Isle: Trade supply vendors sell apprentice profession bags again.",
-                "Dustwallow Marsh: Some murlocs no longer respawn too quickly.",
-                "Swamp of Sorrows: Pelluk now spawns reliably.",
-                "Quest “Escorting Erland”: Deathstalker Erland respawns much faster.",
-                "Quest “The Sisterhood of Elune”: incorrect text fixed.",
-                "Mild Spices now sell to vendors for 1 copper instead of 2.",
-                "Battlegrounds: Plainsrunning (Tauren) can no longer be stacked during the preparation phase; carrying a flag removes your stacks."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Premiers correctifs après le lancement : réapparitions, Zephras et Plainsrunning",
-          "text": "Le 5 novembre, Blizzard a déployé les premiers correctifs depuis la sortie de WoW Forever. Ils corrigent surtout des problèmes de réapparition de cibles de quête, ajoutent un maître des druides et des sacs de métier sur l'île de Zephras, et empêchent les Taurens de cumuler Plainsrunning en champ de bataille avant le début. Selon Blizzard, la liste sera complétée au fil des prochains correctifs.",
-          "tipp": "Si une cible de quête à Durotar ou dans le Marais des Chagrins ne voulait pas apparaître hier, réessayez maintenant.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Les correctifs en bref",
-              "punkte": [
-                "Durotar : Yarrog Baneshadow ne réapparaît plus trop lentement.",
-                "Île de Zephras : Lotheluum Starbreeze forme désormais aussi les druides.",
-                "Île de Zephras : les vendeurs de fournitures d'artisanat vendent de nouveau les sacs de métier d'apprenti.",
-                "Marécage d'Âprefange : certains murlocs ne réapparaissent plus trop vite.",
-                "Marais des Chagrins : Pelluk apparaît désormais de façon fiable.",
-                "Quête « Escorting Erland » : Deathstalker Erland réapparaît beaucoup plus vite.",
-                "Quête « The Sisterhood of Elune » : texte erroné corrigé.",
-                "Les Épices douces se revendent désormais 1 pièce de cuivre au lieu de 2.",
-                "Champs de bataille : Plainsrunning (Taurens) ne se cumule plus pendant la phase de préparation ; porter un drapeau retire les cumuls."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Primeras correcciones tras el lanzamiento: reapariciones, Zephras y Plainsrunning",
-          "text": "El 5 de noviembre, Blizzard publicó las primeras correcciones desde que WoW Forever salió. Sobre todo arreglan problemas de reaparición de objetivos de misión, añaden un instructor de druidas y bolsas de profesión en la isla de Zephras e impiden que los tauren acumulen Plainsrunning en los campos de batalla antes del inicio. Según Blizzard, la lista se ampliará con próximas correcciones.",
-          "tipp": "Si ayer un objetivo de misión en Durotar o el Pantano de las Penas no aparecía, vuelve a intentarlo ahora.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Las correcciones de un vistazo",
-              "punkte": [
-                "Durotar: Yarrog Baneshadow ya no reaparece demasiado lento.",
-                "Isla de Zephras: Lotheluum Starbreeze ahora también entrena a druidas.",
-                "Isla de Zephras: los vendedores de suministros de comercio vuelven a vender bolsas de profesión de aprendiz.",
-                "Marjal Revolcafango: algunos múrlocs ya no reaparecen demasiado rápido.",
-                "Pantano de las Penas: Pelluk ahora aparece de forma fiable.",
-                "Misión «Escorting Erland»: Deathstalker Erland reaparece mucho más rápido.",
-                "Misión «The Sisterhood of Elune»: texto incorrecto corregido.",
-                "Las Especias suaves se venden ahora por 1 cobre en lugar de 2.",
-                "Campos de batalla: Plainsrunning (tauren) ya no se acumula durante la fase de preparación; llevar una bandera elimina las acumulaciones."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Первые хотфиксы после запуска: респаун, Зефрас и Plainsrunning",
-          "text": "5 ноября Blizzard выпустила первые хотфиксы с момента запуска WoW Forever. В основном они исправляют проблемы с респауном квестовых целей, добавляют учителя друидов и сумки для профессий на острове Зефрас, а также не дают тауренам набирать стаки Plainsrunning на полях боя до начала матча. По словам Blizzard, список будет дополняться по мере выхода новых хотфиксов.",
-          "tipp": "Если вчера квестовая цель в Дуротаре или Болоте Печали не появлялась — попробуйте снова сейчас.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Хотфиксы вкратце",
-              "punkte": [
-                "Дуротар: Yarrog Baneshadow больше не возрождается слишком медленно.",
-                "Остров Зефрас: Lotheluum Starbreeze теперь обучает и друидов.",
-                "Остров Зефрас: торговцы ремесленными товарами снова продают сумки ученика для профессий.",
-                "Пылевые топи: некоторые мурлоки больше не возрождаются слишком быстро.",
-                "Болото Печали: Pelluk теперь появляется стабильно.",
-                "Задание «Escorting Erland»: Deathstalker Erland возрождается гораздо быстрее.",
-                "Задание «The Sisterhood of Elune»: исправлен ошибочный текст.",
-                "Мягкие специи теперь продаются торговцу за 1 медяк вместо 2.",
-                "Поля боя: Plainsrunning (таурены) больше не стакается в фазе подготовки; при переносе флага стаки снимаются."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-05-forever-gestartet",
-      "datum": "2026-11-05",
-      "kat": "Start",
-      "titel": "WoW Forever ist gestartet – Server pünktlich online",
-      "text": "In der Nacht auf Donnerstag um 0 Uhr (MEZ) sind die Server von WoW Forever nach einer mehrstündigen Wartung online gegangen. Laut ersten Berichten von Fragster und Kantan.News gab es zum Start Warteschlangen von teils über 2.000 Spielern, die aber schnell kürzer wurden; einige Spieler flogen in den ersten Minuten aus der Charakterauswahl. Auf PvP-Servern begrenzt Blizzard vorübergehend die Charaktererstellung pro Fraktion, um Horde und Allianz im Gleichgewicht zu halten.",
-      "tipp": "Bekommst du beim Login einen Fehler, starte das Spiel neu und stell dich erneut an – das hat laut Spielerberichten meist geholfen.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Das Wichtigste zum Start",
-          "punkte": [
-            "Start am 5. November um 0:00 Uhr MEZ, vorher Wartung ab 19 Uhr am Mittwochabend.",
-            "Warteschlangen zu Beginn teils über 2.000 Plätze, laut Berichten schnell kürzer.",
-            "Vereinzelte Verbindungsabbrüche in der Charakterauswahl und kurzzeitige Fehler beim Zugriff auf Regelsätze (laut Spielerberichten, nicht von Blizzard bestätigt).",
-            "Fraktionslimits auf PvP-Servern sind vorübergehend und sollen gelockert werden, sobald sich die Spielerzahlen eingependelt haben.",
-            "Gamepad-Steuerung ist laut PC Games Hardware noch als Beta gekennzeichnet; für den Chat brauchst du weiterhin eine Tastatur.",
-            "Alte, nicht angepasste Addons können Abstürze oder Anzeigefehler verursachen."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Fragster – WoW Forever ist gestartet",
-          "url": "https://www.fragster.de/wow-forever-ist-gestartet-die-tore-nach-azeroth-sind-offen/"
-        },
-        {
-          "name": "PC Games Hardware – Release-Live-Ticker",
-          "url": "https://www.pcgameshardware.de/World-of-Warcraft-Forever-Spiel-78891/News/Release-Live-Ticker-Serverstatus-Updates-1559000/"
-        },
-        {
-          "name": "Kantan.News – Forever servers launched",
-          "url": "https://kantan.news/news/world-of-warcraft-forever-servers-launched-a-high-demand-return-to-azeroth"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Launch",
-          "titel": "WoW Forever has launched – servers online on time",
-          "text": "WoW Forever's servers went live at midnight CET on Thursday night after a maintenance lasting several hours. According to early reports from Fragster and Kantan.News, queues at launch sometimes exceeded 2,000 players but shrank quickly; some players were disconnected from character select in the first minutes. On PvP realms, Blizzard temporarily limits character creation per faction to keep Horde and Alliance balanced.",
-          "tipp": "If you get an error at login, restart the game and queue again – according to player reports, that usually helped.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Launch at a glance",
-              "punkte": [
-                "Launch on November 5 at 00:00 CET, preceded by maintenance from 7 PM on Wednesday evening.",
-                "Queues initially over 2,000 in places, shrinking quickly according to reports.",
-                "Occasional disconnects at character select and brief errors accessing rulesets (according to player reports, not confirmed by Blizzard).",
-                "Faction limits on PvP realms are temporary and are supposed to be relaxed once population numbers settle.",
-                "According to PC Games Hardware, gamepad controls are still labeled beta; you still need a keyboard for chat.",
-                "Old, non-updated addons can cause crashes or display errors."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Lancement",
-          "titel": "WoW Forever est lancé – serveurs en ligne à l'heure",
-          "text": "Les serveurs de WoW Forever ont ouvert jeudi à minuit (heure de Paris) après une maintenance de plusieurs heures. D'après les premiers retours de Fragster et Kantan.News, les files d'attente dépassaient parfois 2 000 joueurs au lancement mais se sont vite réduites ; certains joueurs ont été déconnectés de l'écran de sélection des personnages dans les premières minutes. Sur les serveurs JcJ, Blizzard limite temporairement la création de personnages par faction pour garder la Horde et l'Alliance équilibrées.",
-          "tipp": "Si tu as une erreur à la connexion, relance le jeu et remets-toi dans la file – selon les joueurs, ça a généralement suffi.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "L'essentiel du lancement",
-              "punkte": [
-                "Lancement le 5 novembre à 0 h (heure de Paris), précédé d'une maintenance dès 19 h mercredi soir.",
-                "Files d'attente de plus de 2 000 places par endroits au début, rapidement réduites selon les retours.",
-                "Déconnexions ponctuelles à la sélection des personnages et brèves erreurs d'accès aux règles de serveur (selon des joueurs, non confirmé par Blizzard).",
-                "Les limites de faction sur les serveurs JcJ sont temporaires et doivent être assouplies une fois la population stabilisée.",
-                "Selon PC Games Hardware, le support manette est toujours indiqué comme bêta ; il faut encore un clavier pour le chat.",
-                "Les anciens addons non mis à jour peuvent provoquer des plantages ou des erreurs d'affichage."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Lanzamiento",
-          "titel": "WoW Forever ya está disponible – servidores en línea puntualmente",
-          "text": "Los servidores de WoW Forever se abrieron el jueves a medianoche (hora peninsular) tras un mantenimiento de varias horas. Según los primeros informes de Fragster y Kantan.News, las colas superaron a veces los 2000 jugadores en el lanzamiento, aunque se redujeron rápido; algunos jugadores fueron desconectados de la selección de personaje en los primeros minutos. En los reinos JcJ, Blizzard limita temporalmente la creación de personajes por facción para mantener equilibradas a la Horda y la Alianza.",
-          "tipp": "Si te sale un error al conectar, reinicia el juego y vuelve a la cola: según los jugadores, eso solía bastar.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Lo esencial del lanzamiento",
-              "punkte": [
-                "Lanzamiento el 5 de noviembre a las 0:00 (CET), con mantenimiento previo desde las 19:00 del miércoles.",
-                "Colas de más de 2000 puestos en algunos reinos al principio, que se redujeron rápido según los informes.",
-                "Desconexiones puntuales en la selección de personaje y errores breves al acceder a los tipos de reino (según jugadores, sin confirmar por Blizzard).",
-                "Los límites de facción en reinos JcJ son temporales y se relajarán cuando la población se estabilice.",
-                "Según PC Games Hardware, el soporte para mando sigue marcado como beta; para el chat aún necesitas teclado.",
-                "Los addons antiguos sin actualizar pueden causar cierres o errores visuales."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Запуск",
-          "titel": "WoW Forever запущен – серверы открылись вовремя",
-          "text": "Серверы WoW Forever открылись в ночь на четверг в 0:00 по центральноевропейскому времени после многочасового техобслуживания. По первым сообщениям Fragster и Kantan.News, очереди на старте местами превышали 2000 игроков, но быстро сократились; некоторых игроков в первые минуты выбрасывало с экрана выбора персонажа. На PvP-серверах Blizzard временно ограничивает создание персонажей по фракциям, чтобы сохранить баланс Орды и Альянса.",
-          "tipp": "Если при входе выскакивает ошибка, перезапусти игру и встань в очередь заново – по отзывам игроков, обычно это помогало.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Главное о запуске",
-              "punkte": [
-                "Запуск 5 ноября в 0:00 CET, перед этим техобслуживание с 19:00 в среду вечером.",
-                "Очереди поначалу местами больше 2000 мест, по сообщениям быстро сократились.",
-                "Отдельные разрывы соединения на выборе персонажа и кратковременные ошибки доступа к типам серверов (по сообщениям игроков, Blizzard не подтверждала).",
-                "Ограничения по фракциям на PvP-серверах временные и будут ослаблены, когда численность стабилизируется.",
-                "По данным PC Games Hardware, поддержка геймпада всё ещё помечена как бета; для чата по-прежнему нужна клавиатура.",
-                "Старые необновлённые аддоны могут вызывать вылеты или ошибки отображения."
-              ]
-            }
-          ]
         }
       }
     }
