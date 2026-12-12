@@ -1,12 +1,708 @@
 {
-  "stand": "2026-12-11",
+  "stand": "2026-12-12",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-12-hotfixes-11-dezember",
+      "datum": "2026-12-12",
+      "kat": "Patch",
+      "top": true,
+      "titel": "Hotfixes vom 11. Dezember: Stärkere Schilde beim Leveln, Anara Chillwind wird leichter",
+      "text": "Blizzard verstärkt die niedrigen Ränge mehrerer Schutzzauber von Magiern und Priestern sowie Blutsauger beim Hexenmeister, damit sie zu den höheren Lebenspunkten seit dem 1. Dezember passen. Auf Stufe 60 soll sich dadurch laut Blizzard nichts ändern. Außerdem wird der Hyjalgipfel-Boss Anara Chillwind erneut abgeschwächt, und vor dem Portal zu Barrow Deeps in Winterquell stehen zwei Gegner weniger.",
+      "tipp": "Wer gerade einen Magier, Priester oder Hexenmeister levelt, hält mit den niedrigen Rängen von Schild und Blutsauger jetzt spürbar mehr aus – ein Grund mehr, die Zauber beim Leveln wirklich zu nutzen.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Klassenänderungen (höhere Grundwerte)",
+          "kopf": [
+            "Klasse",
+            "Zauber",
+            "Änderung"
+          ],
+          "zeilen": [
+            [
+              "Magier",
+              "Eisbarriere",
+              "Rang 1–2 +20 %, Rang 3 +10 %, Rang 4 unverändert"
+            ],
+            [
+              "Magier",
+              "Manaschild",
+              "Rang 1–4 +20 %, Rang 5 +8 %, Rang 6 unverändert"
+            ],
+            [
+              "Magier",
+              "Feuerzauberschutz und Frostzauberschutz",
+              "Rang 1–3 +30 %, Rang 4 +15 %, Rang 5 unverändert"
+            ],
+            [
+              "Priester",
+              "Machtwort: Schild",
+              "Rang 1–6 +30 %, Rang 7 +20 %, Rang 8 +15 %, Rang 9 +7 %, Rang 10 unverändert"
+            ],
+            [
+              "Hexenmeister",
+              "Blutsauger",
+              "Rang 1–4 +20 %, Rang 5 +9 %, Rang 6 unverändert"
+            ]
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Hyjalgipfel: Anara Chillwind",
+          "punkte": [
+            "Singularity und Starfall machen 35 % weniger Schaden und können jetzt widerstanden werden.",
+            "Starfall kommt zu Beginn 2 Sekunden später.",
+            "Lunar Mark trifft nur noch 5 statt 6 Ziele, hat 7 Sekunden mehr Abklingzeit und macht 4 % weniger Schaden.",
+            "Lunar Fire hat 2 Sekunden weniger Abklingzeit, Lunar Venting macht 35 % weniger Schaden."
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Weitere Änderungen",
+          "punkte": [
+            "Zwei Gegner vor dem Portal zu Barrow Deeps in Winterquell wurden entfernt.",
+            "Raid-Fläschchen und -Elixiere brauchen weniger Kräuter, die Damaged Undermine Supply Crate gibt mehr Raid-Kräuter (eigene Meldung).",
+            "Entzaubern hergestellter Raid-Gegenstände gibt keine Malleable Essence of Nature mehr."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard – WoW: Forever Hotfixes, 11. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+        },
+        {
+          "name": "Blizzard-Forum – WoW: Forever Hotfixes, 11. Dezember 2026",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/1"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Hotfixes for December 11: Stronger shields while leveling, Anara Chillwind gets easier",
+          "text": "Blizzard is buffing the low ranks of several mage and priest protection spells as well as the warlock's Drain Life so they keep up with the higher health pools introduced on December 1. According to Blizzard, nothing should change at level 60. The Hyjal Summit boss Anara Chillwind is also toned down again, and there are two fewer enemies in front of the Barrow Deeps portal in Winterspring.",
+          "tipp": "If you're leveling a mage, priest or warlock, the low ranks of your shields and Drain Life now hold up noticeably better – one more reason to actually use them while leveling.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Class changes (higher base values)",
+              "kopf": [
+                "Class",
+                "Spell",
+                "Change"
+              ],
+              "zeilen": [
+                [
+                  "Mage",
+                  "Ice Barrier",
+                  "Ranks 1–2 +20%, Rank 3 +10%, Rank 4 unchanged"
+                ],
+                [
+                  "Mage",
+                  "Mana Shield",
+                  "Ranks 1–4 +20%, Rank 5 +8%, Rank 6 unchanged"
+                ],
+                [
+                  "Mage",
+                  "Fire Ward and Frost Ward",
+                  "Ranks 1–3 +30%, Rank 4 +15%, Rank 5 unchanged"
+                ],
+                [
+                  "Priest",
+                  "Power Word: Shield",
+                  "Ranks 1–6 +30%, Rank 7 +20%, Rank 8 +15%, Rank 9 +7%, Rank 10 unchanged"
+                ],
+                [
+                  "Warlock",
+                  "Drain Life",
+                  "Ranks 1–4 +20%, Rank 5 +9%, Rank 6 unchanged"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Hyjal Summit: Anara Chillwind",
+              "punkte": [
+                "Singularity and Starfall deal 35% less damage and can now be resisted.",
+                "Starfall's first cast comes 2 seconds later.",
+                "Lunar Mark now hits 5 targets instead of 6, has a 7-second longer cooldown and deals 4% less damage.",
+                "Lunar Fire's cooldown is 2 seconds shorter, Lunar Venting deals 35% less damage."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Other changes",
+              "punkte": [
+                "Two enemies in front of the Barrow Deeps portal in Winterspring were removed.",
+                "Raid flasks and elixirs need fewer herbs, and the Damaged Undermine Supply Crate gives more raid herbs (separate news item).",
+                "Disenchanting crafted raid items no longer gives Malleable Essence of Nature."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Correctifs du 11 décembre : boucliers plus solides en montée de niveau, Anara Chillwind plus facile",
+          "text": "Blizzard renforce les rangs inférieurs de plusieurs sorts de protection du mage et du prêtre, ainsi que Drain de vie du démoniste, pour suivre la hausse des points de vie du 1er décembre. Selon Blizzard, rien ne devrait changer au niveau 60. Le boss du Sommet d'Hyjal Anara Chillwind est de nouveau affaibli, et deux ennemis de moins attendent devant le portail de Barrow Deeps au Berceau-de-l'Hiver.",
+          "tipp": "Si vous montez un mage, un prêtre ou un démoniste, les rangs inférieurs de vos boucliers et de Drain de vie tiennent nettement mieux – une raison de plus de les utiliser en montée de niveau.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Changements de classe (valeurs de base plus élevées)",
+              "kopf": [
+                "Classe",
+                "Sort",
+                "Changement"
+              ],
+              "zeilen": [
+                [
+                  "Mage",
+                  "Barrière de glace",
+                  "Rangs 1–2 +20 %, rang 3 +10 %, rang 4 inchangé"
+                ],
+                [
+                  "Mage",
+                  "Bouclier de mana",
+                  "Rangs 1–4 +20 %, rang 5 +8 %, rang 6 inchangé"
+                ],
+                [
+                  "Mage",
+                  "Gardien de feu et Gardien de givre",
+                  "Rangs 1–3 +30 %, rang 4 +15 %, rang 5 inchangé"
+                ],
+                [
+                  "Prêtre",
+                  "Mot de pouvoir : Bouclier",
+                  "Rangs 1–6 +30 %, rang 7 +20 %, rang 8 +15 %, rang 9 +7 %, rang 10 inchangé"
+                ],
+                [
+                  "Démoniste",
+                  "Drain de vie",
+                  "Rangs 1–4 +20 %, rang 5 +9 %, rang 6 inchangé"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Sommet d'Hyjal : Anara Chillwind",
+              "punkte": [
+                "Singularity et Starfall infligent 35 % de dégâts en moins et peuvent désormais être résistés.",
+                "Le premier Starfall arrive 2 secondes plus tard.",
+                "Lunar Mark touche 5 cibles au lieu de 6, a 7 secondes de temps de recharge en plus et inflige 4 % de dégâts en moins.",
+                "Lunar Fire a 2 secondes de temps de recharge en moins, Lunar Venting inflige 35 % de dégâts en moins."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Autres changements",
+              "punkte": [
+                "Deux ennemis devant le portail de Barrow Deeps au Berceau-de-l'Hiver ont été retirés.",
+                "Les flacons et élixirs de raid demandent moins d'herbes, et la Damaged Undermine Supply Crate donne plus d'herbes de raid (actualité séparée).",
+                "Désenchanter des objets de raid fabriqués ne donne plus de Malleable Essence of Nature."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Correcciones del 11 de diciembre: escudos más fuertes al subir de nivel y Anara Chillwind más fácil",
+          "text": "Blizzard mejora los rangos bajos de varios hechizos de protección de magos y sacerdotes, además de Drenar vida del brujo, para que estén a la altura de la mayor salud introducida el 1 de diciembre. Según Blizzard, a nivel 60 no debería cambiar nada. La jefa de la Cumbre Hyjal Anara Chillwind vuelve a debilitarse y hay dos enemigos menos frente al portal de Barrow Deeps en Cuna del Invierno.",
+          "tipp": "Si estás subiendo un mago, sacerdote o brujo, los rangos bajos de tus escudos y de Drenar vida aguantan ahora bastante más: un motivo más para usarlos mientras subes de nivel.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Cambios de clase (valores base más altos)",
+              "kopf": [
+                "Clase",
+                "Hechizo",
+                "Cambio"
+              ],
+              "zeilen": [
+                [
+                  "Mago",
+                  "Barrera de hielo",
+                  "Rangos 1–2 +20 %, rango 3 +10 %, rango 4 sin cambios"
+                ],
+                [
+                  "Mago",
+                  "Escudo de maná",
+                  "Rangos 1–4 +20 %, rango 5 +8 %, rango 6 sin cambios"
+                ],
+                [
+                  "Mago",
+                  "Resguardo contra el fuego y Resguardo contra la escarcha",
+                  "Rangos 1–3 +30 %, rango 4 +15 %, rango 5 sin cambios"
+                ],
+                [
+                  "Sacerdote",
+                  "Palabra de poder: escudo",
+                  "Rangos 1–6 +30 %, rango 7 +20 %, rango 8 +15 %, rango 9 +7 %, rango 10 sin cambios"
+                ],
+                [
+                  "Brujo",
+                  "Drenar vida",
+                  "Rangos 1–4 +20 %, rango 5 +9 %, rango 6 sin cambios"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Cumbre Hyjal: Anara Chillwind",
+              "punkte": [
+                "Singularity y Starfall infligen un 35 % menos de daño y ahora se pueden resistir.",
+                "El primer Starfall llega 2 segundos más tarde.",
+                "Lunar Mark alcanza 5 objetivos en vez de 6, tiene 7 segundos más de reutilización e inflige un 4 % menos de daño.",
+                "Lunar Fire tiene 2 segundos menos de reutilización y Lunar Venting inflige un 35 % menos de daño."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Otros cambios",
+              "punkte": [
+                "Se han eliminado dos enemigos frente al portal de Barrow Deeps en Cuna del Invierno.",
+                "Los frascos y elixires de banda necesitan menos hierbas y la Damaged Undermine Supply Crate da más hierbas de banda (noticia aparte).",
+                "Desencantar objetos de banda fabricados ya no da Malleable Essence of Nature."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Исправления от 11 декабря: щиты сильнее при прокачке, Anara Chillwind стала проще",
+          "text": "Blizzard усиливает низкие ранги нескольких защитных заклинаний магов и жрецов, а также «Похищение жизни» чернокнижника, чтобы они соответствовали возросшему с 1 декабря запасу здоровья. По словам Blizzard, на 60-м уровне ничего не изменится. Босс Вершины Хиджала Anara Chillwind снова ослаблена, а перед порталом в Barrow Deeps в Зимних Ключах стало на двух противников меньше.",
+          "tipp": "Если вы качаете мага, жреца или чернокнижника, низкие ранги щитов и «Похищения жизни» теперь заметно надёжнее – ещё один повод активно пользоваться ими при прокачке.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Изменения классов (выше базовые значения)",
+              "kopf": [
+                "Класс",
+                "Заклинание",
+                "Изменение"
+              ],
+              "zeilen": [
+                [
+                  "Маг",
+                  "Ледяная преграда",
+                  "Ранги 1–2 +20%, ранг 3 +10%, ранг 4 без изменений"
+                ],
+                [
+                  "Маг",
+                  "Щит маны",
+                  "Ранги 1–4 +20%, ранг 5 +8%, ранг 6 без изменений"
+                ],
+                [
+                  "Маг",
+                  "Защита от огня и Защита от магии льда",
+                  "Ранги 1–3 +30%, ранг 4 +15%, ранг 5 без изменений"
+                ],
+                [
+                  "Жрец",
+                  "Слово силы: Щит",
+                  "Ранги 1–6 +30%, ранг 7 +20%, ранг 8 +15%, ранг 9 +7%, ранг 10 без изменений"
+                ],
+                [
+                  "Чернокнижник",
+                  "Похищение жизни",
+                  "Ранги 1–4 +20%, ранг 5 +9%, ранг 6 без изменений"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Вершина Хиджала: Anara Chillwind",
+              "punkte": [
+                "Singularity и Starfall наносят на 35% меньше урона, и теперь им можно сопротивляться.",
+                "Первый Starfall начинается на 2 секунды позже.",
+                "Lunar Mark поражает 5 целей вместо 6, восстанавливается на 7 секунд дольше и наносит на 4% меньше урона.",
+                "Lunar Fire восстанавливается на 2 секунды быстрее, Lunar Venting наносит на 35% меньше урона."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Прочие изменения",
+              "punkte": [
+                "Убраны два противника перед порталом в Barrow Deeps в Зимних Ключах.",
+                "Рейдовым настоям и эликсирам нужно меньше трав, а Damaged Undermine Supply Crate даёт больше рейдовых трав (отдельная новость).",
+                "Распыление созданных рейдовых предметов больше не даёт Malleable Essence of Nature."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-12-raid-verbrauchsgueter-guenstiger",
+      "datum": "2026-12-12",
+      "kat": "Patch",
+      "titel": "Raid-Vorbereitung wird billiger: Fläschchen brauchen weniger Kräuter, Elixiere halten länger",
+      "text": "Mit den Hotfixes vom 11. Dezember senkt Blizzard die Kräuterkosten für viele Raid-Fläschchen, -Elixiere und -Tränke. Werte-Elixiere mit 30 Minuten Dauer halten jetzt 1 Stunde, Feuerwasser 30 statt 20 Minuten. Blizzard will damit nach eigenen Worten die größten Engpässe bei der Raid-Vorbereitung lösen; zusätzlich gibt die Damaged Undermine Supply Crate aus Endspiel-Dungeons deutlich mehr Raid-Kräuter.",
+      "tipp": "Wer Kräuter für Fläschchen gehortet hat, sollte die Preise im Auktionshaus beobachten – durch die niedrigeren Kosten dürften Fläschchen und Elixiere günstiger werden.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Fläschchen: neue Kräuterkosten",
+          "kopf": [
+            "Fläschchen",
+            "Vorher",
+            "Jetzt"
+          ],
+          "zeilen": [
+            [
+              "Fläschchen der Titanen",
+              "30 Gromsblut, 10 Steinschuppenöl",
+              "20 Gromsblut, 6 Steinschuppenöl"
+            ],
+            [
+              "Fläschchen der destillierten Weisheit",
+              "30 Traumblatt, 10 Eiskappe",
+              "20 Traumblatt, 6 Eiskappe"
+            ],
+            [
+              "Fläschchen der obersten Macht",
+              "30 Traumblatt, 10 Bergsilbersalbei",
+              "20 Traumblatt, 6 Bergsilbersalbei"
+            ],
+            [
+              "Fläschchen der chromatischen Resistenz",
+              "30 Eiskappe, 10 Bergsilbersalbei",
+              "20 Eiskappe, 6 Bergsilbersalbei"
+            ]
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Weitere Änderungen",
+          "punkte": [
+            "Werte-Elixiere mit 30 Minuten Dauer halten jetzt 1 Stunde; Elixiere mit 1 Stunde und kurze Spaß- oder Hilfstränke bleiben gleich.",
+            "Feuerwasser der Winterfell und Destilliertes Feuerwasser halten 30 statt 20 Minuten.",
+            "Viele weitere Elixiere und Tränke brauchen weniger Kräuter, z. B. Großes Arkanes Elixier, Elixier der Schattenmacht und Erheblicher Manatrank; einige nutzen jetzt Kristallphiolen statt Durchdrungener Phiolen.",
+            "Damaged Undermine Supply Crate: mehr Raid-Kräuter, höhere Chance auf seltenes Bonusmaterial, neu mit Dunkler Rune und Death Lotus; Roher Winterkalmar, Steinschuppenaal, Teufelssaurierleder und Riesiger Smaragd sind nicht mehr drin."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard – WoW: Forever Hotfixes, 11. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026"
+        },
+        {
+          "name": "Wowhead – Adjustments to WoW: Forever Consumables Now Live",
+          "url": "https://www.wowhead.com/forever/news/adjustments-to-wow-forever-consumables-now-live-duration-increases-and-384200"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Raid prep gets cheaper: flasks need fewer herbs, elixirs last longer",
+          "text": "With the December 11 hotfixes, Blizzard lowers the herb costs of many raid flasks, elixirs and potions. Stat elixirs with a 30-minute duration now last 1 hour, Firewater lasts 30 instead of 20 minutes. Blizzard says it wants to relieve the biggest bottlenecks in raid preparation; on top of that, the Damaged Undermine Supply Crate from endgame dungeons gives noticeably more raid herbs.",
+          "tipp": "If you've been hoarding herbs for flasks, keep an eye on Auction House prices – with lower costs, flasks and elixirs are likely to get cheaper.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Flasks: new herb costs",
+              "kopf": [
+                "Flask",
+                "Before",
+                "Now"
+              ],
+              "zeilen": [
+                [
+                  "Flask of the Titans",
+                  "30 Gromsblood, 10 Stonescale Oil",
+                  "20 Gromsblood, 6 Stonescale Oil"
+                ],
+                [
+                  "Flask of Distilled Wisdom",
+                  "30 Dreamfoil, 10 Icecap",
+                  "20 Dreamfoil, 6 Icecap"
+                ],
+                [
+                  "Flask of Supreme Power",
+                  "30 Dreamfoil, 10 Mountain Silversage",
+                  "20 Dreamfoil, 6 Mountain Silversage"
+                ],
+                [
+                  "Flask of Chromatic Resistance",
+                  "30 Icecap, 10 Mountain Silversage",
+                  "20 Icecap, 6 Mountain Silversage"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Other changes",
+              "punkte": [
+                "Stat elixirs with a 30-minute duration now last 1 hour; 1-hour elixirs and short novelty or utility potions are unchanged.",
+                "Winterfall Firewater and Distilled Firewater last 30 instead of 20 minutes.",
+                "Many other elixirs and potions need fewer herbs, e.g. Greater Arcane Elixir, Elixir of Shadow Power and Major Mana Potion; some now use Crystal Vials instead of Imbued Vials.",
+                "Damaged Undermine Supply Crate: more raid herbs, a higher chance of a rare bonus material, now with Dark Rune and Death Lotus; Raw Winter Squid, Stonescale Eel, Devilsaur Leather and Huge Emerald were removed."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Préparer un raid coûte moins cher : moins d'herbes pour les flacons, des élixirs plus longs",
+          "text": "Avec les correctifs du 11 décembre, Blizzard réduit le coût en herbes de nombreux flacons, élixirs et potions de raid. Les élixirs de caractéristiques de 30 minutes durent désormais 1 heure, l'Eau-de-feu 30 minutes au lieu de 20. Blizzard dit vouloir supprimer les plus gros goulots d'étranglement de la préparation des raids ; en plus, la Damaged Undermine Supply Crate des donjons de fin de jeu donne nettement plus d'herbes de raid.",
+          "tipp": "Si vous avez stocké des herbes pour les flacons, surveillez les prix à l'hôtel des ventes – avec des coûts plus bas, flacons et élixirs devraient baisser.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Flacons : nouveaux coûts en herbes",
+              "kopf": [
+                "Flacon",
+                "Avant",
+                "Maintenant"
+              ],
+              "zeilen": [
+                [
+                  "Flacon des Titans",
+                  "30 Gromsang, 10 Huile d'écaille-de-pierre",
+                  "20 Gromsang, 6 Huile d'écaille-de-pierre"
+                ],
+                [
+                  "Flacon de sagesse distillée",
+                  "30 Feuillerêve, 10 Calot de glace",
+                  "20 Feuillerêve, 6 Calot de glace"
+                ],
+                [
+                  "Flacon de pouvoir suprême",
+                  "30 Feuillerêve, 10 Sauge-argent des montagnes",
+                  "20 Feuillerêve, 6 Sauge-argent des montagnes"
+                ],
+                [
+                  "Flacon de résistance chromatique",
+                  "30 Calot de glace, 10 Sauge-argent des montagnes",
+                  "20 Calot de glace, 6 Sauge-argent des montagnes"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Autres changements",
+              "punkte": [
+                "Les élixirs de caractéristiques de 30 minutes durent désormais 1 heure ; les élixirs d'une heure et les petites potions utilitaires ou amusantes ne changent pas.",
+                "L'Eau-de-feu des Tombe-hiver et l'Eau-de-feu distillée durent 30 minutes au lieu de 20.",
+                "Beaucoup d'autres élixirs et potions demandent moins d'herbes, par ex. Élixir des Arcanes supérieur, Élixir de puissance de l'ombre et Potion de mana majeure ; certains utilisent maintenant des fioles de cristal au lieu de fioles imprégnées.",
+                "Damaged Undermine Supply Crate : plus d'herbes de raid, plus de chances d'obtenir un matériau rare bonus, désormais avec Rune sombre et Death Lotus ; Calmar hivernal cru, Anguille écaille-de-pierre, Cuir de diablosaure et Énorme émeraude ont été retirés."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Prepararse para la banda sale más barato: los frascos piden menos hierbas y los elixires duran más",
+          "text": "Con las correcciones del 11 de diciembre, Blizzard reduce el coste en hierbas de muchos frascos, elixires y pociones de banda. Los elixires de atributos de 30 minutos duran ahora 1 hora y el Aguardiente, 30 minutos en lugar de 20. Blizzard dice que quiere aliviar los mayores cuellos de botella de la preparación de bandas; además, la Damaged Undermine Supply Crate de las mazmorras de nivel máximo da bastantes más hierbas de banda.",
+          "tipp": "Si has acumulado hierbas para frascos, vigila los precios de la casa de subastas: con costes más bajos, frascos y elixires deberían abaratarse.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Frascos: nuevos costes en hierbas",
+              "kopf": [
+                "Frasco",
+                "Antes",
+                "Ahora"
+              ],
+              "zeilen": [
+                [
+                  "Frasco de los titanes",
+                  "30 Gromsangre, 10 Aceite de escama pétrea",
+                  "20 Gromsangre, 6 Aceite de escama pétrea"
+                ],
+                [
+                  "Frasco de sabiduría destilada",
+                  "30 Hojasueño, 10 Setelo",
+                  "20 Hojasueño, 6 Setelo"
+                ],
+                [
+                  "Frasco de poder supremo",
+                  "30 Hojasueño, 10 Salviargenta de montaña",
+                  "20 Hojasueño, 6 Salviargenta de montaña"
+                ],
+                [
+                  "Frasco de resistencia cromática",
+                  "30 Setelo, 10 Salviargenta de montaña",
+                  "20 Setelo, 6 Salviargenta de montaña"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Otros cambios",
+              "punkte": [
+                "Los elixires de atributos de 30 minutos duran ahora 1 hora; los elixires de 1 hora y las pociones cortas de utilidad o diversión no cambian.",
+                "El Aguardiente de Nevada y el Aguardiente destilado duran 30 minutos en lugar de 20.",
+                "Muchos otros elixires y pociones necesitan menos hierbas, p. ej. Elixir arcano superior, Elixir de poder de las Sombras y Poción de maná excelente; algunos usan ahora viales de cristal en lugar de viales imbuidos.",
+                "Damaged Undermine Supply Crate: más hierbas de banda, más probabilidad de un material raro adicional y ahora con Runa oscura y Death Lotus; ya no da Calamar invernal crudo, Anguila escama pétrea, Cuero de demosaurio ni Esmeralda enorme."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Подготовка к рейду дешевеет: настоям нужно меньше трав, эликсиры действуют дольше",
+          "text": "Исправлениями от 11 декабря Blizzard снижает расход трав на многие рейдовые настои, эликсиры и зелья. Эликсиры характеристик длительностью 30 минут теперь действуют 1 час, огненная вода – 30 минут вместо 20. По словам Blizzard, цель – убрать главные узкие места в подготовке к рейдам; кроме того, Damaged Undermine Supply Crate из подземелий высокого уровня даёт заметно больше рейдовых трав.",
+          "tipp": "Если вы копили травы для настоев, следите за ценами на аукционе – из-за меньших затрат настои и эликсиры, скорее всего, подешевеют.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Настои: новый расход трав",
+              "kopf": [
+                "Настой",
+                "Раньше",
+                "Теперь"
+              ],
+              "zeilen": [
+                [
+                  "Настой титанов",
+                  "30 Кровь Грома, 10 Масло каменной чешуи",
+                  "20 Кровь Грома, 6 Масло каменной чешуи"
+                ],
+                [
+                  "Настой дистиллированной мудрости",
+                  "30 Снолист, 10 Льдяник",
+                  "20 Снолист, 6 Льдяник"
+                ],
+                [
+                  "Настой высшей силы",
+                  "30 Снолист, 10 Горный серебрянник",
+                  "20 Снолист, 6 Горный серебрянник"
+                ],
+                [
+                  "Настой хроматической сопротивляемости",
+                  "30 Льдяник, 10 Горный серебрянник",
+                  "20 Льдяник, 6 Горный серебрянник"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Прочие изменения",
+              "punkte": [
+                "Эликсиры характеристик длительностью 30 минут теперь действуют 1 час; часовые эликсиры и короткие развлекательные или вспомогательные зелья не изменились.",
+                "Огненная вода Зимней Спячки и дистиллированная огненная вода действуют 30 минут вместо 20.",
+                "Многим другим эликсирам и зельям нужно меньше трав, например большому магическому эликсиру, эликсиру темной магии и превосходному зелью маны; некоторые теперь используют хрустальные флаконы вместо зачарованных.",
+                "Damaged Undermine Supply Crate: больше рейдовых трав, выше шанс на редкий бонусный материал, теперь с Темной руной и Death Lotus; сырой зимний кальмар, каменночешуйчатый угорь, кожа дьявозавра и огромный изумруд больше не выпадают."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-12-kostenlose-testversion-stufe-10",
+      "datum": "2026-12-12",
+      "kat": "System",
+      "titel": "WoW Forever kostenlos testen – aber nur bis Stufe 10",
+      "text": "Blizzard bietet seit dem 9. Dezember eine kostenlose Testversion von WoW Forever für Windows-PCs an. Alle 9 Klassen sind spielbar, die Stufe ist aber auf 10 begrenzt – laut Icy Veins reicht das nach Berichten aus dem Forum für etwa eine Stunde Spielzeit. Handel, Post, Auktionshaus und Gilden sind gesperrt.",
+      "tipp": "Ideal, um Freunden das Spiel zu zeigen: Ladet sie aktiv in eure Gruppe ein, denn Testspieler können selbst keine Gruppe gründen und nur Freunden flüstern.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Einschränkungen der Testversion",
+          "punkte": [
+            "Höchststufe 10 (die normale WoW-Testversion geht bis Stufe 20).",
+            "Kein Handel, keine Post und kein Auktionshaus.",
+            "Gilden können weder gegründet noch betreten werden.",
+            "Gruppen nur, wenn man eingeladen wird; Flüstern nur an Freunde.",
+            "Gilt nur für WoW Forever, nicht für Classic Era, Hardcore, Anniversary oder Mists of Pandaria Classic."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Icy Veins – Players Can Now Try WoW Forever Free, But Level 10 Comes Fast",
+          "url": "https://icy-veins.com/wow-forever/news/players-can-now-try-wow-forever-free-but-level-10-comes-fast"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "System",
+          "titel": "Try WoW Forever for free – but only up to level 10",
+          "text": "Since December 9, Blizzard has offered a free trial of WoW Forever for Windows PCs. All 9 classes are playable, but the level is capped at 10 – according to Icy Veins, citing forum reports, that's enough for about one hour of play. Trading, mail, the Auction House and guilds are locked.",
+          "tipp": "Great for showing the game to friends: invite them to your group yourself, because trial players can't form a group and can only whisper friends.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Trial restrictions",
+              "punkte": [
+                "Level cap of 10 (the regular WoW trial goes up to level 20).",
+                "No trading, no mail and no Auction House.",
+                "Guilds can't be created or joined.",
+                "Groups only when invited; whispers only to friends.",
+                "Only covers WoW Forever, not Classic Era, Hardcore, Anniversary or Mists of Pandaria Classic."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Système",
+          "titel": "Essayer WoW Forever gratuitement – mais seulement jusqu'au niveau 10",
+          "text": "Depuis le 9 décembre, Blizzard propose un essai gratuit de WoW Forever sur PC Windows. Les 9 classes sont jouables, mais le niveau est limité à 10 – selon Icy Veins, qui cite des retours du forum, cela représente environ une heure de jeu. Échanges, courrier, hôtel des ventes et guildes sont bloqués.",
+          "tipp": "Idéal pour faire découvrir le jeu à des amis : invitez-les vous-même dans votre groupe, car les joueurs en essai ne peuvent pas créer de groupe et ne peuvent chuchoter qu'à leurs amis.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Restrictions de l'essai",
+              "punkte": [
+                "Niveau maximum 10 (l'essai classique de WoW va jusqu'au niveau 20).",
+                "Pas d'échanges, pas de courrier et pas d'hôtel des ventes.",
+                "Impossible de créer ou de rejoindre une guilde.",
+                "Groupe uniquement sur invitation ; chuchotements uniquement aux amis.",
+                "Valable uniquement pour WoW Forever, pas pour Classic Era, Hardcore, Anniversary ou Mists of Pandaria Classic."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Sistema",
+          "titel": "Prueba WoW Forever gratis, pero solo hasta el nivel 10",
+          "text": "Desde el 9 de diciembre, Blizzard ofrece una prueba gratuita de WoW Forever para PC con Windows. Se pueden jugar las 9 clases, pero el nivel está limitado a 10; según Icy Veins, que cita comentarios del foro, eso da para una hora de juego aproximadamente. El comercio, el correo, la casa de subastas y las hermandades están bloqueados.",
+          "tipp": "Perfecto para enseñar el juego a tus amigos: invítalos tú a tu grupo, porque los jugadores de prueba no pueden crear grupos y solo pueden susurrar a sus amigos.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Limitaciones de la prueba",
+              "punkte": [
+                "Nivel máximo 10 (la prueba normal de WoW llega al nivel 20).",
+                "Sin comercio, sin correo y sin casa de subastas.",
+                "No se puede crear ni unirse a una hermandad.",
+                "Grupos solo por invitación; susurros solo a amigos.",
+                "Solo vale para WoW Forever, no para Classic Era, Hardcore, Anniversary ni Mists of Pandaria Classic."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Система",
+          "titel": "WoW Forever можно попробовать бесплатно – но только до 10-го уровня",
+          "text": "С 9 декабря Blizzard предлагает бесплатную пробную версию WoW Forever для ПК на Windows. Доступны все 9 классов, но уровень ограничен 10-м – по данным Icy Veins со ссылкой на отзывы на форуме, этого хватает примерно на час игры. Торговля, почта, аукцион и гильдии недоступны.",
+          "tipp": "Отличный способ показать игру друзьям: приглашайте их в группу сами, ведь игроки пробной версии не могут создавать группы и шептать могут только друзьям.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Ограничения пробной версии",
+              "punkte": [
+                "Максимальный уровень 10 (обычная пробная версия WoW – до 20-го).",
+                "Нет торговли, почты и аукциона.",
+                "Нельзя создать гильдию или вступить в неё.",
+                "Группа только по приглашению; шёпот только друзьям.",
+                "Действует только для WoW Forever, а не для Classic Era, Hardcore, Anniversary или Mists of Pandaria Classic."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-11-hotfixes-10-dezember-raid-nerfs",
       "datum": "2026-12-11",
       "kat": "Raids",
-      "top": true,
       "titel": "Hotfixes vom 10. Dezember: Barrow Deeps und Hyjalgipfel werden deutlich leichter",
       "text": "Nur einen Tag nach dem Raidstart schwächt Blizzard die beiden neuen Raids ab: Alle Gegner in Barrow Deeps und auf dem Hyjalgipfel machen 25 % weniger Nahkampfschaden, viele Bosse haben 10 bis 20 % weniger Leben und schwächere Fähigkeiten. Laut den Entwicklern verursachen viele frühe Bosse zu viel Schaden und verlangen zu viel Heilung. Dazu kommen Fehlerbehebungen für Jägerfallen, mehr Ehre in der Kriegshymnenschlucht und Änderungen in der Schwarzfelsspitze.",
       "tipp": "Wer am ersten Abend an einem Boss gescheitert ist, sollte es jetzt noch einmal versuchen – Gruppen, die Stratholme oder Scholomance schaffen, sollen laut Blizzard im Raid spürbar vorankommen.",
@@ -10113,407 +10809,6 @@
           "titel": "Задания на 60 уровне больше не дают золото — по словам разработчика, так задумано",
           "text": "В Classic Era задания на максимальном уровне дают золото вместо опыта, но в WoW Forever, по данным Wowhead, на 60 уровне бонусного золота нет. Jokerd рассказывает, что разработчик назвал это намеренным изменением и сказал, что взамен еженедельное задание может давать случайное количество золота. Официально Blizzard это пока не подтвердила.",
           "tipp": "Сдавай задания, которые скоро сможешь выполнить, ещё до 60 уровня — так ты хотя бы получишь опыт.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-08-auktionshaus-mindestgebuehr",
-      "datum": "2026-11-08",
-      "kat": "System",
-      "titel": "Auktionshaus: Mindestgebühr von 1 Silber soll auf 1 Kupfer sinken",
-      "text": "Im Auktionshaus von WoW Forever kostet derzeit jedes Angebot mindestens 1 Silber Gebühr – auch für billige Waren, bei denen eigentlich nur wenige Kupfer fällig wären. Laut Wowhead hat Blizzard-Designer Kris Zierhut in einem Interview angekündigt, dass die Mindestgebühr wieder auf 1 Kupfer sinkt. Einen Termin gibt es noch nicht.",
-      "tipp": "Bis zur Änderung lohnt sich billiger Kram eher beim Händler – die 1 Silber sind weg, wenn nichts verkauft wird.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Normale Gebühr (nach der Änderung)",
-          "kopf": [
-            "Laufzeit",
-            "Gebühr"
-          ],
-          "zeilen": [
-            [
-              "2 Stunden",
-              "5 % des Händlerpreises"
-            ],
-            [
-              "8 Stunden",
-              "20 % des Händlerpreises"
-            ],
-            [
-              "24 Stunden",
-              "60 % des Händlerpreises"
-            ]
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Wowhead – Minimum Deposit on AH Being Reduced to 1 Copper Soon in WoW: Forever",
-          "url": "https://www.wowhead.com/forever/news/minimum-deposit-on-ah-being-reduced-to-1-copper-soon-in-wow-forever-383786"
-        },
-        {
-          "name": "Wowhead – Minimum Deposit of 1 Silver Required to List Items on Auction House",
-          "url": "https://www.wowhead.com/forever/news/minimum-deposit-of-1-silver-required-to-list-items-at-auction-house-in-wow-383774"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Auction House: 1 silver minimum deposit to drop to 1 copper",
-          "text": "In WoW Forever's Auction House, every listing currently costs at least 1 silver in deposit – even for cheap items that should only cost a few copper. According to Wowhead, Blizzard designer Kris Zierhut said in an interview that the minimum deposit will go back down to 1 copper. There's no date yet.",
-          "tipp": "Until the change, cheap junk is better sold to a vendor – the 1 silver is lost if nothing sells.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Normal deposit (after the change)",
-              "kopf": [
-                "Duration",
-                "Deposit"
-              ],
-              "zeilen": [
-                [
-                  "2 hours",
-                  "5% of vendor price"
-                ],
-                [
-                  "8 hours",
-                  "20% of vendor price"
-                ],
-                [
-                  "24 hours",
-                  "60% of vendor price"
-                ]
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Hôtel des ventes : le dépôt minimum de 1 argent va passer à 1 cuivre",
-          "text": "À l'hôtel des ventes de WoW Forever, chaque mise en vente coûte actuellement au moins 1 pièce d'argent de dépôt – même pour des objets bon marché qui ne devraient coûter que quelques pièces de cuivre. Selon Wowhead, le designer de Blizzard Kris Zierhut a annoncé dans une interview que le dépôt minimum reviendra à 1 cuivre. Aucune date n'a encore été donnée.",
-          "tipp": "En attendant, vends plutôt les objets bon marché au marchand – la pièce d'argent est perdue si rien ne se vend.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Dépôt normal (après le changement)",
-              "kopf": [
-                "Durée",
-                "Dépôt"
-              ],
-              "zeilen": [
-                [
-                  "2 heures",
-                  "5 % du prix marchand"
-                ],
-                [
-                  "8 heures",
-                  "20 % du prix marchand"
-                ],
-                [
-                  "24 heures",
-                  "60 % du prix marchand"
-                ]
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Casa de subastas: el depósito mínimo de 1 de plata bajará a 1 de cobre",
-          "text": "En la casa de subastas de WoW Forever, cada anuncio cuesta ahora al menos 1 de plata de depósito, incluso para objetos baratos que solo deberían costar unos pocos cobres. Según Wowhead, el diseñador de Blizzard Kris Zierhut anunció en una entrevista que el depósito mínimo volverá a ser de 1 de cobre. Aún no hay fecha.",
-          "tipp": "Hasta el cambio, mejor vende las cosas baratas al vendedor: la plata se pierde si no se vende nada.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Depósito normal (tras el cambio)",
-              "kopf": [
-                "Duración",
-                "Depósito"
-              ],
-              "zeilen": [
-                [
-                  "2 horas",
-                  "5 % del precio de venta"
-                ],
-                [
-                  "8 horas",
-                  "20 % del precio de venta"
-                ],
-                [
-                  "24 horas",
-                  "60 % del precio de venta"
-                ]
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Аукцион: минимальный залог в 1 серебро снизят до 1 меди",
-          "text": "Сейчас на аукционе WoW Forever за каждый лот берётся залог не меньше 1 серебряной монеты — даже за дешёвые вещи, за которые должно быть всего несколько медяков. По данным Wowhead, дизайнер Blizzard Kris Zierhut сообщил в интервью, что минимальный залог снова снизят до 1 меди. Даты пока нет.",
-          "tipp": "До изменения дешёвые вещи лучше продавать торговцу — серебро пропадёт, если лот не купят.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Обычный залог (после изменения)",
-              "kopf": [
-                "Длительность",
-                "Залог"
-              ],
-              "zeilen": [
-                [
-                  "2 часа",
-                  "5% цены у торговца"
-                ],
-                [
-                  "8 часов",
-                  "20% цены у торговца"
-                ],
-                [
-                  "24 часа",
-                  "60% цены у торговца"
-                ]
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-07-hotfixes-6-november",
-      "datum": "2026-11-07",
-      "kat": "Patch",
-      "titel": "Hotfixes vom 6. November: Klassenfehler, Dungeons und Quests repariert",
-      "text": "Blizzard hat am 6. November eine zweite, deutlich größere Runde Hotfixes für WoW Forever eingespielt. Behoben wurden unter anderem Fehler bei Druiden, Magiern, Schurken und Hexenmeistern, hängende Gegner in Blackmaw Hold und The Drowned City sowie zahlreiche Quest-Probleme. Der Leerwandler bekommt etwas mehr Leben, und Lederverarbeiter brauchen für das Gerbgestell nur noch Fertigkeit 125.",
-      "tipp": "Hattest du Probleme mit Questgegenständen in den Flussauen oder bei „Vorsha the Lasher“, versuch es jetzt noch einmal.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Klassen und Völker",
-          "punkte": [
-            "Druide: Erblühen* (Bloom) heilt das Ziel jetzt richtig; Tooltips von Bärengestalt, Verheeren und Rasche Heilung korrigiert.",
-            "Magier: Arkanschlag hält jetzt korrekt 18 Sek.; der Zauber „Research“ geht nach dem Neu-Einloggen nicht mehr verloren.",
-            "Schurke: Shank zeigt Rang 1 und 2 sowie mit Boot Knife die richtige Zahl an Combopunkten.",
-            "Hexenmeister: Leerwandler mit rund 40 Grundleben mehr auf allen Stufen; Seelenabsaugung* verstärkt Peinigung* nicht mehr fälschlich.",
-            "Krieger: Tooltip von Reckless Swings erwähnt jetzt, dass es Gore Drinker auslöst.",
-            "Vermächtnis-Talent „The Quick and the Dead“ funktioniert wieder zuverlässig; der Cooldown Manager zeigt Kontrolleffekte richtig an.",
-            "Nachtelf: Druiden in Schattenmimik können nicht mehr Verheeren und Anspringen nutzen.",
-            "Orc: Befehlsgewalt verstärkt einige Fähigkeiten von Hexenmeister-Dämonen nicht mehr zu stark."
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Dungeons, Welt und Berufe",
-          "punkte": [
-            "Maraudon: Zaetars Geist erscheint wieder nach dem Sieg über Prinzessin Theradras.",
-            "Blackmaw Hold und The Drowned City: Gegner brechen den Kampf nicht mehr grundlos ab; das Portal zu The Drowned City bringt dich wieder hinein.",
-            "Dun Morogh: Die Troggs im Steinbruch Grol'bolar erscheinen nicht mehr zu schnell wieder; Teldrassil: einige Peitscher sind nicht mehr immun gegen Naturschaden.",
-            "Lederverarbeitung: Das Gerbgestell (Tanning Rack) braucht nur noch Fertigkeit 125 (vorher 140).",
-            "Gegenstand Searing Dagger wird nur noch von Zaubern mit Schaden ausgelöst.",
-            "Quests: u. a. „Vorsha the Lasher“, „Rediscovering the Light“ und „Ammo for Rumbleshot“ repariert; Questgegenstände in den Flussauen werden in der Gruppe geteilt; Damp Note fällt häufiger.",
-            "Andere Spieler und ihre Ziele sind auf große Entfernung besser sichtbar; der Friseur in Donnerfels ist nicht mehr zu dunkel."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard – WoW: Forever Hotfixes, 6. November 2026",
-          "url": "https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-november-6-2026"
-        },
-        {
-          "name": "MeinMMO – WoW Forever Hotfixes vom 6. November",
-          "url": "https://mein-mmo.de/wow-forever-hotfixes-5-6-november-2026-patch-notes/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "Hotfixes of November 6: class bugs, dungeons and quests fixed",
-          "text": "On November 6, Blizzard deployed a second, much larger round of hotfixes for WoW Forever. Among other things, it fixes bugs for Druids, Mages, Rogues and Warlocks, enemies resetting in Blackmaw Hold and The Drowned City, and many quest issues. The Voidwalker gets a bit more health, and Leatherworkers now only need skill 125 for the Tanning Rack.",
-          "tipp": "If you had trouble with quest items in Riverglades or with \"Vorsha the Lasher\", give it another try now.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Classes and races",
-              "punkte": [
-                "Druid: Bloom now heals the target correctly; tooltips of Bear Form, Ravage and Swiftmend fixed.",
-                "Mage: Arcane Blast now correctly lasts 18 sec.; the Research spell is no longer lost after relogging.",
-                "Rogue: Shank shows Rank 1 and 2 and, with Boot Knife, the correct number of combo points.",
-                "Warlock: Voidwalker has about 40 more base health at all levels; Soul Siphon no longer incorrectly boosts Wrack.",
-                "Warrior: the Reckless Swings tooltip now mentions that it activates Gore Drinker.",
-                "The legacy talent \"The Quick and the Dead\" works reliably again; the Cooldown Manager shows crowd control correctly.",
-                "Night Elf: Druids in Shadowmeld can no longer use Ravage and Pounce.",
-                "Orc: Command no longer boosts some Warlock demon abilities too much."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Dungeons, world and professions",
-              "punkte": [
-                "Maraudon: Zaetar's Spirit spawns again after defeating Princess Theradras.",
-                "Blackmaw Hold and The Drowned City: enemies no longer disengage for no reason; the portal to The Drowned City takes you inside again.",
-                "Dun Morogh: the troggs in Grol'bolar Quarry no longer respawn too quickly; Teldrassil: some lashers are no longer immune to nature damage.",
-                "Leatherworking: the Tanning Rack now only requires skill 125 (was 140).",
-                "The Searing Dagger item is now only triggered by spells that deal damage.",
-                "Quests: \"Vorsha the Lasher\", \"Rediscovering the Light\" and \"Ammo for Rumbleshot\" fixed, among others; quest items in Riverglades are shared in groups; Damp Note drops more often.",
-                "Other players and their targets are more visible at long distances; the Thunder Bluff barbershop is no longer too dark."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Correctifs du 6 novembre : bugs de classes, donjons et quêtes réparés",
-          "text": "Le 6 novembre, Blizzard a déployé une deuxième vague de correctifs, bien plus importante, pour WoW Forever. Elle corrige entre autres des bugs chez les druides, mages, voleurs et démonistes, des monstres qui se réinitialisaient dans Blackmaw Hold et The Drowned City, ainsi que de nombreux problèmes de quêtes. Le marcheur du Vide gagne un peu de vie, et les travailleurs du cuir n'ont plus besoin que d'une compétence de 125 pour le Tanning Rack.",
-          "tipp": "Si tu avais des soucis avec des objets de quête dans les Riverglades ou avec « Vorsha the Lasher », réessaie maintenant.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Classes et races",
-              "punkte": [
-                "Druide : Floraison soigne désormais correctement la cible ; infobulles de Forme d'ours, Ravager et Prompte guérison corrigées.",
-                "Mage : Déflagration des arcanes dure bien 18 s ; le sort « Research » n'est plus perdu après une reconnexion.",
-                "Voleur : Shank affiche les rangs 1 et 2 et, avec Boot Knife, le bon nombre de points de combo.",
-                "Démoniste : le marcheur du Vide a environ 40 points de vie de base en plus à tous les niveaux ; Siphon d'âme n'augmente plus Supplice par erreur.",
-                "Guerrier : l'infobulle de Reckless Swings indique désormais qu'il active Gore Drinker.",
-                "Le talent d'héritage « The Quick and the Dead » fonctionne de nouveau de façon fiable ; le Cooldown Manager affiche correctement les contrôles.",
-                "Elfe de la nuit : les druides en Camouflage dans l'ombre ne peuvent plus utiliser Ravager et Traquenard.",
-                "Orc : Commandement ne renforce plus trop certaines techniques des démons de démoniste."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Donjons, monde et métiers",
-              "punkte": [
-                "Maraudon : l'esprit de Zaetar réapparaît après la victoire sur la princesse Theradras.",
-                "Blackmaw Hold et The Drowned City : les monstres n'abandonnent plus le combat sans raison ; le portail de The Drowned City vous téléporte de nouveau à l'intérieur.",
-                "Dun Morogh : les troggs de la carrière de Grol'bolar ne réapparaissent plus trop vite ; Teldrassil : certains fouetteurs ne sont plus insensibles aux dégâts de nature.",
-                "Travail du cuir : le Tanning Rack ne demande plus qu'une compétence de 125 (au lieu de 140).",
-                "L'objet Searing Dagger ne se déclenche plus qu'avec des sorts infligeant des dégâts.",
-                "Quêtes : « Vorsha the Lasher », « Rediscovering the Light » et « Ammo for Rumbleshot » entre autres corrigées ; les objets de quête des Riverglades sont partagés en groupe ; la Damp Note tombe plus souvent.",
-                "Les autres joueurs et leurs cibles sont mieux visibles à grande distance ; le salon de coiffure des Pitons-du-Tonnerre n'est plus trop sombre."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Correcciones del 6 de noviembre: errores de clases, mazmorras y misiones arreglados",
-          "text": "El 6 de noviembre, Blizzard aplicó una segunda ronda de correcciones, mucho más grande, para WoW Forever. Corrige, entre otras cosas, errores de druidas, magos, pícaros y brujos, enemigos que se reiniciaban en Blackmaw Hold y The Drowned City y numerosos problemas de misiones. El abisario recibe algo más de salud y los peleteros solo necesitan habilidad 125 para el Tanning Rack.",
-          "tipp": "Si tuviste problemas con objetos de misión en Riverglades o con «Vorsha the Lasher», inténtalo de nuevo ahora.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Clases y razas",
-              "punkte": [
-                "Druida: Florecimiento ahora sana correctamente al objetivo; descripciones de Forma de oso, Devastar y Alivio presto corregidas.",
-                "Mago: Explosión Arcana dura correctamente 18 s; el hechizo «Research» ya no se pierde al volver a conectarse.",
-                "Pícaro: Shank muestra los rangos 1 y 2 y, con Boot Knife, el número correcto de puntos de combo.",
-                "Brujo: el abisario tiene unos 40 puntos de salud base más en todos los niveles; Succionar alma ya no potencia Tormento por error.",
-                "Guerrero: la descripción de Reckless Swings ahora indica que activa Gore Drinker.",
-                "El talento de legado «The Quick and the Dead» vuelve a funcionar de forma fiable; el Cooldown Manager muestra bien los efectos de control.",
-                "Elfo de la noche: los druidas en Fusión de las Sombras ya no pueden usar Devastar y Abalanzarse.",
-                "Orco: Mando ya no potencia demasiado algunas habilidades de los demonios de brujo."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Mazmorras, mundo y profesiones",
-              "punkte": [
-                "Maraudon: el espíritu de Zaetar vuelve a aparecer tras derrotar a la princesa Theradras.",
-                "Blackmaw Hold y The Drowned City: los enemigos ya no abandonan el combate sin motivo; el portal de The Drowned City vuelve a llevarte dentro.",
-                "Dun Morogh: los troggs de la cantera de Grol'bolar ya no reaparecen demasiado rápido; Teldrassil: algunos azotadores ya no son inmunes al daño de naturaleza.",
-                "Peletería: el Tanning Rack solo requiere habilidad 125 (antes 140).",
-                "El objeto Searing Dagger solo se activa con hechizos que infligen daño.",
-                "Misiones: arregladas, entre otras, «Vorsha the Lasher», «Rediscovering the Light» y «Ammo for Rumbleshot»; los objetos de misión de Riverglades se comparten en grupo; la Damp Note cae más a menudo.",
-                "Los demás jugadores y sus objetivos se ven mejor a gran distancia; la barbería de Cima del Trueno ya no está demasiado oscura."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Хотфиксы от 6 ноября: исправлены ошибки классов, подземелий и заданий",
-          "text": "6 ноября Blizzard выпустила вторую, гораздо более крупную порцию хотфиксов для WoW Forever. Среди прочего исправлены ошибки друидов, магов, разбойников и чернокнижников, сброс боя у противников в Blackmaw Hold и The Drowned City, а также многие проблемы с заданиями. Демон Бездны получил немного больше здоровья, а кожевникам для Tanning Rack теперь нужен навык всего 125.",
-          "tipp": "Если у тебя были проблемы с предметами для заданий в Riverglades или с «Vorsha the Lasher», попробуй ещё раз.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Классы и расы",
-              "punkte": [
-                "Друид: Цветение теперь правильно исцеляет цель; исправлены подсказки Облика медведя, Накинуться и Быстрого восстановления.",
-                "Маг: Чародейская вспышка теперь правильно длится 18 сек.; заклинание «Research» больше не пропадает после повторного входа.",
-                "Разбойник: Shank показывает ранги 1 и 2, а с Boot Knife – правильное число приёмов серии.",
-                "Чернокнижник: у демона Бездны примерно на 40 больше базового здоровья на всех уровнях; Вытягивание души больше не усиливает Истязание по ошибке.",
-                "Воин: подсказка Reckless Swings теперь сообщает, что он активирует Gore Drinker.",
-                "Наследственный талант «The Quick and the Dead» снова работает надёжно; Cooldown Manager правильно показывает эффекты контроля.",
-                "Ночной эльф: друиды в Слиться с тенью больше не могут применять Накинуться и Наскок.",
-                "Орк: Командование больше не усиливает слишком сильно некоторые способности демонов чернокнижника."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Подземелья, мир и профессии",
-              "punkte": [
-                "Мародон: дух Зейтара снова появляется после победы над принцессой Терадрас.",
-                "Blackmaw Hold и The Drowned City: противники больше не выходят из боя без причины; портал в The Drowned City снова переносит внутрь.",
-                "Дун Морог: трогги в карьере Грол'болар больше не возрождаются слишком быстро; Тельдрассил: некоторые плеточники больше не неуязвимы к урону от сил природы.",
-                "Кожевничество: для Tanning Rack теперь нужен навык 125 (раньше 140).",
-                "Предмет Searing Dagger теперь срабатывает только от заклинаний, наносящих урон.",
-                "Задания: исправлены, среди прочих, «Vorsha the Lasher», «Rediscovering the Light» и «Ammo for Rumbleshot»; предметы для заданий в Riverglades делятся в группе; Damp Note выпадает чаще.",
-                "Другие игроки и их цели лучше видны на больших расстояниях; парикмахерская в Громовом Утёсе больше не слишком тёмная."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-07-rekordstart",
-      "datum": "2026-11-07",
-      "kat": "Start",
-      "titel": "Blizzard: WoW Forever ist der größte Start der WoW-Geschichte",
-      "text": "Blizzard meldet zwei Rekorde für den Start von WoW Forever: so viele gleichzeitig spielende Spieler wie noch nie bei einem WoW-Start und die meisten Rückkehrer der WoW-Geschichte. Konkrete Zahlen nennt Blizzard nicht. Bei den Spielern bedankte sich das Team mit „This is all because of you, the players.“",
-      "tipp": "Viel los heißt auch volle Startgebiete – wer abends keine Lust auf Gedränge hat, levelt einfach zu ruhigeren Zeiten.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "Wowhead – WoW: Forever Makes History with Biggest Launch Ever",
-          "url": "https://www.wowhead.com/forever/news/wow-forever-makes-history-with-biggest-launch-ever-383798"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Launch",
-          "titel": "Blizzard: WoW Forever is the biggest launch in WoW history",
-          "text": "Blizzard reports two records for the launch of WoW Forever: the highest number of concurrent players ever at a WoW launch and the most returning players in WoW history. Blizzard did not give specific numbers. The team thanked players with \"This is all because of you, the players.\"",
-          "tipp": "Lots of players also means crowded starting zones – if you don't fancy the crush in the evening, just level at quieter times.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Lancement",
-          "titel": "Blizzard : WoW Forever est le plus gros lancement de l'histoire de WoW",
-          "text": "Blizzard annonce deux records pour le lancement de WoW Forever : le plus grand nombre de joueurs connectés simultanément lors d'un lancement de WoW et le plus grand nombre de joueurs de retour de l'histoire du jeu. Blizzard ne donne pas de chiffres précis. L'équipe a remercié les joueurs : « This is all because of you, the players. »",
-          "tipp": "Beaucoup de monde veut aussi dire des zones de départ bondées – si tu n'aimes pas la foule le soir, monte de niveau à des heures plus calmes.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Lanzamiento",
-          "titel": "Blizzard: WoW Forever es el mayor lanzamiento de la historia de WoW",
-          "text": "Blizzard anuncia dos récords en el lanzamiento de WoW Forever: el mayor número de jugadores simultáneos en un lanzamiento de WoW y la mayor cantidad de jugadores que regresan en la historia del juego. Blizzard no da cifras concretas. El equipo agradeció a los jugadores con «This is all because of you, the players.»",
-          "tipp": "Mucha gente también significa zonas iniciales abarrotadas: si no te apetece el gentío por la noche, sube de nivel en horas más tranquilas.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Запуск",
-          "titel": "Blizzard: WoW Forever – крупнейший запуск в истории WoW",
-          "text": "Blizzard сообщает о двух рекордах запуска WoW Forever: наибольшее число одновременно играющих на старте WoW и больше всего вернувшихся игроков за всю историю игры. Конкретных цифр Blizzard не называет. Команда поблагодарила игроков словами «This is all because of you, the players.»",
-          "tipp": "Много игроков – это ещё и переполненные стартовые зоны: если вечером не хочется толкотни, качайся в более спокойное время.",
           "inhalt": []
         }
       }
