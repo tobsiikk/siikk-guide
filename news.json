@@ -1,12 +1,584 @@
 {
-  "stand": "2026-12-12",
+  "stand": "2026-12-13",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-13-heiler-tuning-15-dezember",
+      "datum": "2026-12-13",
+      "kat": "Klassen",
+      "top": true,
+      "titel": "Klassen-Tuning ab 15. Dezember: Große Heil-Buffs für Paladin, Priester und Schamane",
+      "text": "Blizzard hat per Bluepost von Kaivax stärkere Heilung für drei Heilerklassen angekündigt, die auf Stufe 60 zurückliegen. Heiliger Schock und Sühne heilen doppelt so viel, Springflut hat nur noch 8 statt 12 Sekunden Abklingzeit, und viele Heilzauber werden günstiger. Die Änderungen kommen mit der wöchentlichen Wartung der kommenden Woche und werden erst mit dem Hotfix-Beitrag endgültig bestätigt.",
+      "tipp": "Wer einen Heil-Paladin, Disziplin-Priester oder Wiederherstellungs-Schamanen in der zweiten Skillung hat, sollte ihn nach der Wartung im Dungeon oder Raid noch einmal ausprobieren.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Angekündigte Heiler-Änderungen",
+          "kopf": [
+            "Klasse",
+            "Zauber/Talent",
+            "Änderung"
+          ],
+          "zeilen": [
+            [
+              "Paladin",
+              "Heiliger Schock",
+              "Grundheilung +100 %"
+            ],
+            [
+              "Paladin",
+              "Eid des Lichts*",
+              "Bonus auf Heiliger Schock 600 statt 345 und auf Lichtblitz 350 statt 175 (Stufe 60); kostet kein Mana mehr"
+            ],
+            [
+              "Paladin",
+              "Lichtinfusion",
+              "Keine Aufladungen mehr: verkürzt die Zauberzeit von Heiliges Licht 15 Sek. lang um 1 Sek."
+            ],
+            [
+              "Paladin",
+              "Illumination und Lichtwacht",
+              "Illumination erstattet 70 % statt 50 % der Grundmanakosten; Lichtwacht kostet 20 % weniger Mana"
+            ],
+            [
+              "Priester",
+              "Seelenwehr",
+              "Machtwort: Schild kostet 60 % weniger Mana (vorher 15 %)"
+            ],
+            [
+              "Priester",
+              "Sühne",
+              "Grundheilung +100 %"
+            ],
+            [
+              "Priester",
+              "Seele der Macht",
+              "Wirkt immer auch auf den Priester selbst; Machtwort: Schild profitiert jetzt davon"
+            ],
+            [
+              "Schamane",
+              "Springflut",
+              "8 Sek. Abklingzeit (vorher 12), 20 % statt 10 % Zaubermacht pro Tick, sofortiger erster Tick, Bonus auf Kettenheilung 50 % (vorher 25 %)"
+            ],
+            [
+              "Schamane",
+              "Läuterung",
+              "Verkürzt zusätzlich die Zauberzeit von Welle der Heilung und Kettenheilung um 0,1/0,2/0,3/0,4/0,5 Sek."
+            ],
+            [
+              "Schamane",
+              "Gezeitenfokus und Totem der Manaflut",
+              "Gezeitenfokus senkt die Manakosten um 2/4/6/8/10 % (vorher 1–5 %); Totem der Manaflut gibt 25 % mehr Mana"
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard-Forum (Kaivax): WoW Forever Class Tuning Incoming – December 15",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Classes",
+          "titel": "Class tuning from December 15: big healing buffs for Paladin, Priest and Shaman",
+          "text": "In a blue post by Kaivax, Blizzard announced stronger healing for three healer classes that have fallen behind at level 60. Holy Shock and Penance heal twice as much, Riptide's cooldown drops from 12 to 8 seconds, and many healing spells get cheaper. The changes arrive with next week's weekly maintenance and will only be confirmed in the hotfix post.",
+          "tipp": "If you have a Holy Paladin, Discipline Priest or Restoration Shaman as your second spec, give it another try in a dungeon or raid after maintenance.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Announced healer changes",
+              "kopf": [
+                "Class",
+                "Spell/talent",
+                "Change"
+              ],
+              "zeilen": [
+                [
+                  "Paladin",
+                  "Holy Shock",
+                  "Base healing +100%"
+                ],
+                [
+                  "Paladin",
+                  "Oath of Light",
+                  "Bonus to Holy Shock 600 instead of 345 and to Flash of Light 350 instead of 175 (level 60); no longer costs mana"
+                ],
+                [
+                  "Paladin",
+                  "Infusion of Light",
+                  "No more charges: reduces Holy Light's cast time by 1 sec for 15 sec"
+                ],
+                [
+                  "Paladin",
+                  "Illumination and Light's Vigil",
+                  "Illumination refunds 70% instead of 50% of base mana cost; Light's Vigil costs 20% less mana"
+                ],
+                [
+                  "Priest",
+                  "Soul Warding",
+                  "Power Word: Shield costs 60% less mana (was 15%)"
+                ],
+                [
+                  "Priest",
+                  "Penance",
+                  "Base healing +100%"
+                ],
+                [
+                  "Priest",
+                  "Power Infusion",
+                  "Always also applies to the Priest; Power Word: Shield now benefits from it"
+                ],
+                [
+                  "Shaman",
+                  "Riptide",
+                  "8 sec cooldown (was 12), 20% instead of 10% spell power per tick, instant first tick, Chain Heal bonus 50% (was 25%)"
+                ],
+                [
+                  "Shaman",
+                  "Purification",
+                  "Also reduces the cast time of Healing Wave and Chain Heal by 0.1/0.2/0.3/0.4/0.5 sec"
+                ],
+                [
+                  "Shaman",
+                  "Tidal Focus and Mana Tide Totem",
+                  "Tidal Focus reduces mana costs by 2/4/6/8/10% (was 1–5%); Mana Tide Totem grants 25% more mana"
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Classes",
+          "titel": "Ajustements de classes dès le 15 décembre : gros buffs de soins pour Paladin, Prêtre et Chaman",
+          "text": "Dans un message bleu de Kaivax, Blizzard annonce des soins plus puissants pour trois classes de soigneurs à la traîne au niveau 60. Horion sacré et Pénitence soignent deux fois plus, Remous passe de 12 à 8 secondes de recharge et de nombreux sorts de soins coûtent moins cher. Les changements arrivent avec la maintenance hebdomadaire de la semaine prochaine et ne seront confirmés que dans le message des correctifs.",
+          "tipp": "Si vous avez un Paladin Sacré, un Prêtre Discipline ou un Chaman Restauration en seconde spécialisation, réessayez-le en donjon ou en raid après la maintenance.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Changements annoncés pour les soigneurs",
+              "kopf": [
+                "Classe",
+                "Sort/talent",
+                "Changement"
+              ],
+              "zeilen": [
+                [
+                  "Paladin",
+                  "Horion sacré",
+                  "Soins de base +100 %"
+                ],
+                [
+                  "Paladin",
+                  "Oath of Light",
+                  "Bonus sur Horion sacré 600 au lieu de 345 et sur Éclair lumineux 350 au lieu de 175 (niveau 60) ; ne coûte plus de mana"
+                ],
+                [
+                  "Paladin",
+                  "Infusion de lumière",
+                  "Plus de charges : réduit le temps d'incantation de Lumière sacrée de 1 s pendant 15 s"
+                ],
+                [
+                  "Paladin",
+                  "Illumination et Light's Vigil",
+                  "Illumination rend 70 % au lieu de 50 % du coût de base en mana ; Light's Vigil coûte 20 % de mana en moins"
+                ],
+                [
+                  "Prêtre",
+                  "Garde-âme",
+                  "Mot de pouvoir : Bouclier coûte 60 % de mana en moins (contre 15 %)"
+                ],
+                [
+                  "Prêtre",
+                  "Pénitence",
+                  "Soins de base +100 %"
+                ],
+                [
+                  "Prêtre",
+                  "Infusion de puissance",
+                  "S'applique toujours aussi au prêtre ; Mot de pouvoir : Bouclier en profite désormais"
+                ],
+                [
+                  "Chaman",
+                  "Remous",
+                  "8 s de recharge (contre 12), 20 % au lieu de 10 % de puissance des sorts par tick, premier tick immédiat, bonus à Salve de guérison 50 % (contre 25 %)"
+                ],
+                [
+                  "Chaman",
+                  "Purification",
+                  "Réduit aussi le temps d'incantation de Vague de soins et Salve de guérison de 0,1/0,2/0,3/0,4/0,5 s"
+                ],
+                [
+                  "Chaman",
+                  "Focalisation des flots et Totem de vague de mana",
+                  "Focalisation des flots réduit le coût en mana de 2/4/6/8/10 % (contre 1–5 %) ; Totem de vague de mana rend 25 % de mana en plus"
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Clases",
+          "titel": "Ajustes de clase desde el 15 de diciembre: grandes mejoras de sanación para Paladín, Sacerdote y Chamán",
+          "text": "En un mensaje azul de Kaivax, Blizzard anunció una sanación más fuerte para tres clases sanadoras que se han quedado atrás en el nivel 60. Choque Sagrado y Penitencia sanan el doble, Mareas Vivas pasa de 12 a 8 segundos de reutilización y muchos hechizos de sanación cuestan menos. Los cambios llegan con el mantenimiento semanal de la próxima semana y solo se confirmarán en la publicación de correcciones.",
+          "tipp": "Si tienes un Paladín Sagrado, Sacerdote Disciplina o Chamán Restauración como segunda especialización, vuelve a probarlo en mazmorra o banda tras el mantenimiento.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Cambios anunciados para sanadores",
+              "kopf": [
+                "Clase",
+                "Hechizo/talento",
+                "Cambio"
+              ],
+              "zeilen": [
+                [
+                  "Paladín",
+                  "Choque Sagrado",
+                  "Sanación base +100 %"
+                ],
+                [
+                  "Paladín",
+                  "Oath of Light",
+                  "Bonificación a Choque Sagrado 600 en vez de 345 y a Destello de Luz 350 en vez de 175 (nivel 60); ya no cuesta maná"
+                ],
+                [
+                  "Paladín",
+                  "Infusión de Luz",
+                  "Sin cargas: reduce el tiempo de lanzamiento de Luz Sagrada en 1 s durante 15 s"
+                ],
+                [
+                  "Paladín",
+                  "Iluminación y Light's Vigil",
+                  "Iluminación devuelve el 70 % en vez del 50 % del coste base de maná; Light's Vigil cuesta un 20 % menos de maná"
+                ],
+                [
+                  "Sacerdote",
+                  "Custodia de alma",
+                  "Palabra de poder: escudo cuesta un 60 % menos de maná (antes 15 %)"
+                ],
+                [
+                  "Sacerdote",
+                  "Penitencia",
+                  "Sanación base +100 %"
+                ],
+                [
+                  "Sacerdote",
+                  "Infusión de poder",
+                  "Siempre se aplica también al sacerdote; Palabra de poder: escudo ahora se beneficia de ella"
+                ],
+                [
+                  "Chamán",
+                  "Mareas Vivas",
+                  "8 s de reutilización (antes 12), 20 % en vez de 10 % de poder con hechizos por tick, primer tick inmediato, bonificación a Sanación en cadena 50 % (antes 25 %)"
+                ],
+                [
+                  "Chamán",
+                  "Purificación",
+                  "También reduce el tiempo de lanzamiento de Ola de sanación y Sanación en cadena en 0,1/0,2/0,3/0,4/0,5 s"
+                ],
+                [
+                  "Chamán",
+                  "Foco de mareas y Tótem Marea de maná",
+                  "Foco de mareas reduce el coste de maná un 2/4/6/8/10 % (antes 1–5 %); Tótem Marea de maná da un 25 % más de maná"
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Классы",
+          "titel": "Изменения классов с 15 декабря: сильные усиления исцеления для паладина, жреца и шамана",
+          "text": "В синем посте Kaivax Blizzard объявила об усилении исцеления для трех классов-лекарей, которые отстают на 60 уровне. Шок небес и Исповедь исцеляют вдвое больше, восстановление Быстрины сокращается с 12 до 8 секунд, а многие исцеляющие заклинания становятся дешевле. Изменения выйдут с еженедельным обслуживанием на следующей неделе и будут окончательно подтверждены только в посте с хотфиксами.",
+          "tipp": "Если у вас вторая специализация – Свет паладина, Послушание жреца или Исцеление шамана, попробуйте ее снова в подземелье или рейде после обслуживания.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Объявленные изменения лекарей",
+              "kopf": [
+                "Класс",
+                "Заклинание/талант",
+                "Изменение"
+              ],
+              "zeilen": [
+                [
+                  "Паладин",
+                  "Шок небес",
+                  "Базовое исцеление +100%"
+                ],
+                [
+                  "Паладин",
+                  "Oath of Light",
+                  "Бонус к Шоку небес 600 вместо 345 и к Вспышке Света 350 вместо 175 (60 уровень); больше не тратит ману"
+                ],
+                [
+                  "Паладин",
+                  "Прилив Света",
+                  "Больше нет зарядов: сокращает время применения Света небес на 1 сек. в течение 15 сек."
+                ],
+                [
+                  "Паладин",
+                  "Озарение и Light's Vigil",
+                  "Озарение возвращает 70% вместо 50% базовой стоимости маны; Light's Vigil стоит на 20% меньше маны"
+                ],
+                [
+                  "Жрец",
+                  "Защита души",
+                  "Слово силы: Щит стоит на 60% меньше маны (было 15%)"
+                ],
+                [
+                  "Жрец",
+                  "Исповедь",
+                  "Базовое исцеление +100%"
+                ],
+                [
+                  "Жрец",
+                  "Придание сил",
+                  "Всегда действует и на самого жреца; Слово силы: Щит теперь получает от него бонус"
+                ],
+                [
+                  "Шаман",
+                  "Быстрина",
+                  "Восстановление 8 сек. (было 12), 20% вместо 10% силы заклинаний за тик, мгновенный первый тик, бонус к Цепному исцелению 50% (было 25%)"
+                ],
+                [
+                  "Шаман",
+                  "Очищение",
+                  "Также сокращает время применения Волны исцеления и Цепного исцеления на 0,1/0,2/0,3/0,4/0,5 сек."
+                ],
+                [
+                  "Шаман",
+                  "Сосредоточенность прилива и Тотем прилива маны",
+                  "Сосредоточенность прилива снижает расход маны на 2/4/6/8/10% (было 1–5%); Тотем прилива маны дает на 25% больше маны"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-13-krieger-tuning-15-dezember",
+      "datum": "2026-12-13",
+      "kat": "Klassen",
+      "titel": "Krieger werden ab 15. Dezember stärker – vor allem im PvP",
+      "text": "In einem zweiten Bluepost kündigt Kaivax Verbesserungen für Krieger an, weil mehrere ihrer Fähigkeiten besonders im PvP zu schwach sind. Tödlicher Stoß macht künftig 150 statt 100 % Waffenschaden, Aufspießender Stoß* erzeugt Wut, statt sie zu kosten, und Wutanfall bei Furor wird umgebaut. Auch diese Änderungen kommen mit der Wartung der kommenden Woche.",
+      "tipp": "Waffen-Krieger setzen Aufspießender Stoß* nach der Wartung am besten gezielt gegen Gegner mit Schild ein, etwa gegen Priester mit Machtwort: Schild oder Magier mit Eisbarriere.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Angekündigte Krieger-Änderungen",
+          "punkte": [
+            "Waffen: Aufspießender Stoß* erzeugt 15 Wut, statt 15 Wut zu kosten.",
+            "Waffen: Aufspießender Stoß* macht seinen Zusatzschaden auch gegen Ziele mit körperlichem Absorptionsschild, z. B. Eisbarriere, Manaschild, Machtwort: Schild oder Bollwerk des Templers.",
+            "Waffen: Tödlicher Stoß macht 150 % Waffenschaden (vorher 100 %).",
+            "Furor: Wutanfall hat nach jedem erlittenen Treffer eine Chance von 30 % auf 2/4/6/8/10 % mehr körperlichen Schaden, nach einem erlittenen kritischen Treffer immer 5/10/15/20/25 % – jeweils 12 Sek. lang.",
+            "Furor: Ein starker Wutanfall aus einem kritischen Treffer wird erst in seinen letzten 3 Sekunden vom schwächeren ersetzt.",
+            "Schutz: Eiserner Wille hat nur noch 3 Ränge und verkürzt Furcht und Betäubung um 5/10/15 % (vorher 5 Ränge mit 3–15 %)."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard-Forum (Kaivax): WoW Forever Class Tuning Incoming – December 15 (Krieger)",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Classes",
+          "titel": "Warriors get stronger from December 15 – especially in PvP",
+          "text": "In a second blue post, Kaivax announced improvements for Warriors because several of their abilities underperform, especially in PvP. Mortal Strike will deal 150% instead of 100% weapon damage, Spearing Strike generates Rage instead of costing it, and Fury's Enrage is reworked. These changes also arrive with next week's maintenance.",
+          "tipp": "After maintenance, Arms Warriors should aim Spearing Strike at shielded enemies, such as Priests with Power Word: Shield or Mages with Ice Barrier.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Announced Warrior changes",
+              "punkte": [
+                "Arms: Spearing Strike generates 15 Rage instead of costing 15 Rage.",
+                "Arms: Spearing Strike also deals its bonus damage to targets with a physical damage absorb, e.g. Ice Barrier, Mana Shield, Power Word: Shield or Templar's Bulwark.",
+                "Arms: Mortal Strike deals 150% weapon damage (was 100%).",
+                "Fury: Enrage has a 30% chance after any damaging hit taken to grant 2/4/6/8/10% more physical damage, and always grants 5/10/15/20/25% after taking a critical strike – each for 12 sec.",
+                "Fury: A strong Enrage from a critical strike is only replaced by the weaker one during its last 3 seconds.",
+                "Protection: Iron Will now has only 3 ranks and reduces Fear and Stun duration by 5/10/15% (was 5 ranks with 3–15%)."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Classes",
+          "titel": "Les guerriers deviennent plus forts dès le 15 décembre – surtout en JcJ",
+          "text": "Dans un second message bleu, Kaivax annonce des améliorations pour les guerriers, car plusieurs de leurs techniques sont trop faibles, surtout en JcJ. Frappe mortelle infligera 150 % au lieu de 100 % des dégâts de l'arme, Spearing Strike génère de la rage au lieu d'en coûter et l'Enrager de Fureur est remanié. Ces changements arrivent aussi avec la maintenance de la semaine prochaine.",
+          "tipp": "Après la maintenance, les guerriers Armes ont intérêt à utiliser Spearing Strike sur les ennemis protégés par un bouclier, comme les prêtres avec Mot de pouvoir : Bouclier ou les mages avec Barrière de glace.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Changements annoncés pour les guerriers",
+              "punkte": [
+                "Armes : Spearing Strike génère 15 points de rage au lieu d'en coûter 15.",
+                "Armes : Spearing Strike inflige aussi ses dégâts bonus aux cibles avec une absorption de dégâts physiques, p. ex. Barrière de glace, Bouclier de mana, Mot de pouvoir : Bouclier ou Rempart du templier.",
+                "Armes : Frappe mortelle inflige 150 % des dégâts de l'arme (contre 100 %).",
+                "Fureur : Enrager a 30 % de chances après chaque coup subi de donner 2/4/6/8/10 % de dégâts physiques en plus, et donne toujours 5/10/15/20/25 % après un coup critique subi – pendant 12 s.",
+                "Fureur : un Enrager puissant issu d'un critique n'est remplacé par le plus faible que pendant ses 3 dernières secondes.",
+                "Protection : Volonté de fer n'a plus que 3 rangs et réduit la durée des effets de peur et d'étourdissement de 5/10/15 % (contre 5 rangs avec 3–15 %)."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Clases",
+          "titel": "Los guerreros serán más fuertes desde el 15 de diciembre, sobre todo en JcJ",
+          "text": "En un segundo mensaje azul, Kaivax anuncia mejoras para los guerreros porque varias de sus habilidades rinden poco, sobre todo en JcJ. Golpe mortal infligirá un 150 % en lugar de un 100 % del daño del arma, Spearing Strike genera ira en vez de costarla y se rediseña Enfurecer de Furia. Estos cambios también llegan con el mantenimiento de la próxima semana.",
+          "tipp": "Tras el mantenimiento, los guerreros de Armas deberían usar Spearing Strike contra enemigos con escudo, como sacerdotes con Palabra de poder: escudo o magos con Barrera de hielo.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Cambios anunciados para guerreros",
+              "punkte": [
+                "Armas: Spearing Strike genera 15 de ira en lugar de costar 15 de ira.",
+                "Armas: Spearing Strike también inflige su daño adicional a objetivos con absorción de daño físico, p. ej. Barrera de hielo, Escudo de maná, Palabra de poder: escudo o Baluarte del templario.",
+                "Armas: Golpe mortal inflige un 150 % del daño del arma (antes 100 %).",
+                "Furia: Enfurecer tiene un 30 % de probabilidad tras cada golpe recibido de dar un 2/4/6/8/10 % más de daño físico, y siempre da un 5/10/15/20/25 % tras recibir un golpe crítico, durante 12 s.",
+                "Furia: un Enfurecer fuerte por un crítico solo se sustituye por el más débil en sus últimos 3 segundos.",
+                "Protección: Voluntad de hierro ahora tiene solo 3 rangos y reduce la duración de miedo y aturdimiento un 5/10/15 % (antes 5 rangos con 3–15 %)."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Классы",
+          "titel": "Воины станут сильнее с 15 декабря – особенно в PvP",
+          "text": "Во втором синем посте Kaivax объявил об улучшениях для воинов, так как ряд их способностей слишком слаб, особенно в PvP. Смертельный удар будет наносить 150% вместо 100% урона оружием, Spearing Strike генерирует ярость вместо ее расхода, а Исступление у Неистовства переработано. Эти изменения тоже выйдут с обслуживанием на следующей неделе.",
+          "tipp": "После обслуживания воинам Оружия стоит применять Spearing Strike против целей со щитом, например жрецов со Словом силы: Щит или магов с Ледяной преградой.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Объявленные изменения воинов",
+              "punkte": [
+                "Оружие: Spearing Strike генерирует 15 ед. ярости вместо того, чтобы тратить 15 ед.",
+                "Оружие: Spearing Strike также наносит дополнительный урон целям с поглощением физического урона, например Ледяная преграда, Щит маны, Слово силы: Щит или Templar's Bulwark.",
+                "Оружие: Смертельный удар наносит 150% урона оружием (было 100%).",
+                "Неистовство: Исступление с шансом 30% после любого полученного удара дает +2/4/6/8/10% к физическому урону, а после полученного критического удара всегда +5/10/15/20/25% – на 12 сек.",
+                "Неистовство: сильное Исступление от критического удара заменяется более слабым только в последние 3 секунды.",
+                "Защита: Железная воля теперь имеет только 3 ранга и сокращает длительность страха и оглушения на 5/10/15% (было 5 рангов с 3–15%)."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-13-raid-beute-update-14-dezember",
+      "datum": "2026-12-13",
+      "kat": "Raids",
+      "titel": "Raid-Beute wird aufgewertet: Hotfix für Raid-Gegenstände am 14. Dezember",
+      "text": "Laut Bluepost von Kaivax überarbeitet Blizzard den Großteil der Raid-Beute: Gegenstände der ersten Bosse jedes Raids sollen nützlicher werden, die der späteren Bosse bekommen zusätzlich eine moderat höhere Gegenstandsstufe. Die Hotfixes sollen am Montag, 14. Dezember, erscheinen. Blizzard geht dabei bewusst vorsichtig vor, weil die Spielermacht in WoW Forever langfristig nur langsam wachsen soll.",
+      "tipp": "Raid-Beute, die ihr gerade nicht braucht, nicht sofort verkaufen oder entzaubern – Blizzard rät selbst, sie aufzuheben, weil sie nach dem Update interessanter werden kann.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Das ist angekündigt",
+          "punkte": [
+            "Erste Hälfte jedes Raids: Die Gegenstände werden nützlicher (bessere Werte und Effekte).",
+            "Zweite Hälfte jedes Raids: ebenfalls nützlichere Gegenstände und dazu eine moderat höhere Gegenstandsstufe.",
+            "Als Beispiele zeigt Blizzard Beute von Ancient of Decay, Vaelorian und Sylvestris Dusksong aus dem Hyjalgipfel.",
+            "Genaue Werte stehen noch nicht fest – die Änderungen werden mit den Hotfixes am 14. Dezember bestätigt."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard-Forum (Kaivax): WoW Forever Raid Items Update Incoming",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1"
+        },
+        {
+          "name": "Seramate Blue Tracker – WoW Forever Raid Items Update Incoming",
+          "url": "https://seramate.com/forever/blue-tracker/wow-forever-raid-items-update-incoming-f69766f9"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Raid loot gets upgraded: raid item hotfix on December 14",
+          "text": "According to a blue post by Kaivax, Blizzard is reworking most raid loot: items from the first bosses of each raid will become more useful, while those from later bosses also get a modest item level increase. The hotfixes are planned for Monday, December 14. Blizzard is being deliberately careful because player power in WoW Forever is meant to grow only slowly over the long term.",
+          "tipp": "Don't sell or disenchant raid loot you don't need right now – Blizzard itself advises keeping it, as it may become more attractive after the update.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "What has been announced",
+              "punkte": [
+                "First half of each raid: items become more useful (better stats and effects).",
+                "Second half of each raid: more useful items as well, plus a modest item level increase.",
+                "As examples, Blizzard shows loot from Ancient of Decay, Vaelorian and Sylvestris Dusksong in Hyjal Summit.",
+                "Exact values are not final yet – the changes will be confirmed with the hotfixes on December 14."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Le butin de raid amélioré : correctif des objets de raid le 14 décembre",
+          "text": "Selon un message bleu de Kaivax, Blizzard retravaille la majorité du butin de raid : les objets des premiers boss de chaque raid deviendront plus utiles, ceux des boss suivants gagneront en plus un niveau d'objet légèrement supérieur. Les correctifs sont prévus le lundi 14 décembre. Blizzard avance prudemment, car la puissance des joueurs dans WoW Forever doit progresser lentement sur le long terme.",
+          "tipp": "Ne vendez pas et ne désenchantez pas tout de suite le butin de raid inutile – Blizzard conseille lui-même de le garder, car il pourrait devenir plus intéressant après la mise à jour.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Ce qui est annoncé",
+              "punkte": [
+                "Première moitié de chaque raid : les objets deviennent plus utiles (meilleures caractéristiques et effets).",
+                "Seconde moitié de chaque raid : objets plus utiles aussi, avec en plus un niveau d'objet légèrement supérieur.",
+                "En exemple, Blizzard montre du butin d'Ancient of Decay, Vaelorian et Sylvestris Dusksong au Sommet d'Hyjal.",
+                "Les valeurs exactes ne sont pas encore définitives – les changements seront confirmés avec les correctifs du 14 décembre."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Mejora del botín de banda: corrección de objetos de banda el 14 de diciembre",
+          "text": "Según un mensaje azul de Kaivax, Blizzard revisa la mayor parte del botín de banda: los objetos de los primeros jefes de cada banda serán más útiles y los de los jefes posteriores tendrán además un nivel de objeto algo mayor. Las correcciones están previstas para el lunes 14 de diciembre. Blizzard actúa con cautela porque el poder de los jugadores en WoW Forever debe crecer despacio a largo plazo.",
+          "tipp": "No vendas ni desencantes ya el botín de banda que no necesitas: Blizzard aconseja guardarlo, porque puede ser más interesante tras la actualización.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Lo anunciado",
+              "punkte": [
+                "Primera mitad de cada banda: los objetos serán más útiles (mejores atributos y efectos).",
+                "Segunda mitad de cada banda: también objetos más útiles y, además, un nivel de objeto algo mayor.",
+                "Como ejemplos, Blizzard muestra botín de Ancient of Decay, Vaelorian y Sylvestris Dusksong en la Cima Hyjal.",
+                "Los valores exactos aún no son definitivos; los cambios se confirmarán con las correcciones del 14 de diciembre."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Рейдовая добыча станет лучше: хотфикс предметов 14 декабря",
+          "text": "Согласно синему посту Kaivax, Blizzard перерабатывает большую часть рейдовой добычи: предметы первых боссов каждого рейда станут полезнее, а предметы поздних боссов дополнительно получат умеренное повышение уровня предмета. Хотфиксы запланированы на понедельник, 14 декабря. Blizzard действует осторожно, так как сила игроков в WoW Forever должна расти медленно в долгосрочной перспективе.",
+          "tipp": "Не продавайте и не распыляйте ненужную сейчас рейдовую добычу – Blizzard сама советует ее сохранить, так как после обновления она может стать ценнее.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Что объявлено",
+              "punkte": [
+                "Первая половина каждого рейда: предметы станут полезнее (лучшие характеристики и эффекты).",
+                "Вторая половина каждого рейда: тоже более полезные предметы плюс умеренное повышение уровня предмета.",
+                "В качестве примеров Blizzard показывает добычу с Ancient of Decay, Vaelorian и Sylvestris Dusksong на Вершине Хиджала.",
+                "Точные значения еще не окончательны – изменения подтвердят хотфиксами 14 декабря."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-12-hotfixes-11-dezember",
       "datum": "2026-12-12",
       "kat": "Patch",
-      "top": true,
       "titel": "Hotfixes vom 11. Dezember: Stärkere Schilde beim Leveln, Anara Chillwind wird leichter",
       "text": "Blizzard verstärkt die niedrigen Ränge mehrerer Schutzzauber von Magiern und Priestern sowie Blutsauger beim Hexenmeister, damit sie zu den höheren Lebenspunkten seit dem 1. Dezember passen. Auf Stufe 60 soll sich dadurch laut Blizzard nichts ändern. Außerdem wird der Hyjalgipfel-Boss Anara Chillwind erneut abgeschwächt, und vor dem Portal zu Barrow Deeps in Winterquell stehen zwei Gegner weniger.",
       "tipp": "Wer gerade einen Magier, Priester oder Hexenmeister levelt, hält mit den niedrigen Rängen von Schild und Blutsauger jetzt spürbar mehr aus – ein Grund mehr, die Zauber beim Leveln wirklich zu nutzen.",
@@ -10605,211 +11177,6 @@
               ]
             }
           ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-08-klassen-tuning-10-november",
-      "datum": "2026-11-08",
-      "kat": "Klassen",
-      "titel": "Blizzard kündigt erste Klassenanpassungen für den 10. November an",
-      "text": "Community-Manager Kaivax hat für Dienstag, den 10. November, die ersten Klassen-Hotfixes nach dem Start angekündigt. Begleiter von Jägern und der Leerwandler sollen als Tank mehr aushalten, Gebrechen-Hexenmeister sollen ihre DoTs neben Peinigung* wieder nutzen und für Verstärkungs-Schamanen soll Stärke der wichtigste Wert werden. Genaue Zahlen nennt Blizzard noch nicht.",
-      "tipp": "Spielst du Verstärkung, heb beim Leveln schon jetzt Ausrüstung mit Stärke und Angriffskraft auf – genau das empfiehlt Blizzard.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Was Blizzard plant",
-          "punkte": [
-            "Jäger-Begleiter und Leerwandler: Sie halten als Tank zu wenig aus. Ihre Werte sollen so angepasst werden, dass sie etwa so stark sind wie in Classic Era.",
-            "Gebrechen-Hexenmeister: Nur Peinigung* zu kanalisieren lohnt sich derzeit mehr als zusätzlich Verderbnis, Lebensentzug und Omen der Pein. Das soll sich ändern, ohne den Gesamtschaden zu verändern.",
-            "Verstärkungs-Schamanen: Stärke soll wichtiger werden als Intelligenz und Zaubermacht, damit sie keine Stoffrüstung für Magier und Hexenmeister mehr bevorzugen.",
-            "Weitere Anpassungen sind laut Blizzard an kommenden Dienstagen möglich, falls nötig."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard – Class Tuning Incoming – 10. November (Bluepost von Kaivax)",
-          "url": "https://www.bluetracker.gg/wow/topic/eu-en/640100-class-tuning-incoming-10-november/"
-        },
-        {
-          "name": "Warcraft Tavern – Class Tuning Coming for Shamans, Warlocks & Hunter Pets in WoW Forever",
-          "url": "https://www.warcrafttavern.com/forever/news/class-tuning-coming-for-shamans-warlocks-hunter-pets-in-wow-forever/"
-        },
-        {
-          "name": "Icy Veins – First Class Tuning Pass Coming to WoW Forever – November 10th",
-          "url": "https://www.icy-veins.com/wow-forever/news/first-class-tuning-pass-coming-to-wow-forever-november-10th/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Classes",
-          "titel": "Blizzard announces first class tuning for November 10",
-          "text": "Community Manager Kaivax has announced the first class hotfixes since launch for Tuesday, November 10. Hunter pets and the Voidwalker should hold up better as tanks, Affliction Warlocks should want to use their DoTs alongside Wrack again, and Strength should become the best stat for Enhancement Shamans. Blizzard hasn't shared exact numbers yet.",
-          "tipp": "If you play Enhancement, start keeping Strength and Attack Power gear while leveling – that's exactly what Blizzard recommends.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "What Blizzard has planned",
-              "punkte": [
-                "Hunter pets and Voidwalkers: they're too fragile as tanks. Their stats will be adjusted so they are roughly as effective as in Classic Era.",
-                "Affliction Warlocks: channeling Wrack alone is currently better than also casting Corruption, Siphon Life and Bane of Agony. This will change without altering total damage.",
-                "Enhancement Shamans: Strength should become more valuable than Intellect and Spell Power, so they no longer prefer cloth gear meant for Mages and Warlocks.",
-                "According to Blizzard, further changes are possible on upcoming Tuesdays if needed."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Classes",
-          "titel": "Blizzard annonce les premiers ajustements de classes pour le 10 novembre",
-          "text": "Le community manager Kaivax a annoncé les premiers correctifs de classes depuis le lancement pour le mardi 10 novembre. Les familiers de chasseur et le marcheur du Vide doivent mieux tenir en tant que tanks, les démonistes Affliction doivent de nouveau avoir intérêt à utiliser leurs DoT en plus de Supplice, et la Force doit devenir la meilleure caractéristique des chamans Amélioration. Blizzard n'a pas encore donné de chiffres précis.",
-          "tipp": "Si tu joues Amélioration, garde dès maintenant l'équipement Force et puissance d'attaque pendant le leveling – c'est exactement ce que conseille Blizzard.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Ce que Blizzard prévoit",
-              "punkte": [
-                "Familiers de chasseur et marcheurs du Vide : ils sont trop fragiles en tant que tanks. Leurs caractéristiques seront ajustées pour être à peu près aussi efficaces qu'en Classic Era.",
-                "Démonistes Affliction : canaliser uniquement Supplice rapporte actuellement plus que d'ajouter Corruption, Siphon de vie et Fléau d'agonie. Cela va changer sans modifier les dégâts totaux.",
-                "Chamans Amélioration : la Force doit devenir plus importante que l'Intelligence et la puissance des sorts, pour qu'ils ne préfèrent plus l'équipement en tissu des mages et démonistes.",
-                "Selon Blizzard, d'autres ajustements sont possibles les mardis suivants si nécessaire."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Clases",
-          "titel": "Blizzard anuncia los primeros ajustes de clases para el 10 de noviembre",
-          "text": "El community manager Kaivax ha anunciado los primeros hotfixes de clases desde el lanzamiento para el martes 10 de noviembre. Las mascotas de cazador y el abisario deberían aguantar más como tanques, los brujos de Aflicción deberían volver a usar sus DoTs junto a Tormento y la Fuerza debería convertirse en el mejor atributo para los chamanes de Mejora. Blizzard aún no ha dado cifras concretas.",
-          "tipp": "Si juegas Mejora, guarda ya mientras subes de nivel equipo con Fuerza y poder de ataque: es justo lo que recomienda Blizzard.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Lo que planea Blizzard",
-              "punkte": [
-                "Mascotas de cazador y abisarios: aguantan demasiado poco como tanques. Sus atributos se ajustarán para que sean más o menos tan eficaces como en Classic Era.",
-                "Brujos de Aflicción: ahora mismo compensa más canalizar solo Tormento que lanzar además Corrupción, Succionar vida y Perdición de agonía. Esto cambiará sin alterar el daño total.",
-                "Chamanes de Mejora: la Fuerza debería valer más que el Intelecto y el poder con hechizos, para que dejen de preferir el equipo de tela de magos y brujos.",
-                "Según Blizzard, habrá más ajustes en próximos martes si hace falta."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Классы",
-          "titel": "Blizzard анонсировала первые изменения классов на 10 ноября",
-          "text": "Комьюнити-менеджер Kaivax анонсировал первые хотфиксы классов после запуска на вторник, 10 ноября. Питомцы охотников и демон Бездны должны лучше держать удар в роли танка, колдунам «Колдовства» снова должно быть выгодно использовать доты вместе с «Истязанием», а для шаманов «Совершенствования» главной характеристикой должна стать сила. Точных цифр Blizzard пока не называет.",
-          "tipp": "Если играешь за «Совершенствование», уже сейчас собирай при прокачке экипировку с силой и силой атаки — именно это советует Blizzard.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Что планирует Blizzard",
-              "punkte": [
-                "Питомцы охотников и демоны Бездны: в роли танка они слишком хрупкие. Их характеристики изменят, чтобы они были примерно так же эффективны, как в Classic Era.",
-                "Колдуны «Колдовства»: сейчас выгоднее просто поддерживать «Истязание», чем дополнительно накладывать «Порчу», «Вытягивание жизни» и «Порчу агонии». Это изменят, не меняя общий урон.",
-                "Шаманы «Совершенствования»: сила должна стать ценнее интеллекта и силы заклинаний, чтобы они больше не предпочитали тканевую экипировку магов и колдунов.",
-                "По словам Blizzard, при необходимости новые правки возможны и в следующие вторники."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-08-weltersten-stufe-60",
-      "datum": "2026-11-08",
-      "kat": "Start",
-      "titel": "Weltersten auf Stufe 60 nach knapp 52 Stunden",
-      "text": "Laut Wowhead haben fünf Spieler um den Streamer Jokerd als Erste Stufe 60 in WoW Forever erreicht – gemeinsam und nach knapp 52 Stunden Spielzeit seit dem Start. Die Gruppe bestand aus einem Paladin, einem Schamanen und drei Magiern: Der Paladin sammelte Gegnergruppen, die Magier räumten sie mit Arkane Explosion ab.",
-      "tipp": "Kein Grund zur Eile: Forever bleibt – genieße das Leveln in deinem eigenen Tempo.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "Wowhead – World First Level 60s in WoW: Forever in Less Than Three Days",
-          "url": "https://www.wowhead.com/forever/news/world-first-level-60s-in-wow-forever-in-less-than-three-days-383797"
-        },
-        {
-          "name": "Warcraft Tavern – World First Level 60s in WoW Forever: Paladin, Shaman & 3 Mages",
-          "url": "https://www.warcrafttavern.com/forever/news/world-first-level-60s-in-wow-forever-paladin-shaman-3-mages/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Launch",
-          "titel": "World first level 60s after just under 52 hours",
-          "text": "According to Wowhead, five players led by streamer Jokerd were the first to reach level 60 in WoW Forever – together, after just under 52 hours of play since launch. The group was a Paladin, a Shaman and three Mages: the Paladin pulled packs of mobs and the Mages cleared them with Arcane Explosion.",
-          "tipp": "No need to rush: Forever is here to stay – enjoy leveling at your own pace.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Lancement",
-          "titel": "Premiers niveaux 60 mondiaux après un peu moins de 52 heures",
-          "text": "Selon Wowhead, cinq joueurs menés par le streamer Jokerd ont été les premiers à atteindre le niveau 60 dans WoW Forever – ensemble, après un peu moins de 52 heures de jeu depuis le lancement. Le groupe comptait un paladin, un chaman et trois mages : le paladin rassemblait les groupes de monstres et les mages les éliminaient avec Explosion des Arcanes.",
-          "tipp": "Rien ne presse : Forever est là pour durer – profite du leveling à ton rythme.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Lanzamiento",
-          "titel": "Primeros nivel 60 del mundo tras casi 52 horas",
-          "text": "Según Wowhead, cinco jugadores liderados por el streamer Jokerd fueron los primeros en llegar al nivel 60 en WoW Forever, juntos y tras casi 52 horas de juego desde el lanzamiento. El grupo era un paladín, un chamán y tres magos: el paladín juntaba grupos de enemigos y los magos los eliminaban con Deflagración Arcana.",
-          "tipp": "No hay prisa: Forever ha venido para quedarse, disfruta subiendo de nivel a tu ritmo.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Запуск",
-          "titel": "Первые в мире 60-е уровни — почти за 52 часа",
-          "text": "По данным Wowhead, пятеро игроков во главе со стримером Jokerd первыми достигли 60 уровня в WoW Forever — вместе, почти за 52 часа игры с момента запуска. В группе были паладин, шаман и три мага: паладин собирал группы мобов, а маги уничтожали их «Чародейским взрывом».",
-          "tipp": "Спешить некуда: Forever — это надолго, качайся в своём темпе.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-08-kein-gold-quests-stufe-60",
-      "datum": "2026-11-08",
-      "kat": "System",
-      "titel": "Quests auf Stufe 60 geben kein Gold mehr – laut Entwickler Absicht",
-      "text": "In Classic Era bekommt man für Quests auf Höchststufe Gold statt Erfahrung – in WoW Forever gibt es laut Wowhead auf Stufe 60 kein Extra-Gold mehr. Jokerd berichtet, ein Entwickler habe ihm gesagt, das sei beabsichtigt und eine wöchentliche Quest könne stattdessen zufällig viel Gold geben. Offiziell bestätigt hat Blizzard das noch nicht.",
-      "tipp": "Gib Quests, die du bald abschließen kannst, lieber noch vor Stufe 60 ab – dann bekommst du wenigstens die Erfahrung.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "Wowhead – Quests Can Give No Gold at Level 60 in WoW: Forever",
-          "url": "https://www.wowhead.com/forever/news/quests-give-no-gold-at-level-60-in-wow-forever-intentional-change-according-to-383803"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Quests at level 60 no longer give gold – intentional, according to a developer",
-          "text": "In Classic Era, quests at max level reward gold instead of experience – according to Wowhead, there's no bonus gold at level 60 in WoW Forever. Jokerd says a developer told him this is intentional and that a weekly quest might give a random amount of gold instead. Blizzard has not officially confirmed this yet.",
-          "tipp": "Turn in quests you can finish soon before you hit level 60 – at least you'll get the experience.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Les quêtes au niveau 60 ne donnent plus d'or – volontaire selon un développeur",
-          "text": "Dans Classic Era, les quêtes au niveau maximum rapportent de l'or au lieu de l'expérience – selon Wowhead, il n'y a plus d'or bonus au niveau 60 dans WoW Forever. Jokerd affirme qu'un développeur lui a dit que c'était voulu et qu'une quête hebdomadaire pourrait à la place donner une somme d'or aléatoire. Blizzard ne l'a pas encore confirmé officiellement.",
-          "tipp": "Rends les quêtes que tu peux bientôt terminer avant d'atteindre le niveau 60 – tu auras au moins l'expérience.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Las misiones a nivel 60 ya no dan oro: es intencionado, según un desarrollador",
-          "text": "En Classic Era, las misiones al nivel máximo dan oro en lugar de experiencia; según Wowhead, en WoW Forever ya no hay oro extra a nivel 60. Jokerd cuenta que un desarrollador le dijo que es intencionado y que una misión semanal podría dar en su lugar una cantidad aleatoria de oro. Blizzard aún no lo ha confirmado oficialmente.",
-          "tipp": "Entrega las misiones que puedas terminar pronto antes de llegar al nivel 60: al menos te llevarás la experiencia.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Задания на 60 уровне больше не дают золото — по словам разработчика, так задумано",
-          "text": "В Classic Era задания на максимальном уровне дают золото вместо опыта, но в WoW Forever, по данным Wowhead, на 60 уровне бонусного золота нет. Jokerd рассказывает, что разработчик назвал это намеренным изменением и сказал, что взамен еженедельное задание может давать случайное количество золота. Официально Blizzard это пока не подтвердила.",
-          "tipp": "Сдавай задания, которые скоро сможешь выполнить, ещё до 60 уровня — так ты хотя бы получишь опыт.",
-          "inhalt": []
         }
       }
     }
