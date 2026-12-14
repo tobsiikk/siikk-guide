@@ -1,12 +1,268 @@
 {
-  "stand": "2026-12-13",
+  "stand": "2026-12-14",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-14-winterhauchfest-start",
+      "datum": "2026-12-14",
+      "kat": "Events",
+      "top": true,
+      "titel": "Winterhauchfest startet: Erstes Winterfest in WoW Forever ab 15. Dezember",
+      "text": "Laut Wowhead (noch nicht von Blizzard bestätigt) beginnt das Winterhauchfest in WoW Forever am Dienstag, 15. Dezember, und läuft bis zum 2. Januar 2027. Ab dem 25. Dezember liegen in Eisenschmiede und Orgrimmar Geschenke unter dem Baum. Ob Blizzard am Fest etwas gegenüber dem Original verändert hat, ist laut Wowhead noch unbekannt.",
+      "tipp": "Hebt die Quest-Kette von Großvater Winter für ein paar entspannte Minuten auf und loggt euch am 25. Dezember mit allen Charakteren ab Stufe 20 ein – dort gibt es die Chance auf ein Haustier.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Was euch laut Wowhead erwartet (Stand vor Eventstart)",
+          "punkte": [
+            "Zeitraum: 15. Dezember 2026 bis 2. Januar 2027 (genaue Uhrzeit noch nicht bekannt).",
+            "Einstiegs-Quests bei Großvater Winter in Eisenschmiede bzw. Orgrimmar, unter anderem mit einem Geschenkpaket als Belohnung.",
+            "Eine Quest-Reihe gegen einen Grinch-Gegner belohnt ein Spezialgeschenk mit einem zufälligen Berufsrezept.",
+            "Ab Stufe 40 könnt ihr Metzen das Rentier retten (Ruf beim Dampfdruckkartell).",
+            "Mögliche Änderungen speziell für WoW Forever sind noch nicht bekannt."
+          ]
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Geschenke ab 25. Dezember (laut Wowhead)",
+          "kopf": [
+            "Mindeststufe",
+            "Inhalt"
+          ],
+          "zeilen": [
+            [
+              "1",
+              "Festtagsessen oder -getränk"
+            ],
+            [
+              "1",
+              "Winterhauchplätzchen"
+            ],
+            [
+              "10",
+              "Ein Zauberstab mit Festtags-Effekt"
+            ],
+            [
+              "20",
+              "Eines von vier Haustieren"
+            ],
+            [
+              "40",
+              "Ein mechanischer Grinch, Haltbare Stechpalme und eine Chance auf ein Rezept"
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead: Feast of Winter Veil – WoW: Forever",
+          "url": "https://www.wowhead.com/forever/guide/holidays/feast-of-winter-veil"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Events",
+          "titel": "Feast of Winter Veil begins: the first winter holiday in WoW Forever starts December 15",
+          "text": "According to Wowhead (not yet confirmed by Blizzard), the Feast of Winter Veil in WoW Forever starts on Tuesday, December 15, and runs until January 2, 2027. From December 25, presents wait under the tree in Ironforge and Orgrimmar. According to Wowhead, it is still unknown whether Blizzard changed anything compared to the original event.",
+          "tipp": "Save Greatfather Winter's quest chain for a few relaxed minutes and log in with all your characters level 20+ on December 25 – there's a chance at a pet.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "What to expect according to Wowhead (before the event starts)",
+              "punkte": [
+                "Duration: December 15, 2026 to January 2, 2027 (exact time not yet known).",
+                "Intro quests from Greatfather Winter in Ironforge or Orgrimmar, including a gift pack as a reward.",
+                "A quest line against a Greench enemy rewards a special gift containing a random profession recipe.",
+                "From level 40 you can rescue Metzen the Reindeer (Steamwheedle Cartel reputation).",
+                "Possible changes specific to WoW Forever are not yet known."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Presents from December 25 (according to Wowhead)",
+              "kopf": [
+                "Minimum level",
+                "Contents"
+              ],
+              "zeilen": [
+                [
+                  "1",
+                  "Holiday food or drink"
+                ],
+                [
+                  "1",
+                  "Winter Veil Cookie"
+                ],
+                [
+                  "10",
+                  "A wand with a holiday effect"
+                ],
+                [
+                  "20",
+                  "One of four pets"
+                ],
+                [
+                  "40",
+                  "A mechanical Greench, Preserved Holly and a chance at a recipe"
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Événements",
+          "titel": "La fête du Voile d'hiver arrive : première fête d'hiver de WoW Forever dès le 15 décembre",
+          "text": "Selon Wowhead (pas encore confirmé par Blizzard), la fête du Voile d'hiver de WoW Forever commence le mardi 15 décembre et dure jusqu'au 2 janvier 2027. À partir du 25 décembre, des cadeaux attendent sous le sapin à Forgefer et Orgrimmar. Selon Wowhead, on ne sait pas encore si Blizzard a modifié quelque chose par rapport à l'événement d'origine.",
+          "tipp": "Gardez la chaîne de quêtes de Grand-père Hiver pour quelques minutes tranquilles et connectez tous vos personnages de niveau 20+ le 25 décembre – il y a une chance d'obtenir une mascotte.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Ce qui vous attend selon Wowhead (avant le début de l'événement)",
+              "punkte": [
+                "Période : du 15 décembre 2026 au 2 janvier 2027 (heure exacte pas encore connue).",
+                "Quêtes d'introduction auprès de Grand-père Hiver à Forgefer ou Orgrimmar, avec notamment un paquet-cadeau en récompense.",
+                "Une suite de quêtes contre un ennemi Grinch rapporte un cadeau spécial contenant une recette de métier aléatoire.",
+                "Dès le niveau 40, vous pouvez sauver Metzen le renne (réputation auprès du cartel Gentepression).",
+                "Les éventuels changements propres à WoW Forever ne sont pas encore connus."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Cadeaux à partir du 25 décembre (selon Wowhead)",
+              "kopf": [
+                "Niveau minimum",
+                "Contenu"
+              ],
+              "zeilen": [
+                [
+                  "1",
+                  "Nourriture ou boisson de fête"
+                ],
+                [
+                  "1",
+                  "Biscuit du Voile d'hiver"
+                ],
+                [
+                  "10",
+                  "Une baguette avec un effet festif"
+                ],
+                [
+                  "20",
+                  "Une mascotte parmi quatre"
+                ],
+                [
+                  "40",
+                  "Un Grinch mécanique, du houx préservé et une chance d'obtenir une recette"
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Eventos",
+          "titel": "Llega el Festival de Invierno: la primera fiesta invernal de WoW Forever empieza el 15 de diciembre",
+          "text": "Según Wowhead (aún no confirmado por Blizzard), el Festival de Invierno de WoW Forever empieza el martes 15 de diciembre y dura hasta el 2 de enero de 2027. A partir del 25 de diciembre hay regalos bajo el árbol en Forjaz y Orgrimmar. Según Wowhead, todavía no se sabe si Blizzard ha cambiado algo respecto al evento original.",
+          "tipp": "Guarda la cadena de misiones del Gran Padre Invierno para unos minutos tranquilos y conéctate el 25 de diciembre con todos tus personajes de nivel 20+: hay posibilidad de conseguir una mascota.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Qué os espera según Wowhead (antes del inicio del evento)",
+              "punkte": [
+                "Duración: del 15 de diciembre de 2026 al 2 de enero de 2027 (hora exacta aún desconocida).",
+                "Misiones iniciales del Gran Padre Invierno en Forjaz u Orgrimmar, entre otras con un paquete de regalo como recompensa.",
+                "Una cadena de misiones contra un enemigo Grinch recompensa con un regalo especial que contiene una receta de profesión aleatoria.",
+                "A partir del nivel 40 podéis rescatar a Metzen el reno (reputación con el Cártel Bonvapor).",
+                "Aún no se conocen posibles cambios específicos de WoW Forever."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Regalos a partir del 25 de diciembre (según Wowhead)",
+              "kopf": [
+                "Nivel mínimo",
+                "Contenido"
+              ],
+              "zeilen": [
+                [
+                  "1",
+                  "Comida o bebida festiva"
+                ],
+                [
+                  "1",
+                  "Galleta del Festival de Invierno"
+                ],
+                [
+                  "10",
+                  "Una varita con efecto festivo"
+                ],
+                [
+                  "20",
+                  "Una de cuatro mascotas"
+                ],
+                [
+                  "40",
+                  "Un Grinch mecánico, acebo conservado y posibilidad de una receta"
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "События",
+          "titel": "Зимний Покров начинается: первый зимний праздник в WoW Forever стартует 15 декабря",
+          "text": "По данным Wowhead (Blizzard пока не подтвердила), праздник Зимнего Покрова в WoW Forever начнётся во вторник, 15 декабря, и продлится до 2 января 2027 года. С 25 декабря под ёлкой в Стальгорне и Оргриммаре будут лежать подарки. По словам Wowhead, пока неизвестно, изменила ли Blizzard что-то по сравнению с оригинальным событием.",
+          "tipp": "Оставьте цепочку заданий Дедушки Зимы на спокойные несколько минут и зайдите 25 декабря всеми персонажами 20+ уровня – есть шанс получить питомца.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Что вас ждёт по данным Wowhead (до начала события)",
+              "punkte": [
+                "Сроки: с 15 декабря 2026 по 2 января 2027 года (точное время пока неизвестно).",
+                "Вводные задания у Дедушки Зимы в Стальгорне или Оргриммаре, среди наград – подарочный набор.",
+                "Цепочка заданий против Гринча награждает особым подарком со случайным рецептом профессии.",
+                "С 40 уровня можно спасти оленя Метцена (репутация у Картеля Хитрой Шестеренки).",
+                "Возможные изменения, специфичные для WoW Forever, пока неизвестны."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Подарки с 25 декабря (по данным Wowhead)",
+              "kopf": [
+                "Мин. уровень",
+                "Содержимое"
+              ],
+              "zeilen": [
+                [
+                  "1",
+                  "Праздничная еда или напиток"
+                ],
+                [
+                  "1",
+                  "Печенье Зимнего Покрова"
+                ],
+                [
+                  "10",
+                  "Жезл с праздничным эффектом"
+                ],
+                [
+                  "20",
+                  "Один из четырёх питомцев"
+                ],
+                [
+                  "40",
+                  "Механический Гринч, остролист и шанс на рецепт"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-13-heiler-tuning-15-dezember",
       "datum": "2026-12-13",
       "kat": "Klassen",
-      "top": true,
       "titel": "Klassen-Tuning ab 15. Dezember: Große Heil-Buffs für Paladin, Priester und Schamane",
       "text": "Blizzard hat per Bluepost von Kaivax stärkere Heilung für drei Heilerklassen angekündigt, die auf Stufe 60 zurückliegen. Heiliger Schock und Sühne heilen doppelt so viel, Springflut hat nur noch 8 statt 12 Sekunden Abklingzeit, und viele Heilzauber werden günstiger. Die Änderungen kommen mit der wöchentlichen Wartung der kommenden Woche und werden erst mit dem Hotfix-Beitrag endgültig bestätigt.",
       "tipp": "Wer einen Heil-Paladin, Disziplin-Priester oder Wiederherstellungs-Schamanen in der zweiten Skillung hat, sollte ihn nach der Wartung im Dungeon oder Raid noch einmal ausprobieren.",
@@ -11069,111 +11325,6 @@
                   "8 февраля 2027",
                   "Мулгор"
                 ]
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-09-dungeon-xp-50-prozent",
-      "datum": "2026-11-09",
-      "kat": "System",
-      "titel": "Hotfix: Dungeon-Gegner geben 50 % mehr Erfahrung",
-      "text": "Blizzard hat am Sonntagabend, 8. November, per Hotfix die Erfahrung für getötete Gegner in Dungeons um 50 % erhöht. Laut Community-Manager Kaivax sollen sich Dungeon-Runs dadurch lohnender anfühlen. In der Beta war die Gegner-XP in Dungeons stark gesenkt worden.",
-      "tipp": "Wer gern in Gruppe levelt, kann jetzt ruhig mehr Dungeons mitnehmen – die Quests vorher trotzdem einsammeln.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Das Wichtigste",
-          "punkte": [
-            "Hotfix vom 8. November, live seit etwa 20:05 Uhr deutscher Zeit.",
-            "Gegner in Dungeons geben 50 % mehr Erfahrung beim Töten.",
-            "Laut Blizzard-Post betrifft die Änderung nur die Gegner – zur Erfahrung aus Dungeon-Quests sagt er nichts.",
-            "Ziel laut Blizzard: Dungeon-Runs sollen sich lohnender anfühlen."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard – Dungeon Enemy XP Increased – 8. November (Bluepost von Kaivax)",
-          "url": "https://www.bluetracker.gg/wow/topic/eu-en/640598-dungeon-enemy-xp-increased-8-november/"
-        },
-        {
-          "name": "Blizzard – Dungeon Enemy XP Increased – November 8 (US-Bluepost)",
-          "url": "https://www.bluetracker.gg/wow/topic/us-en/2406595-dungeon-enemy-xp-increased-november-8/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Hotfix: dungeon enemies give 50% more experience",
-          "text": "On Sunday evening, November 8, Blizzard hotfixed kill experience in dungeons up by 50%. According to Community Manager Kaivax, this should make dungeon runs feel more rewarding. During the beta, enemy XP in dungeons had been cut heavily.",
-          "tipp": "If you like levelling in groups, feel free to run more dungeons now – but still pick up the quests first.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Key points",
-              "punkte": [
-                "Hotfix from November 8, live since about 20:05 CET.",
-                "Enemies in dungeons give 50% more experience when killed.",
-                "According to the Blizzard post, the change is about enemies only – nothing is said about dungeon quest XP.",
-                "Blizzard's goal: dungeon runs should feel more rewarding."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Correctif : les ennemis de donjon donnent 50 % d'expérience en plus",
-          "text": "Dimanche soir, 8 novembre, Blizzard a augmenté par correctif de 50 % l'expérience gagnée en tuant des ennemis en donjon. Selon le community manager Kaivax, les donjons doivent ainsi paraître plus gratifiants. Pendant la bêta, l'XP des ennemis en donjon avait été fortement réduite.",
-          "tipp": "Si vous aimez monter de niveau en groupe, n'hésitez plus à enchaîner les donjons – mais récupérez d'abord les quêtes.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "L'essentiel",
-              "punkte": [
-                "Correctif du 8 novembre, en ligne depuis environ 20h05 (heure de Paris).",
-                "Les ennemis en donjon donnent 50 % d'expérience en plus quand on les tue.",
-                "Selon le message de Blizzard, seul l'XP des ennemis est concerné – rien n'est dit sur l'XP des quêtes de donjon.",
-                "Objectif de Blizzard : rendre les donjons plus gratifiants."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Hotfix: los enemigos de mazmorra dan un 50 % más de experiencia",
-          "text": "El domingo por la noche, 8 de noviembre, Blizzard aumentó mediante un hotfix un 50 % la experiencia por matar enemigos en mazmorras. Según el community manager Kaivax, así las mazmorras deberían sentirse más gratificantes. Durante la beta, la experiencia de los enemigos de mazmorra se había reducido mucho.",
-          "tipp": "Si te gusta subir de nivel en grupo, ahora puedes hacer más mazmorras sin problema, pero recoge antes las misiones.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Lo más importante",
-              "punkte": [
-                "Hotfix del 8 de noviembre, activo desde las 20:05 aprox. (hora peninsular).",
-                "Los enemigos de mazmorra dan un 50 % más de experiencia al morir.",
-                "Según el mensaje de Blizzard, el cambio afecta solo a los enemigos; no dice nada sobre la experiencia de las misiones de mazmorra.",
-                "Objetivo de Blizzard: que las mazmorras resulten más gratificantes."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Хотфикс: противники в подземельях дают на 50% больше опыта",
-          "text": "В воскресенье вечером, 8 ноября, Blizzard хотфиксом увеличила опыт за убийство противников в подземельях на 50%. По словам комьюнити-менеджера Kaivax, так походы в подземелья должны ощущаться более выгодными. Во время беты опыт за противников в подземельях сильно урезали.",
-          "tipp": "Если любите качаться в группе, теперь смело ходите в подземелья чаще – но задания всё равно берите заранее.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Главное",
-              "punkte": [
-                "Хотфикс от 8 ноября, работает примерно с 20:05 по центральноевропейскому времени.",
-                "Противники в подземельях дают на 50% больше опыта за убийство.",
-                "Судя по сообщению Blizzard, изменение касается только противников – об опыте за задания подземелий ничего не сказано.",
-                "Цель Blizzard: сделать походы в подземелья более выгодными."
               ]
             }
           ]
