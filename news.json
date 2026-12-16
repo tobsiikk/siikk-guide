@@ -1,12 +1,732 @@
 {
-  "stand": "2026-12-15",
+  "stand": "2026-12-16",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-16-weitere-raid-nerfs-angekuendigt",
+      "datum": "2026-12-16",
+      "kat": "Raids",
+      "top": true,
+      "titel": "Blizzard gibt Fehler zu: Fast alle Bosse in Barrow Deeps und Hyjalgipfel werden leichter",
+      "text": "Das Entwicklerteam von WoW Forever schreibt, der Schwierigkeitsgrad der beiden neuen Raids habe zum Start sein Ziel verfehlt. Ohne sehr viele Fläschchen, Elixiere und Co. kämen viele Gruppen kaum voran. Deshalb sollen per Hotfix fast alle Bosse in Barrow Deeps und im Hyjalgipfel weniger Leben haben und weniger Schaden machen – laut Warcraft Tavern ab dem 17. Dezember.",
+      "tipp": "Wenn eure Gruppe an einem Boss festhängt: Nach dem Hotfix lohnt sich ein neuer Versuch, auch mit weniger Verbrauchsgütern.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Das Wichtigste",
+          "punkte": [
+            "Betroffen sind fast alle Bosse in Barrow Deeps und im Hyjalgipfel: weniger Leben und weniger Schaden.",
+            "Ausnahme: Umbrinoth, der optionale letzte Boss von Barrow Deeps, bleibt unverändert – er soll laut Blizzard eine freiwillige Herausforderung sein.",
+            "Blizzard spricht intern über gezielte Änderungen, wie leicht man an Verbrauchsgüter und Materialien kommt – entschieden ist noch nichts.",
+            "Mehr zu Verbrauchsgütern und künftigen Inhalten soll es in der nächsten Folge des WoW: Forever Podcast im Januar geben."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead: Blizzard Acknowledges Consumable Issue with WoW: Forever Raids",
+          "url": "https://www.wowhead.com/forever/news/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every-384256"
+        },
+        {
+          "name": "Warcraft Tavern: Even More Raid Nerfs Are Coming to WoW Forever",
+          "url": "https://www.warcrafttavern.com/forever/news/even-more-raid-nerfs-are-coming-to-wow-forever"
+        },
+        {
+          "name": "Icy Veins: Is Blizzard Going Too Far? More WoW Forever Raid Nerfs Coming",
+          "url": "https://www.icy-veins.com/wow-forever/news/is-blizzard-going-too-far-more-wow-forever-raid-nerfs-coming/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Blizzard admits a miss: almost every boss in Barrow Deeps and Hyjal Summit is getting easier",
+          "text": "The WoW Forever development team says the launch difficulty of the two new raids missed the mark. Many groups could barely progress without a huge amount of flasks, elixirs and other consumables. So almost every boss in Barrow Deeps and Hyjal Summit will get less health and deal less damage via hotfix – from December 17 according to Warcraft Tavern.",
+          "tipp": "If your group is stuck on a boss: after the hotfix it's worth another try, even with fewer consumables.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Key points",
+              "punkte": [
+                "Almost every boss in Barrow Deeps and Hyjal Summit is affected: less health and less damage.",
+                "Exception: Umbrinoth, the optional final boss of Barrow Deeps, stays unchanged – according to Blizzard he is meant to be an optional challenge.",
+                "Blizzard is discussing targeted changes to how easy it is to get consumables and materials – nothing is decided yet.",
+                "More on consumables and future content is planned for the next episode of the WoW: Forever Podcast in January."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Blizzard reconnaît une erreur : presque tous les boss de Barrow Deeps et du Sommet d'Hyjal vont être plus faciles",
+          "text": "L'équipe de développement de WoW Forever estime que la difficulté des deux nouveaux raids au lancement a manqué sa cible. Beaucoup de groupes avançaient à peine sans une énorme quantité de flacons, d'élixirs et autres consommables. Presque tous les boss de Barrow Deeps et du Sommet d'Hyjal auront donc moins de points de vie et feront moins de dégâts via un correctif – à partir du 17 décembre selon Warcraft Tavern.",
+          "tipp": "Si votre groupe bloque sur un boss : après le correctif, ça vaut le coup de retenter, même avec moins de consommables.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "L'essentiel",
+              "punkte": [
+                "Presque tous les boss de Barrow Deeps et du Sommet d'Hyjal sont concernés : moins de points de vie et moins de dégâts.",
+                "Exception : Umbrinoth, le dernier boss optionnel de Barrow Deeps, ne change pas – selon Blizzard, il doit rester un défi facultatif.",
+                "Blizzard discute de changements ciblés sur la disponibilité des consommables et des matériaux – rien n'est encore décidé.",
+                "Plus de détails sur les consommables et le contenu à venir sont prévus dans le prochain épisode du WoW: Forever Podcast en janvier."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Blizzard admite un error: casi todos los jefes de Barrow Deeps y la Cima Hyjal serán más fáciles",
+          "text": "El equipo de desarrollo de WoW Forever reconoce que la dificultad de lanzamiento de las dos nuevas bandas no dio en el blanco. Muchos grupos apenas avanzaban sin una enorme cantidad de frascos, elixires y otros consumibles. Por eso, casi todos los jefes de Barrow Deeps y la Cima Hyjal tendrán menos salud y harán menos daño mediante hotfix, desde el 17 de diciembre según Warcraft Tavern.",
+          "tipp": "Si tu grupo está atascado en un jefe: tras el hotfix vale la pena volver a intentarlo, incluso con menos consumibles.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Lo más importante",
+              "punkte": [
+                "Afecta a casi todos los jefes de Barrow Deeps y la Cima Hyjal: menos salud y menos daño.",
+                "Excepción: Umbrinoth, el jefe final opcional de Barrow Deeps, no cambia; según Blizzard, debe ser un desafío opcional.",
+                "Blizzard está estudiando cambios concretos en la disponibilidad de consumibles y materiales; aún no hay nada decidido.",
+                "Habrá más sobre consumibles y el contenido futuro en el próximo episodio del WoW: Forever Podcast en enero."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Blizzard признала ошибку: почти все боссы в Barrow Deeps и на вершине Хиджала станут легче",
+          "text": "Команда разработчиков WoW Forever признала, что сложность двух новых рейдов на старте не попала в цель. Многие группы почти не продвигались без огромного количества настоев, эликсиров и других расходников. Поэтому хотфиксом почти всем боссам в Barrow Deeps и на вершине Хиджала снизят здоровье и урон – по данным Warcraft Tavern, с 17 декабря.",
+          "tipp": "Если ваша группа застряла на боссе: после хотфикса стоит попробовать снова, даже с меньшим количеством расходников.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Главное",
+              "punkte": [
+                "Затронуты почти все боссы в Barrow Deeps и на вершине Хиджала: меньше здоровья и меньше урона.",
+                "Исключение: Umbrinoth, необязательный последний босс Barrow Deeps, не меняется – по словам Blizzard, он задуман как добровольное испытание.",
+                "Blizzard обсуждает точечные изменения доступности расходников и материалов – пока ничего не решено.",
+                "Подробнее о расходниках и будущем контенте расскажут в следующем выпуске WoW: Forever Podcast в январе."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-16-hotfixes-15-dezember",
+      "datum": "2026-12-16",
+      "kat": "Patch",
+      "titel": "Hotfixes vom 15. Dezember: Heiler-Buffs und Krieger-Änderungen sind live, Raid-Gegner haben weniger Leben",
+      "text": "Mit den Hotfixes vom 15. Dezember ist das angekündigte Klassen-Tuning live: Paladin, Priester und Schamane heilen deutlich besser, Krieger bekommen die Änderungen an Aufspießender Stoß, Tödlicher Stoß und Wutanfall. In Barrow Deeps und im Hyjalgipfel haben alle normalen Gegner 15 % weniger Leben, mehrere Boss-Fähigkeiten treffen schwächer. Die Zusammenfassung stammt von Wowhead, das die Hotfix-Notizen von Blizzard wiedergibt.",
+      "tipp": "Heiler: Schaut euch eure Leisten an – Heiliger Schock, Sühne und Springflut sind jetzt deutlich wertvoller.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Die Hotfixes im Überblick",
+          "kopf": [
+            "Bereich",
+            "Änderung"
+          ],
+          "zeilen": [
+            [
+              "Paladin",
+              "Heiliger Schock heilt doppelt so viel (Grundwert); Eid des Lichts kostet kein Mana mehr und verstärkt Heiliger Schock und Lichtblitz stärker; Illumination erstattet 70 % statt 50 % Mana."
+            ],
+            [
+              "Priester",
+              "Seelenwehr senkt die Manakosten von Machtwort: Schild um 60 % (vorher 15 %); Sühne heilt doppelt so viel (Grundwert); Seele der Macht wirkt immer auch auf den Priester selbst."
+            ],
+            [
+              "Schamane",
+              "Springflut: 8 statt 12 Sek. Abklingzeit, heilt sofort beim Wirken und skaliert stärker; Totem der Manaflut gibt 25 % mehr Mana."
+            ],
+            [
+              "Krieger",
+              "Aufspießender Stoß erzeugt 15 Wut statt sie zu kosten; Tödlicher Stoß macht 150 % Waffenschaden; Wutanfall und Eiserner Wille überarbeitet."
+            ],
+            [
+              "Barrow Deeps",
+              "Alle normalen Gegner 15 % weniger Leben; u. a. Stalagmite Upheaval (Chillhowl) 10 % und Ruinous Blight (Khalith) 10–15 % schwächer."
+            ],
+            [
+              "Hyjalgipfel",
+              "Alle normalen Gegner 15 % weniger Leben; Thorns Aura 15 % schwächer; Lunar Mark trifft nur noch 4 Ziele; Wild Spirits beim Wild King 25 % weniger Leben."
+            ],
+            [
+              "Shaper's Terrace",
+              "Snowtalon, Cinder, Bolt und Vitrix lassen jetzt Tarnished Undermine Reals fallen."
+            ],
+            [
+              "Silberwald",
+              "Die Gegner bei Beren's Peril erscheinen langsamer wieder."
+            ],
+            [
+              "Gegenstände",
+              "Die 4-Teile-Boni von Rock Sentinel Slicer, Matron's Call und Spirit of Eskhandar funktionieren wieder."
+            ],
+            [
+              "Quests",
+              "„The Wild King Must Die“ hat jetzt eine Belohnung; wer die Quest schon erledigt hat, holt sie bei Rix Xizzix in Beutebucht ab."
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead: Health and Damage Nerfs to Barrow Deeps and Hyjal Summit Raids – WoW: Forever Hotfixes for December 15, 2026",
+          "url": "https://www.wowhead.com/forever/news/health-and-damage-nerfs-to-barrow-deeps-and-hyjal-summit-raids-wow-forever-384248"
+        },
+        {
+          "name": "Wowhead: Final Boss Nerfed – Barrow Deeps and Hyjal Summit Raid Nerfs",
+          "url": "https://www.wowhead.com/forever/news/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever-384243"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Hotfixes of December 15: healer buffs and warrior changes are live, raid enemies have less health",
+          "text": "With the hotfixes of December 15, the announced class tuning is live: Paladins, Priests and Shamans heal much better, and Warriors get the changes to Spearing Strike, Mortal Strike and Enrage. In Barrow Deeps and Hyjal Summit, all regular enemies have 15% less health and several boss abilities hit softer. The summary comes from Wowhead, which reports Blizzard's hotfix notes.",
+          "tipp": "Healers: check your action bars – Holy Shock, Penance and Riptide are now much more valuable.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Hotfixes at a glance",
+              "kopf": [
+                "Area",
+                "Change"
+              ],
+              "zeilen": [
+                [
+                  "Paladin",
+                  "Holy Shock heals twice as much (base value); Oath of Light no longer costs mana and boosts Holy Shock and Flash of Light more; Illumination refunds 70% instead of 50% mana."
+                ],
+                [
+                  "Priest",
+                  "Soul Warding reduces the mana cost of Power Word: Shield by 60% (was 15%); Penance heals twice as much (base value); Power Infusion always affects the Priest too."
+                ],
+                [
+                  "Shaman",
+                  "Riptide: 8 instead of 12 sec cooldown, heals instantly on cast and scales better; Mana Tide Totem gives 25% more mana."
+                ],
+                [
+                  "Warrior",
+                  "Spearing Strike generates 15 Rage instead of costing it; Mortal Strike deals 150% weapon damage; Enrage and Iron Will reworked."
+                ],
+                [
+                  "Barrow Deeps",
+                  "All regular enemies have 15% less health; among others Stalagmite Upheaval (Chillhowl) 10% and Ruinous Blight (Khalith) 10–15% weaker."
+                ],
+                [
+                  "Hyjal Summit",
+                  "All regular enemies have 15% less health; Thorns Aura 15% weaker; Lunar Mark only hits 4 targets; Wild Spirits at the Wild King have 25% less health."
+                ],
+                [
+                  "Shaper's Terrace",
+                  "Snowtalon, Cinder, Bolt and Vitrix now drop Tarnished Undermine Reals."
+                ],
+                [
+                  "Silverpine Forest",
+                  "Enemies at Beren's Peril respawn more slowly."
+                ],
+                [
+                  "Items",
+                  "The 4-piece bonuses of Rock Sentinel Slicer, Matron's Call and Spirit of Eskhandar work again."
+                ],
+                [
+                  "Quests",
+                  "\"The Wild King Must Die\" now has a reward; if you already finished it, pick it up from Rix Xizzix in Booty Bay."
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Correctifs du 15 décembre : buffs des soigneurs et changements du guerrier en jeu, moins de PV pour les ennemis de raid",
+          "text": "Avec les correctifs du 15 décembre, l'équilibrage des classes annoncé est en jeu : paladins, prêtres et chamans soignent bien mieux, et les guerriers reçoivent les changements de Spearing Strike, Frappe mortelle et Enrager. À Barrow Deeps et au Sommet d'Hyjal, tous les ennemis normaux ont 15 % de PV en moins et plusieurs techniques de boss frappent moins fort. Le résumé vient de Wowhead, qui reprend les notes de correctifs de Blizzard.",
+          "tipp": "Soigneurs : revoyez vos barres d'action – Horion sacré, Pénitence et Remous valent maintenant bien plus.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Les correctifs en bref",
+              "kopf": [
+                "Domaine",
+                "Changement"
+              ],
+              "zeilen": [
+                [
+                  "Paladin",
+                  "Horion sacré soigne deux fois plus (valeur de base) ; Serment de lumière ne coûte plus de mana et renforce davantage Horion sacré et Éclair lumineux ; Illumination rend 70 % du mana au lieu de 50 %."
+                ],
+                [
+                  "Prêtre",
+                  "Garde-âme réduit le coût en mana de Mot de pouvoir : Bouclier de 60 % (avant 15 %) ; Pénitence soigne deux fois plus (valeur de base) ; Infusion de puissance affecte toujours aussi le prêtre."
+                ],
+                [
+                  "Chaman",
+                  "Remous : 8 s de recharge au lieu de 12, soigne dès l'incantation et évolue mieux ; Totem de vague de mana rend 25 % de mana en plus."
+                ],
+                [
+                  "Guerrier",
+                  "Spearing Strike génère 15 points de rage au lieu d'en coûter ; Frappe mortelle inflige 150 % des dégâts de l'arme ; Enrager et Volonté de fer retravaillés."
+                ],
+                [
+                  "Barrow Deeps",
+                  "Tous les ennemis normaux ont 15 % de PV en moins ; entre autres Stalagmite Upheaval (Chillhowl) 10 % et Ruinous Blight (Khalith) 10–15 % plus faibles."
+                ],
+                [
+                  "Sommet d'Hyjal",
+                  "Tous les ennemis normaux ont 15 % de PV en moins ; Thorns Aura 15 % plus faible ; Lunar Mark ne touche plus que 4 cibles ; les Wild Spirits du Wild King ont 25 % de PV en moins."
+                ],
+                [
+                  "Shaper's Terrace",
+                  "Snowtalon, Cinder, Bolt et Vitrix laissent maintenant tomber des Tarnished Undermine Reals."
+                ],
+                [
+                  "Forêt des Pins-Argentés",
+                  "Les ennemis de Beren's Peril réapparaissent plus lentement."
+                ],
+                [
+                  "Objets",
+                  "Les bonus 4 pièces de Rock Sentinel Slicer, Matron's Call et Spirit of Eskhandar fonctionnent de nouveau."
+                ],
+                [
+                  "Quêtes",
+                  "« The Wild King Must Die » donne maintenant une récompense ; si vous l'avez déjà finie, récupérez-la auprès de Rix Xizzix à Baie-du-Butin."
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Hotfixes del 15 de diciembre: mejoras para sanadores y cambios del guerrero activos, menos salud para enemigos de banda",
+          "text": "Con los hotfixes del 15 de diciembre ya está activo el ajuste de clases anunciado: paladines, sacerdotes y chamanes sanan mucho mejor, y los guerreros reciben los cambios en Spearing Strike, Golpe mortal y Enfurecer. En Barrow Deeps y la Cima Hyjal, todos los enemigos normales tienen un 15 % menos de salud y varias habilidades de jefes golpean más flojo. El resumen viene de Wowhead, que recoge las notas de hotfix de Blizzard.",
+          "tipp": "Sanadores: revisad vuestras barras – Choque Sagrado, Penitencia y Mareas Vivas valen ahora mucho más.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Los hotfixes de un vistazo",
+              "kopf": [
+                "Área",
+                "Cambio"
+              ],
+              "zeilen": [
+                [
+                  "Paladín",
+                  "Choque Sagrado sana el doble (valor base); Juramento de Luz ya no cuesta maná y potencia más Choque Sagrado y Destello de Luz; Iluminación devuelve un 70 % del maná en vez del 50 %."
+                ],
+                [
+                  "Sacerdote",
+                  "Custodia de alma reduce el coste de maná de Palabra de poder: escudo un 60 % (antes 15 %); Penitencia sana el doble (valor base); Infusión de poder siempre afecta también al sacerdote."
+                ],
+                [
+                  "Chamán",
+                  "Mareas Vivas: 8 s de reutilización en vez de 12, sana al lanzarse y escala mejor; el Tótem de marea de maná da un 25 % más de maná."
+                ],
+                [
+                  "Guerrero",
+                  "Spearing Strike genera 15 de ira en vez de costarla; Golpe mortal inflige un 150 % de daño de arma; Enfurecer y Voluntad férrea rediseñados."
+                ],
+                [
+                  "Barrow Deeps",
+                  "Todos los enemigos normales tienen un 15 % menos de salud; entre otros, Stalagmite Upheaval (Chillhowl) un 10 % y Ruinous Blight (Khalith) un 10–15 % más débiles."
+                ],
+                [
+                  "Cima Hyjal",
+                  "Todos los enemigos normales tienen un 15 % menos de salud; Thorns Aura un 15 % más débil; Lunar Mark solo golpea a 4 objetivos; los Wild Spirits del Wild King tienen un 25 % menos de salud."
+                ],
+                [
+                  "Shaper's Terrace",
+                  "Snowtalon, Cinder, Bolt y Vitrix ahora sueltan Tarnished Undermine Reals."
+                ],
+                [
+                  "Bosque de Argénteos",
+                  "Los enemigos de Beren's Peril reaparecen más despacio."
+                ],
+                [
+                  "Objetos",
+                  "Las bonificaciones de 4 piezas de Rock Sentinel Slicer, Matron's Call y Spirit of Eskhandar vuelven a funcionar."
+                ],
+                [
+                  "Misiones",
+                  "\"The Wild King Must Die\" ahora tiene recompensa; si ya la completaste, recógela con Rix Xizzix en Bahía del Botín."
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Хотфиксы от 15 декабря: усиление лекарей и изменения воина в игре, у рейдовых противников меньше здоровья",
+          "text": "С хотфиксами от 15 декабря объявленная балансировка классов вступила в силу: паладины, жрецы и шаманы лечат заметно лучше, а воины получили изменения Spearing Strike, Смертельного удара и Исступления. В Barrow Deeps и на вершине Хиджала у всех обычных противников на 15% меньше здоровья, несколько способностей боссов бьют слабее. Сводка взята у Wowhead, который пересказывает заметки Blizzard о хотфиксах.",
+          "tipp": "Лекари: пересмотрите панели – Шок небес, Исповедь и Быстрина теперь гораздо ценнее.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Хотфиксы вкратце",
+              "kopf": [
+                "Область",
+                "Изменение"
+              ],
+              "zeilen": [
+                [
+                  "Паладин",
+                  "Шок небес исцеляет вдвое больше (базовое значение); Клятва Света больше не стоит маны и сильнее усиливает Шок небес и Вспышку Света; Озарение возвращает 70% маны вместо 50%."
+                ],
+                [
+                  "Жрец",
+                  "Защита души снижает стоимость Слова силы: Щит на 60% (было 15%); Исповедь исцеляет вдвое больше (базовое значение); Придание сил всегда действует и на самого жреца."
+                ],
+                [
+                  "Шаман",
+                  "Быстрина: восстановление 8 сек. вместо 12, лечит сразу при применении и лучше масштабируется; Тотем прилива маны дает на 25% больше маны."
+                ],
+                [
+                  "Воин",
+                  "Spearing Strike генерирует 15 ед. ярости вместо их расхода; Смертельный удар наносит 150% урона оружием; Исступление и Железная воля переработаны."
+                ],
+                [
+                  "Barrow Deeps",
+                  "У всех обычных противников на 15% меньше здоровья; среди прочего Stalagmite Upheaval (Chillhowl) слабее на 10%, Ruinous Blight (Khalith) – на 10–15%."
+                ],
+                [
+                  "Вершина Хиджала",
+                  "У всех обычных противников на 15% меньше здоровья; Thorns Aura слабее на 15%; Lunar Mark поражает только 4 цели; у Wild Spirits у Wild King на 25% меньше здоровья."
+                ],
+                [
+                  "Shaper's Terrace",
+                  "Snowtalon, Cinder, Bolt и Vitrix теперь роняют Tarnished Undermine Reals."
+                ],
+                [
+                  "Серебряный бор",
+                  "Противники у Beren's Peril возрождаются медленнее."
+                ],
+                [
+                  "Предметы",
+                  "Бонусы за 4 предмета Rock Sentinel Slicer, Matron's Call и Spirit of Eskhandar снова работают."
+                ],
+                [
+                  "Задания",
+                  "За «The Wild King Must Die» теперь есть награда; если вы уже выполнили задание, заберите ее у Rix Xizzix в Пиратской Бухте."
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-16-pvp-tier-ringe-aufgewertet",
+      "datum": "2026-12-16",
+      "kat": "PvP",
+      "titel": "Über 250 weitere Gegenstände aufgewertet: PvP-Ausrüstung, Tier-Teile und Ruf-Ringe – laut Wowhead",
+      "text": "Laut Wowhead (Werte aus der Gegenstandsdatenbank, nicht von Blizzard einzeln bestätigt) wurden mit den neuesten Hotfixes über 250 weitere Gegenstände verbessert. Damit ist die von Kaivax angekündigte Aufwertung der epischen PvP-Ausrüstung offenbar live. Auch Tier-Teile und die Ruf-Ringe der Wächter aus Barrow Deeps haben höhere Gegenstandsstufen.",
+      "tipp": "Vergleicht eure PvP- und Tier-Teile neu – die Werte haben sich meist nur leicht, aber spürbar verbessert.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Neue Gegenstandsstufen (laut Wowhead, vorläufig)",
+          "kopf": [
+            "Ausrüstung",
+            "Vorher",
+            "Jetzt"
+          ],
+          "zeilen": [
+            [
+              "PvP-Rüstung (meiste Teile)",
+              "65",
+              "68"
+            ],
+            [
+              "PvP-Brust- und Beinteile",
+              "65",
+              "70"
+            ],
+            [
+              "PvP-Waffen und -Schilde (meiste)",
+              "65",
+              "68"
+            ],
+            [
+              "Tier-Roben und -Gewänder",
+              "65",
+              "72"
+            ],
+            [
+              "Tier-Helme und -Kronen",
+              "68",
+              "70"
+            ],
+            [
+              "Ruf-Ringe der Wächter (Barrow Deeps)",
+              "65",
+              "70"
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead: Over 250 More Items Buffed in WoW: Forever Hotfixes – PvP Gear, Tier Gear & Barrow Deeps Rep Rings",
+          "url": "https://www.wowhead.com/forever/news/over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear-and-barrow-384255"
+        },
+        {
+          "name": "Wowhead: Blizzard Buffing PvP Gear Soon in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/news/blizzard-buffing-pvp-gear-soon-in-wow-forever-384232"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "PvP",
+          "titel": "Over 250 more items buffed: PvP gear, tier pieces and reputation rings – according to Wowhead",
+          "text": "According to Wowhead (values from the item database, not individually confirmed by Blizzard), the latest hotfixes improved over 250 more items. This means the epic PvP gear upgrade announced by Kaivax appears to be live. Tier pieces and the Wardens reputation rings from Barrow Deeps also have higher item levels.",
+          "tipp": "Compare your PvP and tier pieces again – the stats mostly improved only slightly, but noticeably.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "New item levels (according to Wowhead, preliminary)",
+              "kopf": [
+                "Gear",
+                "Before",
+                "Now"
+              ],
+              "zeilen": [
+                [
+                  "PvP armor (most pieces)",
+                  "65",
+                  "68"
+                ],
+                [
+                  "PvP chest and leg pieces",
+                  "65",
+                  "70"
+                ],
+                [
+                  "PvP weapons and shields (most)",
+                  "65",
+                  "68"
+                ],
+                [
+                  "Tier robes and garb",
+                  "65",
+                  "72"
+                ],
+                [
+                  "Tier helms and crowns",
+                  "68",
+                  "70"
+                ],
+                [
+                  "Wardens reputation rings (Barrow Deeps)",
+                  "65",
+                  "70"
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "PvP",
+          "titel": "Plus de 250 objets améliorés : équipement JcJ, pièces de set et anneaux de réputation – selon Wowhead",
+          "text": "Selon Wowhead (valeurs tirées de la base de données d'objets, non confirmées une à une par Blizzard), les derniers correctifs ont amélioré plus de 250 objets supplémentaires. L'amélioration de l'équipement JcJ épique annoncée par Kaivax semble donc en jeu. Les pièces de set et les anneaux de réputation des Gardiens de Barrow Deeps ont aussi un niveau d'objet plus élevé.",
+          "tipp": "Comparez à nouveau vos pièces JcJ et de set – les stats n'ont souvent augmenté que légèrement, mais sensiblement.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Nouveaux niveaux d'objet (selon Wowhead, provisoire)",
+              "kopf": [
+                "Équipement",
+                "Avant",
+                "Maintenant"
+              ],
+              "zeilen": [
+                [
+                  "Armure JcJ (la plupart des pièces)",
+                  "65",
+                  "68"
+                ],
+                [
+                  "Torses et jambières JcJ",
+                  "65",
+                  "70"
+                ],
+                [
+                  "Armes et boucliers JcJ (la plupart)",
+                  "65",
+                  "68"
+                ],
+                [
+                  "Robes de set",
+                  "65",
+                  "72"
+                ],
+                [
+                  "Casques et couronnes de set",
+                  "68",
+                  "70"
+                ],
+                [
+                  "Anneaux de réputation des Gardiens (Barrow Deeps)",
+                  "65",
+                  "70"
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "JcJ",
+          "titel": "Más de 250 objetos mejorados: equipo JcJ, piezas de conjunto y anillos de reputación, según Wowhead",
+          "text": "Según Wowhead (valores de la base de datos de objetos, no confirmados uno a uno por Blizzard), los últimos hotfixes mejoraron más de 250 objetos adicionales. Así, la mejora del equipo JcJ épico anunciada por Kaivax parece estar activa. Las piezas de conjunto y los anillos de reputación de los Guardianes de Barrow Deeps también tienen mayor nivel de objeto.",
+          "tipp": "Vuelve a comparar tus piezas JcJ y de conjunto: las estadísticas mejoraron poco, pero se nota.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Nuevos niveles de objeto (según Wowhead, provisional)",
+              "kopf": [
+                "Equipo",
+                "Antes",
+                "Ahora"
+              ],
+              "zeilen": [
+                [
+                  "Armadura JcJ (la mayoría de piezas)",
+                  "65",
+                  "68"
+                ],
+                [
+                  "Pecheras y piernas JcJ",
+                  "65",
+                  "70"
+                ],
+                [
+                  "Armas y escudos JcJ (la mayoría)",
+                  "65",
+                  "68"
+                ],
+                [
+                  "Togas de conjunto",
+                  "65",
+                  "72"
+                ],
+                [
+                  "Yelmos y coronas de conjunto",
+                  "68",
+                  "70"
+                ],
+                [
+                  "Anillos de reputación de los Guardianes (Barrow Deeps)",
+                  "65",
+                  "70"
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "PvP",
+          "titel": "Улучшено еще более 250 предметов: PvP-экипировка, предметы комплектов и кольца репутации – по данным Wowhead",
+          "text": "По данным Wowhead (значения из базы предметов, Blizzard их по отдельности не подтверждала), последние хотфиксы улучшили еще более 250 предметов. Похоже, объявленное Kaivax улучшение эпической PvP-экипировки уже в игре. Предметы комплектов и кольца репутации Стражей из Barrow Deeps тоже получили более высокий уровень предмета.",
+          "tipp": "Сравните заново свои PvP-предметы и предметы комплектов – характеристики выросли в основном немного, но ощутимо.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Новые уровни предметов (по данным Wowhead, предварительно)",
+              "kopf": [
+                "Экипировка",
+                "Было",
+                "Стало"
+              ],
+              "zeilen": [
+                [
+                  "PvP-доспехи (большинство предметов)",
+                  "65",
+                  "68"
+                ],
+                [
+                  "PvP-нагрудники и поножи",
+                  "65",
+                  "70"
+                ],
+                [
+                  "PvP-оружие и щиты (большинство)",
+                  "65",
+                  "68"
+                ],
+                [
+                  "Мантии комплектов",
+                  "65",
+                  "72"
+                ],
+                [
+                  "Шлемы и короны комплектов",
+                  "68",
+                  "70"
+                ],
+                [
+                  "Кольца репутации Стражей (Barrow Deeps)",
+                  "65",
+                  "70"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-16-wochenquest-gold-blackmaw",
+      "datum": "2026-12-16",
+      "kat": "Dungeons",
+      "titel": "Wöchentliche Gold-Quest ist zurück: Diesmal Blackmaw Hold, Versunkener Tempel und Shaper's Terrace – laut Wowhead",
+      "text": "Laut Wowhead (keine Blizzard-Ankündigung) gibt es nach einer Woche Pause wieder eine wöchentliche Gold-Quest, diesmal für Blackmaw Hold, den Versunkenen Tempel und Shaper's Terrace. Als Belohnung gibt es eine Undermine Satchel, die laut Wowhead-Daten mit etwa 50 % Chance 10 Gold enthält. Außerdem hat Wowhead eine Wochenquest für Stratholme und Scholomance in den Spieldaten gefunden, die aber noch nicht aufgetaucht ist.",
+      "tipp": "Wer diese Woche ohnehin Dungeons läuft, nimmt die Quest einfach mit – ein netter Gold-Bonus ohne Mehraufwand.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Wowhead: Weekly Gold Quest Returns to Blackmaw Hold, Sunken Temple and Shaper's Terrace",
+          "url": "https://wowhead.com/forever/news/weekly-gold-quest-returns-to-blackmaw-hold-sunken-temple-and-shapers-terrace-in-384237"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Dungeons",
+          "titel": "Weekly gold quest is back: this time Blackmaw Hold, Sunken Temple and Shaper's Terrace – according to Wowhead",
+          "text": "According to Wowhead (not announced by Blizzard), a weekly gold quest is back after a week off, this time for Blackmaw Hold, the Sunken Temple and Shaper's Terrace. The reward is an Undermine Satchel which, according to Wowhead's data, contains 10 gold about 50% of the time. Wowhead also found a weekly quest for Stratholme and Scholomance in the game data, but it hasn't appeared yet.",
+          "tipp": "If you're running dungeons this week anyway, just grab the quest – a nice gold bonus for no extra effort.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Donjons",
+          "titel": "La quête hebdomadaire d'or est de retour : cette fois Blackmaw Hold, le Temple englouti et Shaper's Terrace – selon Wowhead",
+          "text": "Selon Wowhead (pas d'annonce de Blizzard), une quête hebdomadaire d'or revient après une semaine de pause, cette fois pour Blackmaw Hold, le Temple englouti et Shaper's Terrace. La récompense est une Undermine Satchel qui, selon les données de Wowhead, contient 10 pièces d'or environ une fois sur deux. Wowhead a aussi trouvé dans les données du jeu une quête hebdomadaire pour Stratholme et Scholomance, mais elle n'est pas encore apparue.",
+          "tipp": "Si vous faites des donjons cette semaine de toute façon, prenez la quête – un joli bonus d'or sans effort en plus.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Mazmorras",
+          "titel": "Vuelve la misión semanal de oro: esta vez Blackmaw Hold, el Templo Sumergido y Shaper's Terrace, según Wowhead",
+          "text": "Según Wowhead (sin anuncio de Blizzard), vuelve una misión semanal de oro tras una semana de pausa, esta vez para Blackmaw Hold, el Templo Sumergido y Shaper's Terrace. La recompensa es una Undermine Satchel que, según los datos de Wowhead, contiene 10 de oro aproximadamente la mitad de las veces. Wowhead también encontró en los datos del juego una misión semanal para Stratholme y Scholomance, pero aún no ha aparecido.",
+          "tipp": "Si esta semana vas a hacer mazmorras de todos modos, coge la misión: un buen extra de oro sin esfuerzo adicional.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "Подземелья",
+          "titel": "Еженедельное задание на золото вернулось: на этот раз Blackmaw Hold, Затонувший храм и Shaper's Terrace – по данным Wowhead",
+          "text": "По данным Wowhead (Blizzard это не объявляла), после недельного перерыва снова есть еженедельное задание на золото, на этот раз для Blackmaw Hold, Затонувшего храма и Shaper's Terrace. Наградой служит Undermine Satchel, в которой, по данным Wowhead, примерно в 50% случаев лежит 10 золотых. Кроме того, Wowhead нашел в игровых данных еженедельное задание для Стратхольма и Некроситета, но оно пока не появилось.",
+          "tipp": "Если вы и так ходите в подземелья на этой неделе, возьмите задание – приятный бонус золота без лишних усилий.",
+          "inhalt": []
+        }
+      }
+    },
     {
       "id": "2026-12-15-hotfixes-14-dezember",
       "datum": "2026-12-15",
       "kat": "Patch",
-      "top": true,
       "titel": "Hotfixes vom 14. Dezember: Bessere Raid-Beute ist live, Winterkälte für Magier neu geregelt",
       "text": "Blizzard hat die angekündigte Aufwertung der Raid-Beute umgesetzt: Die meisten Gegenstände aus Barrow Deeps, Hyjalgipfel und Onyxias Hort haben jetzt moderat bessere Werte. Bei Magiern hängt die Chance von Frostblitz, Winterkälte auszulösen, nun von dessen Zauberzeit ab. Außerdem treffen die Underdusk Frenzies im Hyjalgipfel deutlich schwächer.",
       "tipp": "Schaut euch eure eingelagerte Raid-Beute noch einmal an – ein Teil davon könnte jetzt ein Upgrade sein.",
@@ -10430,905 +11150,6 @@
           "text": "В ночь на 12 ноября (примерно с 4:00 до 5:30 по Москве) многих игроков выбрасывало из WoW Forever, они попадали в очереди или зависали при входе. По словам службы поддержки Blizzard на американском форуме, шла DDoS-атака на все игры Blizzard, и компания пыталась её отразить. Примерно с 0:15 по Москве (13 ноября) снова сообщали о разрывах, в основном игроки на американских серверах – по данным Timesaver, Blizzard это пока не комментировала.",
           "tipp": "Если вас выбросило, подождите несколько минут, а не перезапускайте игру снова и снова – проблема на серверах, а не в вашем ПК.",
           "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-12-hotfixes-11-november",
-      "datum": "2026-11-12",
-      "kat": "Patch",
-      "titel": "Hotfixes vom 11. November: größere Schneider-Taschen, Flussauen entschärft, Richturteil zählt als Fernkampf",
-      "text": "Blizzard hat am 11. November die nächste Runde Hotfixes eingespielt. Mehrere Stofftaschen aus der Schneiderei waren versehentlich zu klein und haben jetzt mehr Plätze, brauchen dafür aber einen Stoffballen mehr. In den Flussauen* (Riverglades) machen einige Zwielicht-Gegner deutlich weniger Schaden, und das Richturteil des Paladins gilt jetzt als Fernkampfangriff.",
-      "tipp": "Für Twinks lohnen sich jetzt Green und Red Woolen Bag: Sie haben jetzt 10 Plätze und kosten nur einen Ballen Wollstoff mehr.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Schneiderei: Taschen mit mehr Plätzen",
-          "kopf": [
-            "Tasche",
-            "Material",
-            "Plätze"
-          ],
-          "zeilen": [
-            [
-              "Red Mageweave Bag",
-              "5 Ballen Magiestoff (vorher 4)",
-              "14"
-            ],
-            [
-              "Green Silk Pack",
-              "5 Ballen Seidenstoff (vorher 4)",
-              "12"
-            ],
-            [
-              "Black Silk Pack",
-              "6 Ballen Seidenstoff (vorher 5)",
-              "12"
-            ],
-            [
-              "Green Woolen Bag",
-              "5 Ballen Wollstoff (vorher 4)",
-              "10"
-            ],
-            [
-              "Red Woolen Bag",
-              "5 Ballen Wollstoff (vorher 4)",
-              "10"
-            ]
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Klassen",
-          "punkte": [
-            "Paladin: Richturteil gilt jetzt als Fernkampfangriff – es nutzt die Fernkampf-Trefferchance und löst keine Nahkampf-Effekte von Gegenständen mehr aus.",
-            "Paladin (Vergeltung): Unsealed Fury erzeugt keine zusätzlichen Echos mehr durch Angriffe des Totems des Windzorns.",
-            "Priester: Zwielichtfokus wirkt jetzt auch in Schattengestalt; Gnome können Confounding Flash in Schattengestalt nutzen.",
-            "Jäger: Salve löst keine Procs mehr aus und bricht ab, wenn du dich bewegst.",
-            "Druide (Wilder Kampf): Rend and Tear wirkt jetzt auch auf die Blutung von Anspringen.",
-            "Schamane: Totem der Flammenzunge Rang 2 funktioniert wieder."
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Welt, Gegner und Sonstiges",
-          "punkte": [
-            "Flussauen*: Smash des Twilight Enforcer und Executioner Morg machen weniger Schaden; Mark of Flames des Twilight Forgemaster erhöht den Schaden nur noch um 50 statt um 1000.",
-            "Shen'dralar*: In den benannten Gebieten kann man wieder aufsitzen.",
-            "Quests repariert: „Scarlet Diversions“ (Westliche Pestländer), „The Giant in the Den“ (Arathihochland) und „Freedom for All Creatures“ (Feralas).",
-            "Gegenstände: Bloody Claws of Attack geben jetzt +1 auf Faustwaffen; Earthen Silk Slippers geben nicht mehr zu viel Zauberschaden.",
-            "Die Gegenstandswiederherstellung des Kundendienstes ist vorübergehend abgeschaltet, weil Blizzard einen schweren Fehler untersucht."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard – WoW: Forever Hotfixes – 11. November 2026",
-          "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
-        },
-        {
-          "name": "Blizzard-Forum – WoW: Forever Hotfixes – November 11, 2026",
-          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-11-2026/2403040"
-        },
-        {
-          "name": "Warcraft Tavern – Riverglades Mob Nerfs: WoW Forever Hotfixes for November 11",
-          "url": "https://www.warcrafttavern.com/forever/news/riverglades-mob-nerfs-wow-forever-hotfixes-for-november-11/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "November 11 hotfixes: bigger tailoring bags, Riverglades toned down, Judgement counts as ranged",
-          "text": "Blizzard deployed the next round of hotfixes on November 11. Several tailoring cloth bags were accidentally too small and now have more slots, but need one more bolt of cloth. In the Riverglades, some Twilight enemies deal much less damage, and the Paladin's Judgement now counts as a ranged attack.",
-          "tipp": "Green and Red Woolen Bag are now worth it for alts: they have 10 slots and cost just one extra bolt of wool.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Tailoring: bags with more slots",
-              "kopf": [
-                "Bag",
-                "Materials",
-                "Slots"
-              ],
-              "zeilen": [
-                [
-                  "Red Mageweave Bag",
-                  "5 Bolts of Mageweave (was 4)",
-                  "14"
-                ],
-                [
-                  "Green Silk Pack",
-                  "5 Bolts of Silk Cloth (was 4)",
-                  "12"
-                ],
-                [
-                  "Black Silk Pack",
-                  "6 Bolts of Silk Cloth (was 5)",
-                  "12"
-                ],
-                [
-                  "Green Woolen Bag",
-                  "5 Bolts of Woolen Cloth (was 4)",
-                  "10"
-                ],
-                [
-                  "Red Woolen Bag",
-                  "5 Bolts of Woolen Cloth (was 4)",
-                  "10"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Classes",
-              "punkte": [
-                "Paladin: Judgement now counts as a ranged attack – it uses ranged hit chance and no longer triggers melee item effects.",
-                "Paladin (Retribution): Unsealed Fury no longer creates extra echoes from Windfury Totem attacks.",
-                "Priest: Twilight Focus now also works in Shadowform; Gnomes can use Confounding Flash in Shadowform.",
-                "Hunter: Volley no longer triggers procs and stops when you move.",
-                "Druid (Feral): Rend and Tear now also affects the Pounce bleed.",
-                "Shaman: Flametongue Totem Rank 2 works again."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "World, enemies and more",
-              "punkte": [
-                "Riverglades: Twilight Enforcer's Smash and Executioner Morg deal less damage; Twilight Forgemaster's Mark of Flames now increases damage by 50 instead of 1000.",
-                "Shen'dralar: you can mount up again in the named areas.",
-                "Quests fixed: \"Scarlet Diversions\" (Western Plaguelands), \"The Giant in the Den\" (Arathi Highlands) and \"Freedom for All Creatures\" (Feralas).",
-                "Items: Bloody Claws of Attack now grant +1 Fist Weapons; Earthen Silk Slippers no longer give too much spell damage.",
-                "Customer support's item restoration is temporarily disabled while Blizzard investigates a critical bug."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Correctifs du 11 novembre : sacs de couture plus grands, Riverglades adoucis, Jugement compte comme attaque à distance",
-          "text": "Blizzard a déployé une nouvelle vague de correctifs le 11 novembre. Plusieurs sacs en tissu de couture étaient trop petits par erreur : ils ont maintenant plus d'emplacements, mais demandent un rouleau de tissu de plus. Dans les Riverglades, certains ennemis du Crépuscule infligent bien moins de dégâts, et le Jugement du paladin compte désormais comme une attaque à distance.",
-          "tipp": "Pour les rerolls, les Green et Red Woolen Bag valent maintenant le coup : 10 emplacements pour un seul rouleau de laine en plus.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Couture : sacs avec plus d'emplacements",
-              "kopf": [
-                "Sac",
-                "Composants",
-                "Emplacements"
-              ],
-              "zeilen": [
-                [
-                  "Red Mageweave Bag",
-                  "5 rouleaux de tisse-mage (avant 4)",
-                  "14"
-                ],
-                [
-                  "Green Silk Pack",
-                  "5 rouleaux d'étoffe de soie (avant 4)",
-                  "12"
-                ],
-                [
-                  "Black Silk Pack",
-                  "6 rouleaux d'étoffe de soie (avant 5)",
-                  "12"
-                ],
-                [
-                  "Green Woolen Bag",
-                  "5 rouleaux d'étoffe de laine (avant 4)",
-                  "10"
-                ],
-                [
-                  "Red Woolen Bag",
-                  "5 rouleaux d'étoffe de laine (avant 4)",
-                  "10"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Classes",
-              "punkte": [
-                "Paladin : Jugement compte désormais comme une attaque à distance – il utilise le toucher à distance et ne déclenche plus les effets d'objets de mêlée.",
-                "Paladin (Vindicte) : Unsealed Fury ne crée plus d'échos supplémentaires via les attaques du Totem Furie-des-vents.",
-                "Prêtre : Focalisation crépusculaire fonctionne aussi en Forme d'Ombre ; les gnomes peuvent utiliser Confounding Flash en Forme d'Ombre.",
-                "Chasseur : Salve ne déclenche plus d'effets et s'interrompt quand vous bougez.",
-                "Druide (Combat farouche) : Rend and Tear affecte aussi le saignement de Traquenard.",
-                "Chaman : le Totem Langue de feu rang 2 fonctionne de nouveau."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Monde, ennemis et divers",
-              "punkte": [
-                "Riverglades : le Smash du Twilight Enforcer et Executioner Morg font moins de dégâts ; Mark of Flames du Twilight Forgemaster n'augmente plus les dégâts que de 50 au lieu de 1000.",
-                "Shen'dralar : on peut de nouveau monter sur sa monture dans les zones nommées.",
-                "Quêtes corrigées : « Scarlet Diversions » (Maleterres de l'Ouest), « The Giant in the Den » (Hautes-terres d'Arathi) et « Freedom for All Creatures » (Féralas).",
-                "Objets : Bloody Claws of Attack donnent maintenant +1 en armes de pugilat ; Earthen Silk Slippers ne donnent plus trop de dégâts des sorts.",
-                "La restauration d'objets du support client est temporairement désactivée pendant que Blizzard examine un bug critique."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Hotfixes del 11 de noviembre: bolsas de sastrería más grandes, Riverglades suavizado y Sentencia cuenta como ataque a distancia",
-          "text": "Blizzard aplicó el 11 de noviembre la siguiente tanda de hotfixes. Varias bolsas de tela de sastrería eran demasiado pequeñas por error y ahora tienen más casillas, aunque piden un rollo de tela más. En Riverglades, algunos enemigos Crepusculares hacen mucho menos daño, y la Sentencia del paladín cuenta ahora como ataque a distancia.",
-          "tipp": "Para alters ahora merecen la pena la Green y la Red Woolen Bag: 10 casillas por solo un rollo de lana más.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Sastrería: bolsas con más casillas",
-              "kopf": [
-                "Bolsa",
-                "Materiales",
-                "Casillas"
-              ],
-              "zeilen": [
-                [
-                  "Red Mageweave Bag",
-                  "5 rollos de tejido de mago (antes 4)",
-                  "14"
-                ],
-                [
-                  "Green Silk Pack",
-                  "5 rollos de paño de seda (antes 4)",
-                  "12"
-                ],
-                [
-                  "Black Silk Pack",
-                  "6 rollos de paño de seda (antes 5)",
-                  "12"
-                ],
-                [
-                  "Green Woolen Bag",
-                  "5 rollos de paño de lana (antes 4)",
-                  "10"
-                ],
-                [
-                  "Red Woolen Bag",
-                  "5 rollos de paño de lana (antes 4)",
-                  "10"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Clases",
-              "punkte": [
-                "Paladín: Sentencia cuenta ahora como ataque a distancia; usa la probabilidad de golpe a distancia y ya no activa efectos de objetos cuerpo a cuerpo.",
-                "Paladín (Reprensión): Unsealed Fury ya no genera ecos adicionales con los ataques del Tótem Viento Furioso.",
-                "Sacerdote: Enfoque crepuscular funciona también en Forma de las Sombras; los gnomos pueden usar Confounding Flash en Forma de las Sombras.",
-                "Cazador: Descarga ya no activa procs y se interrumpe al moverte.",
-                "Druida (Combate feral): Rend and Tear afecta ahora también al sangrado de Abalanzarse.",
-                "Chamán: el Tótem Lengua de Fuego rango 2 vuelve a funcionar."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Mundo, enemigos y otros",
-              "punkte": [
-                "Riverglades: el Smash del Twilight Enforcer y Executioner Morg hacen menos daño; Mark of Flames del Twilight Forgemaster aumenta el daño solo en 50 en lugar de 1000.",
-                "Shen'dralar: vuelves a poder montar en las zonas con nombre.",
-                "Misiones arregladas: «Scarlet Diversions» (Tierras de la Peste del Oeste), «The Giant in the Den» (Tierras Altas de Arathi) y «Freedom for All Creatures» (Feralas).",
-                "Objetos: Bloody Claws of Attack dan ahora +1 a armas de puño; Earthen Silk Slippers ya no dan demasiado daño con hechizos.",
-                "La restauración de objetos del soporte al cliente está desactivada temporalmente mientras Blizzard investiga un error crítico."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Хотфиксы от 11 ноября: сумки портных больше, Riverglades ослаблены, Правосудие считается дальней атакой",
-          "text": "11 ноября Blizzard установила очередную порцию хотфиксов. Несколько тканевых сумок из портняжного дела по ошибке были слишком маленькими – теперь в них больше ячеек, но нужен на один рулон ткани больше. В Riverglades некоторые противники из Сумеречного Молота наносят заметно меньше урона, а Правосудие паладина теперь считается дальней атакой.",
-          "tipp": "Для твинков теперь выгодны Green и Red Woolen Bag: 10 ячеек всего за один лишний рулон шерсти.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Портняжное дело: сумки с большим числом ячеек",
-              "kopf": [
-                "Сумка",
-                "Материалы",
-                "Ячейки"
-              ],
-              "zeilen": [
-                [
-                  "Red Mageweave Bag",
-                  "5 рулонов магической ткани (было 4)",
-                  "14"
-                ],
-                [
-                  "Green Silk Pack",
-                  "5 рулонов шёлка (было 4)",
-                  "12"
-                ],
-                [
-                  "Black Silk Pack",
-                  "6 рулонов шёлка (было 5)",
-                  "12"
-                ],
-                [
-                  "Green Woolen Bag",
-                  "5 рулонов шерсти (было 4)",
-                  "10"
-                ],
-                [
-                  "Red Woolen Bag",
-                  "5 рулонов шерсти (было 4)",
-                  "10"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Классы",
-              "punkte": [
-                "Паладин: Правосудие теперь считается дальней атакой – использует шанс попадания дальнего боя и больше не срабатывает на эффекты предметов ближнего боя.",
-                "Паладин (Воздаяние): Unsealed Fury больше не создаёт лишних «эхо» от атак Тотема неистовства ветра.",
-                "Жрец: Сумеречное сосредоточение теперь работает и в Облике Тьмы; гномы могут использовать Confounding Flash в Облике Тьмы.",
-                "Охотник: Град стрел больше не вызывает срабатывания эффектов и прерывается при движении.",
-                "Друид (Сила зверя): Rend and Tear теперь действует и на кровотечение от Наскока.",
-                "Шаман: Тотем языка пламени 2-го ранга снова работает."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Мир, противники и прочее",
-              "punkte": [
-                "Riverglades: Smash у Twilight Enforcer и Executioner Morg наносят меньше урона; Mark of Flames у Twilight Forgemaster увеличивает урон лишь на 50 вместо 1000.",
-                "Shen'dralar: в названных областях снова можно садиться на средство передвижения.",
-                "Исправлены задания «Scarlet Diversions» (Западные Чумные земли), «The Giant in the Den» (Нагорье Арати) и «Freedom for All Creatures» (Фералас).",
-                "Предметы: Bloody Claws of Attack теперь дают +1 к кистевому оружию; Earthen Silk Slippers больше не дают лишнего урона от заклинаний.",
-                "Восстановление предметов через поддержку временно отключено – Blizzard изучает критическую ошибку."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-12-auktionshaus-gebuehr-verschoben",
-      "datum": "2026-11-12",
-      "kat": "System",
-      "titel": "Auktionshaus-Gebühr: 1 Kupfer kommt erst mit der Wartung am 17. November",
-      "text": "Die Senkung der Mindestgebühr im Auktionshaus von 1 Silber auf 1 Kupfer stand schon in den Hotfixes vom 10. November. Laut Community-Manager Kaivax im Blizzard-Forum hat Blizzard die Auktionshaus-Änderungen aber vorübergehend wieder entfernt. Sie sollen mit der wöchentlichen Wartung am 17. November live gehen.",
-      "tipp": "Billigen Kleinkram bis zur Wartung am 17. November lieber beim Händler verkaufen, statt ihn ins Auktionshaus zu stellen.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "Blizzard-Forum – Kaivax zu den Auktionshaus-Änderungen (12. November 2026)",
-          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-11-2026/2403040/7"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Auction house deposit: 1 copper only arrives with the November 17 maintenance",
-          "text": "Lowering the minimum auction house deposit from 1 silver to 1 copper was already part of the November 10 hotfixes. According to community manager Kaivax on the Blizzard forums, however, Blizzard has temporarily removed the auction house changes again. They are set to go live with the weekly maintenance on November 17.",
-          "tipp": "Until the November 17 maintenance, better sell cheap junk to a vendor instead of listing it on the auction house.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Dépôt à l'hôtel des ventes : le 1 cuivre n'arrive qu'avec la maintenance du 17 novembre",
-          "text": "La baisse du dépôt minimum à l'hôtel des ventes de 1 argent à 1 cuivre figurait déjà dans les correctifs du 10 novembre. Selon le community manager Kaivax sur les forums Blizzard, Blizzard a toutefois retiré temporairement ces changements. Ils doivent arriver avec la maintenance hebdomadaire du 17 novembre.",
-          "tipp": "D'ici la maintenance du 17 novembre, vendez plutôt vos petites babioles au marchand au lieu de les mettre à l'hôtel des ventes.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Depósito de la casa de subastas: el 1 de cobre llega con el mantenimiento del 17 de noviembre",
-          "text": "La rebaja del depósito mínimo de la casa de subastas de 1 de plata a 1 de cobre ya figuraba en los hotfixes del 10 de noviembre. Sin embargo, según el community manager Kaivax en los foros de Blizzard, Blizzard ha retirado temporalmente los cambios de la casa de subastas. Se activarán con el mantenimiento semanal del 17 de noviembre.",
-          "tipp": "Hasta el mantenimiento del 17 de noviembre, mejor vende la morralla barata al vendedor en vez de subastarla.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Залог на аукционе: 1 медяк появится только с обслуживанием 17 ноября",
-          "text": "Снижение минимального залога на аукционе с 1 серебряной до 1 медной монеты уже было в хотфиксах от 10 ноября. Однако, по словам комьюнити-менеджера Kaivax на форуме Blizzard, изменения аукциона временно убраны. Они должны заработать с еженедельным обслуживанием 17 ноября.",
-          "tipp": "До обслуживания 17 ноября дешёвую мелочь лучше продавать торговцу, а не выставлять на аукцион.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-11-hotfixes-10-november-klassen",
-      "datum": "2026-11-11",
-      "kat": "Klassen",
-      "titel": "Hotfixes vom 10. November: Klassen-Tuning ist live – Verstärkung abgeschwächt, Gebrechen umgebaut",
-      "text": "Blizzard hat am 10. November die angekündigten Klassenanpassungen eingespielt. Verstärkungs-Schamanen verlieren Schaden über Sturmschlag und Intelligenz, Gebrechen-Hexenmeister profitieren beim Kanalisieren von Peinigung* jetzt von ihren DoTs, und alle Hexenmeister-Dämonen haben rund 15 % mehr Leben. Jäger-Begleiter hatten wegen eines Fehlers 150 % ihres normalen Lebens – jetzt sind es 115 %.",
-      "tipp": "Spielst du Verstärkung, setz jetzt erst recht auf Stärke und Angriffskraft statt Intelligenz – Geistige Gewandtheit* wandelt nur noch 33/66/100 % um.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Die wichtigsten Klassenänderungen",
-          "kopf": [
-            "Klasse",
-            "Änderung"
-          ],
-          "zeilen": [
-            [
-              "Schamane (Verstärkung)",
-              "Sturmschlag macht nur noch 100 % Waffenschaden (vorher 150 %), Abklingzeit 8 statt 6 Sek."
-            ],
-            [
-              "Schamane (Verstärkung)",
-              "Geistige Gewandtheit* wandelt nur noch 33/66/100 % der Intelligenz in Angriffskraft um (vorher 50/100/150 %)."
-            ],
-            [
-              "Schamane",
-              "Jede Aufladung der Waffe des Mahlstroms senkt Zauberzeit und Manakosten auf allen Rängen um 20 %. Waffenverzauberungen und Waffen-Totems wirken jetzt gleichzeitig."
-            ],
-            [
-              "Hexenmeister (Gebrechen)",
-              "Peinigung* macht 30 % weniger Schaden, lässt beim Kanalisieren aber Verderbnis, Lebensentzug und Omen der Pein doppelt so schnell ticken."
-            ],
-            [
-              "Hexenmeister (Gebrechen)",
-              "Seelenabsaugung* verstärkt Blutsauger, Seelendieb und Peinigung* um 4/8/12 % je aktivem Verderbnis, Lebensentzug und Omen der Pein (höchstens 36 %)."
-            ],
-            [
-              "Hexenmeister",
-              "Wichtel, Leerwandler, Sukkubus und Inkubus haben rund 15 % mehr Grundleben; der Feuerblitz des Wichtels macht auf den ersten 4 Rängen mehr Schaden."
-            ],
-            [
-              "Jäger",
-              "Begleiter haben 115 % statt fälschlich 150 % ihres normalen Lebens. Arkaner Schuss und Falke beschwören kosten 11 % des Grundmanas; der Falke macht etwa 80 % mehr Nahkampfschaden."
-            ],
-            [
-              "Druide (Wiederherstellung)",
-              "Schnelligkeit der Natur macht auch Wildwuchs zum Sofortzauber."
-            ],
-            [
-              "Krieger (Waffen)",
-              "Weitreichende Stöße verliert keine Aufladungen mehr, wenn kein zweites Ziel getroffen wird."
-            ]
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard – WoW: Forever Hotfixes – 10. November 2026",
-          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-10-2026"
-        },
-        {
-          "name": "Wowhead – Warlock and Hunter Class Tuning Now Live in WoW: Forever",
-          "url": "https://www.wowhead.com/forever/news/warlock-and-hunter-class-tuning-now-live-in-wow-forever-383826"
-        },
-        {
-          "name": "MeinMMO – WoW Forever: Hotfixes vom 10. November 2026",
-          "url": "https://mein-mmo.de/wow-forever-hotfixes-10-november-2026-patch-notes/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Classes",
-          "titel": "Hotfixes of November 10: class tuning is live – Enhancement nerfed, Affliction reworked",
-          "text": "On November 10, Blizzard deployed the announced class changes. Enhancement shamans lose damage via Stormstrike and Intellect, Affliction warlocks now benefit from their DoTs while channeling Wrack*, and all warlock demons have about 15% more health. Due to a bug, hunter pets had 150% of their normal health – now it is 115%.",
-          "tipp": "If you play Enhancement, go for Strength and Attack Power instead of Intellect even more now – Mental Dexterity* only converts 33/66/100%.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "The most important class changes",
-              "kopf": [
-                "Class",
-                "Change"
-              ],
-              "zeilen": [
-                [
-                  "Shaman (Enhancement)",
-                  "Stormstrike now deals only 100% weapon damage (was 150%), cooldown 8 instead of 6 sec."
-                ],
-                [
-                  "Shaman (Enhancement)",
-                  "Mental Dexterity* now converts only 33/66/100% of Intellect into Attack Power (was 50/100/150%)."
-                ],
-                [
-                  "Shaman",
-                  "Each Maelstrom Weapon charge reduces cast time and mana cost by 20% at all ranks. Weapon imbues and weapon totems now work at the same time."
-                ],
-                [
-                  "Warlock (Affliction)",
-                  "Wrack* deals 30% less damage, but while channeling it makes Corruption, Siphon Life and Bane of Agony tick twice as fast."
-                ],
-                [
-                  "Warlock (Affliction)",
-                  "Soul Siphon* increases Drain Life, Drain Soul and Wrack* by 4/8/12% per active Corruption, Siphon Life and Bane of Agony (up to 36%)."
-                ],
-                [
-                  "Warlock",
-                  "Imp, Voidwalker, Succubus and Incubus have about 15% more base health; the Imp's Firebolt deals more damage at its first 4 ranks."
-                ],
-                [
-                  "Hunter",
-                  "Pets have 115% instead of an erroneous 150% of their normal health. Arcane Shot and Summon Hawk cost 11% of base mana; the hawk deals about 80% more melee damage."
-                ],
-                [
-                  "Druid (Restoration)",
-                  "Nature's Swiftness now also makes Wild Growth instant."
-                ],
-                [
-                  "Warrior (Arms)",
-                  "Sweeping Strikes no longer loses charges when no second target is hit."
-                ]
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Classes",
-          "titel": "Correctifs du 10 novembre : l'équilibrage des classes est en ligne – Amélioration affaibli, Affliction remanié",
-          "text": "Le 10 novembre, Blizzard a déployé les ajustements de classes annoncés. Les chamans Amélioration perdent des dégâts via Frappe-tempête et l'Intelligence, les démonistes Affliction profitent désormais de leurs DoT en canalisant Supplice*, et tous les démons du démoniste ont environ 15 % de vie en plus. À cause d'un bug, les familiers de chasseur avaient 150 % de leur vie normale – c'est désormais 115 %.",
-          "tipp": "Si vous jouez Amélioration, misez encore plus sur la Force et la puissance d'attaque plutôt que sur l'Intelligence – Dextérité mentale* ne convertit plus que 33/66/100 %.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Les principaux changements de classes",
-              "kopf": [
-                "Classe",
-                "Changement"
-              ],
-              "zeilen": [
-                [
-                  "Chaman (Amélioration)",
-                  "Frappe-tempête n'inflige plus que 100 % des dégâts de l'arme (contre 150 %), recharge de 8 s au lieu de 6 s."
-                ],
-                [
-                  "Chaman (Amélioration)",
-                  "Dextérité mentale* ne convertit plus que 33/66/100 % de l'Intelligence en puissance d'attaque (contre 50/100/150 %)."
-                ],
-                [
-                  "Chaman",
-                  "Chaque charge d'Arme du Maelström réduit de 20 % le temps d'incantation et le coût en mana à tous les rangs. Les enchantements d'arme et les totems d'arme fonctionnent désormais en même temps."
-                ],
-                [
-                  "Démoniste (Affliction)",
-                  "Supplice* inflige 30 % de dégâts en moins, mais pendant la canalisation Corruption, Siphon de vie et Fléau d'agonie font effet deux fois plus vite."
-                ],
-                [
-                  "Démoniste (Affliction)",
-                  "Siphon d'âme* renforce Drain de vie, Drain d'âme et Supplice* de 4/8/12 % par Corruption, Siphon de vie et Fléau d'agonie actif (36 % maximum)."
-                ],
-                [
-                  "Démoniste",
-                  "Diablotin, Marcheur du Vide, Succube et Incube ont environ 15 % de vie de base en plus ; l'Éclair de feu du Diablotin inflige plus de dégâts sur ses 4 premiers rangs."
-                ],
-                [
-                  "Chasseur",
-                  "Les familiers ont 115 % au lieu de 150 % (bug) de leur vie normale. Tir des arcanes et Invocation d'un faucon coûtent 11 % du mana de base ; le faucon inflige environ 80 % de dégâts de mêlée en plus."
-                ],
-                [
-                  "Druide (Restauration)",
-                  "Rapidité de la nature rend aussi Croissance sauvage instantanée."
-                ],
-                [
-                  "Guerrier (Armes)",
-                  "Attaques circulaires ne perd plus de charges si aucune seconde cible n'est touchée."
-                ]
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Clases",
-          "titel": "Correcciones del 10 de noviembre: el ajuste de clases ya está activo – Mejora debilitado, Aflicción rediseñado",
-          "text": "El 10 de noviembre, Blizzard aplicó los ajustes de clase anunciados. Los chamanes Mejora pierden daño con Golpe de tormenta y el Intelecto, los brujos Aflicción ahora se benefician de sus DoT al canalizar Tormento*, y todos los demonios del brujo tienen alrededor de un 15 % más de salud. Por un error, las mascotas de cazador tenían el 150 % de su salud normal; ahora es el 115 %.",
-          "tipp": "Si juegas Mejora, apuesta aún más por Fuerza y poder de ataque en vez de Intelecto: Destreza mental* ya solo convierte un 33/66/100 %.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Los cambios de clase más importantes",
-              "kopf": [
-                "Clase",
-                "Cambio"
-              ],
-              "zeilen": [
-                [
-                  "Chamán (Mejora)",
-                  "Golpe de tormenta ahora solo inflige el 100 % del daño del arma (antes 150 %), reutilización de 8 s en vez de 6 s."
-                ],
-                [
-                  "Chamán (Mejora)",
-                  "Destreza mental* ahora solo convierte el 33/66/100 % del Intelecto en poder de ataque (antes 50/100/150 %)."
-                ],
-                [
-                  "Chamán",
-                  "Cada carga de Arma vorágine reduce un 20 % el tiempo de lanzamiento y el coste de maná en todos los rangos. Las imbuiciones de arma y los tótems de arma ahora funcionan a la vez."
-                ],
-                [
-                  "Brujo (Aflicción)",
-                  "Tormento* inflige un 30 % menos de daño, pero al canalizarlo Corrupción, Succionar vida y Perdición de agonía hacen efecto el doble de rápido."
-                ],
-                [
-                  "Brujo (Aflicción)",
-                  "Succionar alma* potencia Drenar vida, Drenar alma y Tormento* un 4/8/12 % por cada Corrupción, Succionar vida y Perdición de agonía activos (máximo 36 %)."
-                ],
-                [
-                  "Brujo",
-                  "Diablillo, Abisario, Súcubo e Íncubo tienen alrededor de un 15 % más de salud base; la Descarga de fuego del Diablillo inflige más daño en sus 4 primeros rangos."
-                ],
-                [
-                  "Cazador",
-                  "Las mascotas tienen el 115 % de su salud normal en vez del 150 % por error. Disparo Arcano e Invocar halcón cuestan el 11 % del maná base; el halcón inflige alrededor de un 80 % más de daño cuerpo a cuerpo."
-                ],
-                [
-                  "Druida (Restauración)",
-                  "Presteza de la naturaleza también hace instantáneo Crecimiento salvaje."
-                ],
-                [
-                  "Guerrero (Armas)",
-                  "Golpes de barrido ya no pierde cargas si no golpea a un segundo objetivo."
-                ]
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Классы",
-          "titel": "Хотфиксы от 10 ноября: балансировка классов вышла – Совершенствование ослаблено, Колдовство переработано",
-          "text": "10 ноября Blizzard внесла анонсированные изменения классов. Шаманы «Совершенствования» теряют урон через Удар бури и интеллект, чернокнижники «Колдовства» теперь получают выгоду от своих DoT при поддержке Истязания*, а у всех демонов чернокнижника примерно на 15 % больше здоровья. Из-за ошибки у питомцев охотника было 150 % обычного здоровья – теперь 115 %.",
-          "tipp": "Если играете за Совершенствование, тем более делайте ставку на силу и силу атаки вместо интеллекта – Ловкость ума* теперь конвертирует лишь 33/66/100 %.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Главные изменения классов",
-              "kopf": [
-                "Класс",
-                "Изменение"
-              ],
-              "zeilen": [
-                [
-                  "Шаман (Совершенствование)",
-                  "Удар бури наносит лишь 100 % урона оружием (было 150 %), восстановление 8 сек. вместо 6."
-                ],
-                [
-                  "Шаман (Совершенствование)",
-                  "Ловкость ума* конвертирует лишь 33/66/100 % интеллекта в силу атаки (было 50/100/150 %)."
-                ],
-                [
-                  "Шаман",
-                  "Каждый заряд Оружия Водоворота на всех рангах сокращает время произнесения и стоимость маны на 20 %. Чары оружия и тотемы оружия теперь действуют одновременно."
-                ],
-                [
-                  "Чернокнижник (Колдовство)",
-                  "Истязание* наносит на 30 % меньше урона, но во время поддержки Порча, Вытягивание жизни и Порча агонии срабатывают вдвое быстрее."
-                ],
-                [
-                  "Чернокнижник (Колдовство)",
-                  "Вытягивание души* усиливает Похищение жизни, Похищение души и Истязание* на 4/8/12 % за каждую активную Порчу, Вытягивание жизни и Порчу агонии (не более 36 %)."
-                ],
-                [
-                  "Чернокнижник",
-                  "У беса, демона Бездны, суккуба и инкуба примерно на 15 % больше базового здоровья; Огненная стрела беса на первых 4 рангах наносит больше урона."
-                ],
-                [
-                  "Охотник",
-                  "У питомцев 115 % обычного здоровья вместо ошибочных 150 %. Чародейский выстрел и Призыв ястреба стоят 11 % базовой маны; ястреб наносит примерно на 80 % больше урона в ближнем бою."
-                ],
-                [
-                  "Друид (Исцеление)",
-                  "Природная стремительность теперь делает мгновенным и Буйный рост."
-                ],
-                [
-                  "Воин (Оружие)",
-                  "Размашистые удары больше не теряют заряды, если вторая цель не задета."
-                ]
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-11-quest-gold-auktionshaus-berufe",
-      "datum": "2026-11-11",
-      "kat": "System",
-      "titel": "Quests ab Stufe 48 geben jetzt Gold – Auktionshaus-Gebühr sinkt auf 1 Kupfer",
-      "text": "Mit den Hotfixes vom 10. November geben die meisten Quests ab Stufe 48 zusätzlich Gold. Blizzard stellt in den Notizen klar, dass Quests auf Stufe 60 in WoW Forever nicht in Gold umgewandelt werden. Außerdem kostet ein Angebot im Auktionshaus wie angekündigt nur noch mindestens 1 Kupfer statt 1 Silber, und mehrere Berufe wurden verbessert.",
-      "tipp": "Billigen Kram kannst du jetzt wieder ohne Risiko ins Auktionshaus stellen – und Quests ab Stufe 48 lohnen sich auch fürs Goldsäckel.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Gold und Auktionshaus",
-          "punkte": [
-            "Die meisten Quests ab Stufe 48 geben jetzt zusätzlich Gold.",
-            "Auf Stufe 60 gibt es weiterhin kein Gold statt Erfahrung – laut Blizzard so gewollt.",
-            "Mindestgebühr im Auktionshaus: 1 Kupfer statt 1 Silber.",
-            "Behoben: Ungelesene Post wirkte bei allen so, als käme sie vom Auktionshaus Sturmwind; manche Post kam schon nach etwa 2 statt nach 60 Minuten an."
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Berufe",
-          "punkte": [
-            "Schmiedekunst: Der Grobe Schleifstein gibt jetzt bis Fertigkeit 90 Punkte (vorher 75).",
-            "Kochkunst: Das Journeyman Campfire Kit lässt sich schon ab Kochkunst 90 aufstellen (vorher 140).",
-            "Ingenieurskunst: Eisengranaten kosten beim Händler 1 Silber 25 Kupfer statt 5 Silber; Swiftstrike Shot und Swiftfeather Arrow sind nicht mehr beim Aufheben gebunden.",
-            "Verzauberkunst: Die Stiefel- und Armschienen-Verzauberungen „Geringe Willenskraft“ geben jetzt wirklich Willenskraft.",
-            "Angeln: Angelgestelle geben wieder zuverlässig Köder; andere „Keine Beute“-Fehler untersucht Blizzard noch."
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Sonstiges",
-          "punkte": [
-            "Alle Volks-Reittiere vom Händler sind jetzt beim Aufheben gebunden.",
-            "Nach dem Tod landest du nicht mehr auf dem falschen Friedhof.",
-            "Die Bewohner von Pyrewood erscheinen wie geplant in der Morgen- und Abenddämmerung.",
-            "Mehr Gegner bzw. Questgegenstände für „Poison Tips“ (Flussauen*) und „Worgen in the Woods“ (Dämmerwald)."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard – WoW: Forever Hotfixes – 10. November 2026",
-          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-10-2026"
-        },
-        {
-          "name": "MeinMMO – WoW Forever: Hotfixes vom 10. November 2026",
-          "url": "https://mein-mmo.de/wow-forever-hotfixes-10-november-2026-patch-notes/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Quests from level 48 now give gold – auction house deposit drops to 1 copper",
-          "text": "With the November 10 hotfixes, most quests from level 48 on additionally reward gold. Blizzard clarifies in the notes that level 60 quests are not converted into gold in WoW Forever. In addition, as announced, an auction house listing now costs at least 1 copper instead of 1 silver, and several professions were improved.",
-          "tipp": "You can list cheap stuff on the auction house again without risk – and quests from level 48 on now fill your purse as well.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Gold and auction house",
-              "punkte": [
-                "Most quests from level 48 on now additionally reward gold.",
-                "At level 60 there is still no gold instead of experience – intended, according to Blizzard.",
-                "Minimum auction house deposit: 1 copper instead of 1 silver.",
-                "Fixed: unread mail looked to everyone as if it came from the Stormwind Auction House; some mail arrived after about 2 instead of 60 minutes."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Professions",
-              "punkte": [
-                "Blacksmithing: Coarse Grinding Stone now gives skill-ups up to 90 (was 75).",
-                "Cooking: the Journeyman Campfire Kit can be placed from Cooking 90 (was 140).",
-                "Engineering: Iron Grenades cost 1 silver 25 copper at the vendor instead of 5 silver; Swiftstrike Shot and Swiftfeather Arrow are no longer Bind on Pickup.",
-                "Enchanting: the Lesser Spirit boot and bracer enchants now really grant Spirit.",
-                "Fishing: Fishing Racks reliably give lures again; Blizzard is still investigating other \"There is no loot\" bugs."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Other",
-              "punkte": [
-                "All racial mounts from vendors are now Bind on Pickup.",
-                "You no longer end up at the wrong graveyard after dying.",
-                "The residents of Pyrewood appear at dawn and dusk as intended.",
-                "More enemies or quest items for \"Poison Tips\" (Riverglades*) and \"Worgen in the Woods\" (Duskwood)."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Les quêtes à partir du niveau 48 donnent de l'or – le dépôt à l'hôtel des ventes passe à 1 cuivre",
-          "text": "Avec les correctifs du 10 novembre, la plupart des quêtes à partir du niveau 48 rapportent aussi de l'or. Blizzard précise dans les notes que les quêtes de niveau 60 ne sont pas converties en or dans WoW Forever. De plus, comme annoncé, une mise en vente à l'hôtel des ventes coûte désormais au minimum 1 pièce de cuivre au lieu de 1 pièce d'argent, et plusieurs métiers ont été améliorés.",
-          "tipp": "Vous pouvez de nouveau mettre en vente des objets bon marché sans risque – et les quêtes à partir du niveau 48 remplissent aussi votre bourse.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Or et hôtel des ventes",
-              "punkte": [
-                "La plupart des quêtes à partir du niveau 48 rapportent désormais aussi de l'or.",
-                "Au niveau 60, toujours pas d'or à la place de l'expérience – voulu, selon Blizzard.",
-                "Dépôt minimum à l'hôtel des ventes : 1 cuivre au lieu de 1 argent.",
-                "Corrigé : le courrier non lu semblait pour tous venir de l'hôtel des ventes de Hurlevent ; certains courriers arrivaient après environ 2 minutes au lieu de 60."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Métiers",
-              "punkte": [
-                "Forge : la Pierre à aiguiser grossière fait progresser jusqu'à 90 (contre 75).",
-                "Cuisine : le Journeyman Campfire Kit peut être posé dès Cuisine 90 (contre 140).",
-                "Ingénierie : les Grenades en fer coûtent 1 argent 25 cuivre chez le marchand au lieu de 5 argent ; Swiftstrike Shot et Swiftfeather Arrow ne sont plus liés quand ramassés.",
-                "Enchantement : les enchantements de bottes et de brassards « Esprit inférieur » donnent désormais vraiment de l'Esprit.",
-                "Pêche : les Râteliers de pêche donnent de nouveau des appâts de façon fiable ; Blizzard enquête encore sur d'autres bugs « Il n'y a pas de butin »."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Divers",
-              "punkte": [
-                "Toutes les montures raciales des marchands sont désormais liées quand ramassées.",
-                "Après la mort, vous n'arrivez plus au mauvais cimetière.",
-                "Les habitants de Pyrewood apparaissent à l'aube et au crépuscule comme prévu.",
-                "Plus d'ennemis ou d'objets de quête pour « Poison Tips » (Riverglades*) et « Worgen in the Woods » (Bois de la Pénombre)."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Las misiones desde el nivel 48 dan oro – el depósito de la casa de subastas baja a 1 de cobre",
-          "text": "Con las correcciones del 10 de noviembre, la mayoría de las misiones a partir del nivel 48 dan además oro. Blizzard aclara en las notas que en WoW Forever las misiones de nivel 60 no se convierten en oro. Además, como se anunció, publicar en la casa de subastas cuesta ahora como mínimo 1 de cobre en vez de 1 de plata, y se mejoraron varias profesiones.",
-          "tipp": "Ya puedes volver a poner cosas baratas en la casa de subastas sin riesgo, y las misiones desde el nivel 48 también llenan tu bolsa.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Oro y casa de subastas",
-              "punkte": [
-                "La mayoría de las misiones a partir del nivel 48 dan ahora además oro.",
-                "A nivel 60 sigue sin haber oro en lugar de experiencia; según Blizzard, es intencionado.",
-                "Depósito mínimo en la casa de subastas: 1 de cobre en vez de 1 de plata.",
-                "Corregido: el correo sin leer parecía para todos venir de la casa de subastas de Ventormenta; algunos correos llegaban tras unos 2 minutos en vez de 60."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Profesiones",
-              "punkte": [
-                "Herrería: la Piedra de afilar gruesa da ahora puntos de habilidad hasta 90 (antes 75).",
-                "Cocina: el Journeyman Campfire Kit se puede colocar desde Cocina 90 (antes 140).",
-                "Ingeniería: las Granadas de hierro cuestan 1 de plata 25 de cobre en el vendedor en vez de 5 de plata; Swiftstrike Shot y Swiftfeather Arrow ya no se ligan al recogerlos.",
-                "Encantamiento: los encantamientos de botas y brazales «Espíritu inferior» ahora dan Espíritu de verdad.",
-                "Pesca: los Soportes de pesca vuelven a dar cebos de forma fiable; Blizzard aún investiga otros errores de «No hay botín»."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Otros",
-              "punkte": [
-                "Todas las monturas raciales de los vendedores se ligan ahora al recogerlas.",
-                "Al morir ya no acabas en el cementerio equivocado.",
-                "Los habitantes de Pyrewood aparecen al amanecer y al anochecer como estaba previsto.",
-                "Más enemigos u objetos de misión para «Poison Tips» (Riverglades*) y «Worgen in the Woods» (Bosque del Ocaso)."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Задания с 48 уровня теперь дают золото – залог на аукционе снижен до 1 медяка",
-          "text": "С хотфиксами от 10 ноября большинство заданий с 48 уровня дополнительно дают золото. Blizzard уточняет в заметках, что задания на 60 уровне в WoW Forever не конвертируются в золото. Кроме того, как и было объявлено, выставление лота на аукцион теперь стоит минимум 1 медяк вместо 1 серебряной, а несколько профессий улучшены.",
-          "tipp": "Дешёвые вещи снова можно без риска выставлять на аукцион – а задания с 48 уровня теперь пополняют и кошелёк.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Золото и аукцион",
-              "punkte": [
-                "Большинство заданий с 48 уровня теперь дополнительно дают золото.",
-                "На 60 уровне золота вместо опыта по-прежнему нет – по словам Blizzard, так задумано.",
-                "Минимальный залог на аукционе: 1 медяк вместо 1 серебряной.",
-                "Исправлено: непрочитанная почта у всех выглядела так, будто пришла от аукциона Штормграда; часть писем приходила примерно через 2 минуты вместо 60."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Профессии",
-              "punkte": [
-                "Кузнечное дело: Грубый точильный камень теперь даёт очки навыка до 90 (было 75).",
-                "Кулинария: Journeyman Campfire Kit можно поставить уже с навыком кулинарии 90 (было 140).",
-                "Инженерное дело: Железные гранаты стоят у торговца 1 серебряную 25 медных вместо 5 серебряных; Swiftstrike Shot и Swiftfeather Arrow больше не становятся персональными при поднятии.",
-                "Наложение чар: чары для обуви и наручей «Слабый дух» теперь действительно дают дух.",
-                "Рыбная ловля: рыболовные стойки снова надёжно дают наживку; другие ошибки «Добычи нет» Blizzard ещё изучает."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Прочее",
-              "punkte": [
-                "Все расовые транспортные средства у торговцев теперь становятся персональными при поднятии.",
-                "После смерти вы больше не попадаете на неправильное кладбище.",
-                "Жители Пайрвуда появляются на рассвете и в сумерках, как задумано.",
-                "Больше противников или предметов для заданий «Poison Tips» (Riverglades*) и «Worgen in the Woods» (Сумеречный лес)."
-              ]
-            }
-          ]
         }
       }
     }
