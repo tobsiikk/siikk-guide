@@ -1,12 +1,288 @@
 {
-  "stand": "2026-12-17",
+  "stand": "2026-12-18",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-18-hotfixes-17-dezember-kraeuter",
+      "datum": "2026-12-18",
+      "kat": "Patch",
+      "top": true,
+      "titel": "Hotfixes vom 17. Dezember: Doppelt so viele Kräuter und eine Chance auf Schwarzen Lotus",
+      "text": "Mit den Hotfixes vom 17. Dezember gibt jedes Kräutervorkommen im Schnitt doppelt so viele Kräuter, und hochstufige Kräuter bringen mit 1–3 % Chance zusätzlich einen Schwarzen Lotus. Außerdem stellt Blizzard klar, dass The Wild King im Hyjalgipfel 40 % weniger Leben hat – die zuerst genannten 60 % waren ein Tippfehler. Dazu kommen Fixes für Magier, Hexenmeister, die Raids und das Winterhauchfest.",
+      "tipp": "Mit Kräuterkunde lohnt sich jetzt eine Sammelrunde in den hohen Gebieten – jedes Vorkommen gibt mehr, und mit etwas Glück ist ein Schwarzer Lotus dabei.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Berufe und Beute",
+          "punkte": [
+            "Kräutervorkommen geben im Schnitt 100 % mehr Kräuter – nicht bei seltenen, gebietsgebundenen und Quest-Kräutern.",
+            "Gromsblut, Goldener Sansam, Traumblatt, Bergsilbersalbei, Pestblüte, Eiskappe, Schwarzer Lotus sowie Demonsage und Marefoil geben mit 1–3 % Chance zusätzlich einen Schwarzen Lotus.",
+            "Gegner, die Essen oder Tränke fallen lassen, geben jetzt doppelt so oft Manatränke und etwas seltener Essen.",
+            "Acht Kochrezepte (z. B. Bat Hachee, Savory Turtle Stew, Clam Linguine) sind nicht mehr beim Aufheben gebunden; ihr Preis liegt jetzt bei 5 Silber.",
+            "Formel: Armschiene – Beweglichkeit verzaubern ist nicht mehr beim Aufheben gebunden.",
+            "Das Schnittmuster Pants of Conviction braucht beim Eintausch eines Seal of Armorsmithing jetzt die Quest „Friendly Advice“."
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Raids",
+          "punkte": [
+            "Barrow Deeps: Tote Spieler können am Eingang in Winterquell einen geisterhaften Fallen Warden ansprechen, der ihren Geist zum Eingang am Berg Hyjal bringt.",
+            "Barrow Deeps: Der Fehler bei „Conqueror of the Deeps“ ist behoben. Betroffene bekommen den Erfolg nachträglich, den Legacy Point aber erst beim nächsten vollständigen Durchgang.",
+            "Hyjalgipfel: Elder Minderel startet jetzt, wenn Ala'ro geheilt wird; Council of Thorns und Anara Chillwind setzen sich zurück, wenn ihr ihren Bereich verlasst.",
+            "Hyjalgipfel: Die Änderung an Crushing Brambles bei Nythus wurde zurückgenommen.",
+            "The Wild King: Die Lebensverringerung beträgt 40 %, nicht 60 % – laut Blizzard war das ein Tippfehler."
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Klassen und Sonstiges",
+          "punkte": [
+            "Magier: Arkaner Zorn profitiert jetzt von der Gnom-Volksfähigkeit Heureka! und vom Talent Arkanes Feingefühl; auch Gegenzauber profitiert von Arkanes Feingefühl.",
+            "Hexenmeister: Die Kanalisierung von Feuerregen wird nicht mehr durch Tempo beschleunigt.",
+            "Camping: Rudelführer und Mondkin-Aura stapeln sich nicht mehr mit dem Buff des Campingstuhls.",
+            "Winterhauchfest: Die roten und grünen Wintermützen sind jetzt kosmetisch und für alle Klassen tragbar.",
+            "Darkmoon Card: Heroism bekommt in Städten und Festungen nicht mehr dauerhaft ihren Aktivierungsbonus.",
+            "Der Venomhide Ravasaur braucht kein Raptorreiten mehr und hat jetzt 3 Sek. Zauberzeit."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard News – WoW: Forever Hotfixes, 17. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-17-2026"
+        },
+        {
+          "name": "Blizzard-Forum (Kaivax) – WoW: Forever Hotfixes, 17. Dezember 2026",
+          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Hotfixes of December 17: Twice as many herbs and a chance at Black Lotus",
+          "text": "With the hotfixes of December 17, every herb node yields twice as many herbs on average, and high-level herbs have a 1–3% chance to also yield a Black Lotus. Blizzard also clarified that The Wild King in Hyjal Summit has 40% less health – the 60% stated at first was a typo. On top of that come fixes for Mages, Warlocks, the raids and the Feast of Winter Veil.",
+          "tipp": "If you have Herbalism, a gathering run through the high-level zones is worth it now – every node gives more, and with a bit of luck you'll get a Black Lotus.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Professions and loot",
+              "punkte": [
+                "Herb nodes yield 100% more herbs on average – except scarce, zone-specific and quest herbs.",
+                "Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus as well as Demonsage and Marefoil have a 1–3% chance to also yield a Black Lotus.",
+                "Enemies that drop food or potions now drop mana potions twice as often and food somewhat less often.",
+                "Eight cooking recipes (e.g. Bat Hachee, Savory Turtle Stew, Clam Linguine) are no longer Bind on Pickup; their price is now 5 silver.",
+                "Formula: Enchant Bracer - Agility is no longer Bind on Pickup.",
+                "The Pattern: Pants of Conviction now requires the quest \"Friendly Advice\" when redeeming a Seal of Armorsmithing."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Raids",
+              "punkte": [
+                "Barrow Deeps: Dead players can talk to a ghostly Fallen Warden at the Winterspring entrance, who brings their spirit to the Mount Hyjal entrance.",
+                "Barrow Deeps: The bug with \"Conqueror of the Deeps\" is fixed. Affected players get credit retroactively, but the Legacy Point only with their next full clear.",
+                "Hyjal Summit: Elder Minderel now starts when Ala'ro is healed; Council of Thorns and Anara Chillwind reset when you leave their area.",
+                "Hyjal Summit: The Crushing Brambles change on Nythus was reverted.",
+                "The Wild King: The health reduction is 40%, not 60% – according to Blizzard, that was a typo."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Classes and more",
+              "punkte": [
+                "Mage: Arcane Wrath now benefits from the Gnome racial Eureka! and the talent Arcane Subtlety; Counterspell also benefits from Arcane Subtlety.",
+                "Warlock: Rain of Fire's channel no longer benefits from Haste.",
+                "Camping: Leader of the Pack and Moonkin Aura no longer stack with the Camp Chair buff.",
+                "Feast of Winter Veil: The Red and Green Winter Hats are now cosmetic and can be worn by all classes.",
+                "Darkmoon Card: Heroism no longer has its activation bonus in cities and strongholds at all times.",
+                "The Venomhide Ravasaur no longer requires Raptor Riding and now has a 3-second cast time."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Correctifs du 17 décembre : deux fois plus d'herbes et une chance d'obtenir un Lotus noir",
+          "text": "Avec les correctifs du 17 décembre, chaque point de récolte d'herbes donne en moyenne deux fois plus d'herbes, et les herbes de haut niveau ont 1 à 3 % de chances de donner en plus un Lotus noir. Blizzard précise aussi que The Wild King au Sommet d'Hyjal a 40 % de PV en moins – les 60 % annoncés au départ étaient une coquille. S'y ajoutent des corrections pour les mages, les démonistes, les raids et la fête du Voile d'hiver.",
+          "tipp": "Avec l'Herboristerie, une tournée de récolte dans les zones de haut niveau vaut le coup maintenant – chaque point donne plus, et avec un peu de chance, un Lotus noir tombe.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Métiers et butin",
+              "punkte": [
+                "Les points d'herbes donnent en moyenne 100 % d'herbes en plus – sauf les herbes rares, propres à une zone ou de quête.",
+                "Gromsang, Sansam doré, Feuillerêve, Sauge-argent des montagnes, Fleur de peste, Calot de glace, Lotus noir ainsi que Demonsage et Marefoil ont 1 à 3 % de chances de donner en plus un Lotus noir.",
+                "Les ennemis qui lâchent de la nourriture ou des potions lâchent désormais deux fois plus souvent des potions de mana et un peu moins souvent de la nourriture.",
+                "Huit recettes de cuisine (p. ex. Bat Hachee, Savory Turtle Stew, Clam Linguine) ne sont plus liées quand ramassées ; leur prix est désormais de 5 pièces d'argent.",
+                "Formule : Enchantement de bracelets (Agilité) n'est plus lié quand ramassé.",
+                "Le patron Pants of Conviction nécessite désormais la quête « Friendly Advice » lors de l'échange d'un Seal of Armorsmithing."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Raids",
+              "punkte": [
+                "Barrow Deeps : les joueurs morts peuvent parler à un Fallen Warden spectral à l'entrée du Berceau-de-l'Hiver, qui envoie leur esprit à l'entrée du mont Hyjal.",
+                "Barrow Deeps : le bug de « Conqueror of the Deeps » est corrigé. Les joueurs concernés obtiennent le haut fait rétroactivement, mais le Legacy Point seulement lors du prochain clean complet.",
+                "Sommet d'Hyjal : Elder Minderel démarre désormais quand Ala'ro est soigné ; Council of Thorns et Anara Chillwind se réinitialisent quand vous quittez leur zone.",
+                "Sommet d'Hyjal : la modification de Crushing Brambles sur Nythus a été annulée.",
+                "The Wild King : la réduction des PV est de 40 %, pas de 60 % – selon Blizzard, c'était une coquille."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Classes et divers",
+              "punkte": [
+                "Mage : Courroux des arcanes profite désormais de la capacité raciale gnome Eurêka ! et du talent Subtilité des arcanes ; Contresort profite aussi de Subtilité des arcanes.",
+                "Démoniste : la canalisation de Pluie de feu ne profite plus de la Hâte.",
+                "Camping : Chef de la meute et Aura de sélénien ne se cumulent plus avec le buff de la chaise de camping.",
+                "Voile d'hiver : les bonnets d'hiver rouges et verts sont désormais cosmétiques et portables par toutes les classes.",
+                "Carte de Sombrelune : Héroïsme n'a plus en permanence son bonus d'activation dans les villes et bastions.",
+                "Le Venomhide Ravasaur ne nécessite plus la monte de raptor et a désormais un temps d'incantation de 3 s."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Correcciones del 17 de diciembre: el doble de hierbas y una probabilidad de Loto negro",
+          "text": "Con las correcciones del 17 de diciembre, cada nodo de hierbas da de media el doble de hierbas, y las hierbas de nivel alto tienen un 1–3 % de probabilidad de dar además un Loto negro. Blizzard también aclara que The Wild King en la Cima Hyjal tiene un 40 % menos de salud: el 60 % indicado al principio fue una errata. Además hay arreglos para magos, brujos, las bandas y el Festival de Invierno.",
+          "tipp": "Con Herboristería ahora merece la pena una ronda de recolección por las zonas de nivel alto: cada nodo da más y, con algo de suerte, cae un Loto negro.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Profesiones y botín",
+              "punkte": [
+                "Los nodos de hierbas dan de media un 100 % más de hierbas, salvo las hierbas escasas, propias de una zona o de misión.",
+                "Gromsangre, Sansam dorado, Hojasueño, Salviargenta de montaña, Flor de peste, Setelo, Loto negro y también Demonsage y Marefoil tienen un 1–3 % de probabilidad de dar además un Loto negro.",
+                "Los enemigos que sueltan comida o pociones ahora sueltan pociones de maná el doble de a menudo y comida algo menos.",
+                "Ocho recetas de cocina (p. ej. Bat Hachee, Savory Turtle Stew, Clam Linguine) ya no se ligan al recogerlas; su precio es ahora de 5 de plata.",
+                "Fórmula: Encantar brazal - Agilidad ya no se liga al recogerla.",
+                "El patrón Pants of Conviction ahora requiere la misión «Friendly Advice» al canjear un Seal of Armorsmithing."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Bandas",
+              "punkte": [
+                "Barrow Deeps: los jugadores muertos pueden hablar con un Fallen Warden fantasmal en la entrada de Cuna del Invierno, que lleva su espíritu a la entrada del Monte Hyjal.",
+                "Barrow Deeps: el error de «Conqueror of the Deeps» está corregido. Los afectados reciben el logro con efecto retroactivo, pero el Legacy Point solo en su próxima limpieza completa.",
+                "Cima Hyjal: Elder Minderel empieza ahora al sanar a Ala'ro; Council of Thorns y Anara Chillwind se reinician si salís de su zona.",
+                "Cima Hyjal: se ha revertido el cambio de Crushing Brambles de Nythus.",
+                "The Wild King: la reducción de salud es del 40 %, no del 60 %; según Blizzard, fue una errata."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Clases y otros",
+              "punkte": [
+                "Mago: Cólera Arcana ahora se beneficia de la habilidad racial gnoma ¡Eureka! y del talento Sutileza Arcana; Contrahechizo también se beneficia de Sutileza Arcana.",
+                "Brujo: la canalización de Lluvia de fuego ya no se beneficia de la celeridad.",
+                "Acampada: Líder de la manada y Aura de lechúcico ya no se acumulan con el beneficio de la silla de acampada.",
+                "Festival de Invierno: los gorros de invierno rojos y verdes ahora son cosméticos y los pueden llevar todas las clases.",
+                "Carta de la Luna Negra: Heroísmo ya no tiene siempre su bonificación de activación en ciudades y fortalezas.",
+                "El Venomhide Ravasaur ya no requiere Equitación de raptor y ahora tiene 3 s de tiempo de lanzamiento."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Исправления от 17 декабря: вдвое больше трав и шанс на черный лотос",
+          "text": "С исправлениями от 17 декабря каждое место сбора трав в среднем дает вдвое больше трав, а травы высокого уровня с шансом 1–3% дополнительно дают черный лотос. Кроме того, Blizzard уточнила, что у The Wild King на Вершине Хиджала на 40% меньше здоровья – названные сначала 60% были опечаткой. Также исправлены ошибки у магов, чернокнижников, в рейдах и на Зимнем Покрове.",
+          "tipp": "С травничеством сейчас стоит пробежаться по зонам высокого уровня – каждое место сбора дает больше, а если повезет, выпадет и черный лотос.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Профессии и добыча",
+              "punkte": [
+                "Места сбора трав в среднем дают на 100% больше трав – кроме редких, зональных и квестовых.",
+                "Кровь Грома, золотой сансам, снолист, горный серебряный шалфей, чумоцвет, льдяник, черный лотос, а также Demonsage и Marefoil с шансом 1–3% дополнительно дают черный лотос.",
+                "Противники, с которых падает еда или зелья, теперь вдвое чаще роняют зелья маны и немного реже еду.",
+                "Восемь кулинарных рецептов (например, Bat Hachee, Savory Turtle Stew, Clam Linguine) больше не персональные при поднятии; их цена теперь 5 серебра.",
+                "Формула: Чары для наручей – ловкость больше не персональная при поднятии.",
+                "Выкройка Pants of Conviction теперь требует задание «Friendly Advice» при обмене Seal of Armorsmithing."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Рейды",
+              "punkte": [
+                "Barrow Deeps: погибшие игроки могут поговорить с призрачным Fallen Warden у входа в Зимних Ключах, который переносит их дух ко входу на гору Хиджал.",
+                "Barrow Deeps: ошибка с «Conqueror of the Deeps» исправлена. Пострадавшие получат зачет задним числом, но Legacy Point – только при следующем полном прохождении.",
+                "Вершина Хиджала: Elder Minderel теперь начинается, когда исцеляют Ala'ro; Council of Thorns и Anara Chillwind сбрасываются, если покинуть их область.",
+                "Вершина Хиджала: изменение Crushing Brambles у Nythus отменено.",
+                "The Wild King: здоровье снижено на 40%, а не на 60% – по словам Blizzard, это была опечатка."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Классы и прочее",
+              "punkte": [
+                "Маг: «Чародейский гнев» теперь усиливается расовой способностью гномов «Эврика!» и талантом «Чародейская хитрость»; «Антимагия» тоже получает бонус от «Чародейской хитрости».",
+                "Чернокнижник: поддержание «Огненного ливня» больше не ускоряется скоростью.",
+                "Кемпинг: «Вожак стаи» и «Аура лунного совуха» больше не складываются с баффом походного стула.",
+                "Зимний Покров: красные и зеленые зимние шапки теперь косметические, их могут носить все классы.",
+                "Карта Новолуния: Героизм больше не получает постоянно бонус активации в городах и крепостях.",
+                "Venomhide Ravasaur больше не требует верховой езды на ящерах и теперь призывается 3 сек."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-18-ddos-angriff-16-dezember",
+      "datum": "2026-12-18",
+      "kat": "System",
+      "titel": "DDoS-Angriff am 16. Dezember: Verbindungsabbrüche auch in WoW Forever",
+      "text": "Laut Wowhead hat Blizzard bestätigt, dass am Nachmittag des 16. Dezember sowohl Midnight als auch WoW Forever von einem DDoS-Angriff getroffen wurden – schon am zweiten Tag in Folge. Spieler mussten mit Verzögerungen und Verbindungsabbrüchen rechnen. Nach etwa einer Stunde meldete der Blizzard-Kundendienst das Ende des Angriffs.",
+      "tipp": "Bei plötzlichen Lags oder Abbrüchen lohnt ein Blick auf den Blizzard-Kundendienst (BlizzardCS), bevor ihr im Dungeon den nächsten Pull startet.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Wowhead – Blizzard Under DDoS Attack – December 16th",
+          "url": "https://www.wowhead.com/news/blizzard-under-ddos-attack-december-16th-384266"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "System",
+          "titel": "DDoS attack on December 16: Disconnects in WoW Forever too",
+          "text": "According to Wowhead, Blizzard confirmed that both Midnight and WoW Forever were hit by a DDoS attack on the afternoon of December 16 – already the second day in a row. Players had to expect latency and disconnects. After about an hour, Blizzard customer support announced the attack had ended.",
+          "tipp": "If you suddenly lag or disconnect, check Blizzard customer support (BlizzardCS) before starting the next pull in a dungeon.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Système",
+          "titel": "Attaque DDoS le 16 décembre : déconnexions aussi dans WoW Forever",
+          "text": "Selon Wowhead, Blizzard a confirmé que Midnight et WoW Forever ont été visés par une attaque DDoS l'après-midi du 16 décembre – déjà le deuxième jour de suite. Les joueurs devaient s'attendre à de la latence et à des déconnexions. Après environ une heure, le service client de Blizzard a annoncé la fin de l'attaque.",
+          "tipp": "En cas de lag soudain ou de déconnexion, jetez un œil au service client de Blizzard (BlizzardCS) avant de lancer le prochain pull en donjon.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Sistema",
+          "titel": "Ataque DDoS el 16 de diciembre: desconexiones también en WoW Forever",
+          "text": "Según Wowhead, Blizzard confirmó que tanto Midnight como WoW Forever sufrieron un ataque DDoS la tarde del 16 de diciembre, ya por segundo día consecutivo. Los jugadores debían contar con latencia y desconexiones. Tras aproximadamente una hora, el servicio de atención al cliente de Blizzard anunció el fin del ataque.",
+          "tipp": "Si de repente tenéis lag o desconexiones, echad un vistazo al soporte de Blizzard (BlizzardCS) antes de hacer el siguiente pull en una mazmorra.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "Система",
+          "titel": "DDoS-атака 16 декабря: разрывы соединения и в WoW Forever",
+          "text": "По данным Wowhead, Blizzard подтвердила, что днем 16 декабря DDoS-атаке подверглись и Midnight, и WoW Forever – уже второй день подряд. Игрокам приходилось мириться с задержками и разрывами соединения. Примерно через час служба поддержки Blizzard сообщила об окончании атаки.",
+          "tipp": "При внезапных лагах или вылетах загляните в аккаунт поддержки Blizzard (BlizzardCS), прежде чем начинать следующий пулл в подземелье.",
+          "inhalt": []
+        }
+      }
+    },
     {
       "id": "2026-12-17-hardcore-startet-4-februar",
       "datum": "2026-12-17",
       "kat": "Start",
-      "top": true,
       "titel": "Hardcore kommt am 4. Februar – und ist schon jetzt auf dem Testserver spielbar",
       "text": "Blizzard hat den Start des Hardcore-Regelsatzes für WoW Forever angekündigt: am 4. Februar 2027 um 15 Uhr PST, in Deutschland also in der Nacht zum 5. Februar um 0 Uhr. Wer stirbt, bleibt tot – Wiederbelebung gibt es nicht. Seit dem 16. Dezember lässt sich Hardcore laut den Entwicklernotizen zu Patch 1.60.2 bereits auf dem Testserver (PTR) ausprobieren.",
       "tipp": "Wer Hardcore wagen will, testet vorher auf dem PTR, wie gefährlich die neuen Gebiete und Gegner in Forever sind.",
@@ -11064,162 +11340,6 @@
               ]
             }
           ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-14-lichtband-ring-tausch",
-      "datum": "2026-11-14",
-      "kat": "Patch",
-      "titel": "Blessed Band of Light verliert Trefferwertung – Tausch gegen Channeler's Ring möglich",
-      "text": "Mit den Hotfixes vom 13. November hat Blizzard mehrere Gegenstände korrigiert: Blessed Band of Light hat keine Trefferwertung mehr, und Channeler's Ring gibt jetzt Zaubermacht statt Willenskraft. Laut Blizzard könnt ihr Blessed Band of Light bei Pix Xizzix gegen Channeler's Ring eintauschen – bis zur Raid-Öffnung steht der Tausch ganz oben in seiner Händlerliste.",
-      "tipp": "Überleg vor dem Tausch genau, welchen Ring du brauchst – Blizzard sagt, dass sich der Tausch nicht rückgängig machen lässt.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Weitere Gegenstands-Korrekturen",
-          "punkte": [
-            "Gloves of Holy Might lösen nur noch durch schädliche Zauber und Fähigkeiten aus, die Schaden machen.",
-            "Glimmering Mithril Insignia setzt nicht mehr voraus, dass ihr Kettenrüstung tragen könnt.",
-            "Taran Icebreaker ist jetzt ein Zweihandstreitkolben (vorher Einhand).",
-            "Die Siegelringe der Dunkelspeere geben jetzt so viel Mana alle 5 Sek. wie die Allianz-Gegenstücke.",
-            "Werte von Everstaring Abomination Eye, The Bad Hat und The Souvenir Sea Shell wurden korrigiert."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard – WoW: Forever Hotfixes, 13. November 2026",
-          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-13-2026"
-        },
-        {
-          "name": "Blizzard-Forum – Kaivax: Hotfixes vom 13. November",
-          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-13-2026/2403040/10"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "Blessed Band of Light loses hit rating – can be exchanged for Channeler's Ring",
-          "text": "With the November 13 hotfixes, Blizzard corrected several items: Blessed Band of Light no longer has hit rating, and Channeler's Ring now gives spell power instead of Spirit. According to Blizzard, you can exchange Blessed Band of Light for Channeler's Ring at Pix Xizzix – until raids open, the exchange is the very first item on his vendor list.",
-          "tipp": "Think carefully about which ring you need before swapping – Blizzard says the exchange cannot be undone.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Other item fixes",
-              "punkte": [
-                "Gloves of Holy Might now only trigger from harmful spells and abilities that deal damage.",
-                "Glimmering Mithril Insignia no longer requires the ability to wear mail armor.",
-                "Taran Icebreaker is now a two-handed mace (previously one-handed).",
-                "The Darkspear signet rings now give as much mana per 5 sec. as their Alliance counterparts.",
-                "Stats of Everstaring Abomination Eye, The Bad Hat and The Souvenir Sea Shell have been corrected."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Blessed Band of Light perd son score de toucher – échange possible contre Channeler's Ring",
-          "text": "Avec les correctifs du 13 novembre, Blizzard a corrigé plusieurs objets : Blessed Band of Light n'a plus de score de toucher, et Channeler's Ring donne désormais de la puissance des sorts au lieu de l'Esprit. Selon Blizzard, vous pouvez échanger Blessed Band of Light contre Channeler's Ring auprès de Pix Xizzix – jusqu'à l'ouverture des raids, l'échange est le tout premier article de sa liste.",
-          "tipp": "Réfléchis bien à l'anneau dont tu as besoin avant d'échanger – selon Blizzard, l'échange est irréversible.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Autres corrections d'objets",
-              "punkte": [
-                "Gloves of Holy Might ne se déclenchent plus qu'avec les sorts et techniques offensifs qui infligent des dégâts.",
-                "Glimmering Mithril Insignia ne nécessite plus de pouvoir porter des armures en mailles.",
-                "Taran Icebreaker est désormais une masse à deux mains (auparavant à une main).",
-                "Les chevalières des Sombrelances donnent désormais autant de mana toutes les 5 s que leurs équivalents de l'Alliance.",
-                "Les caractéristiques d'Everstaring Abomination Eye, The Bad Hat et The Souvenir Sea Shell ont été corrigées."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Blessed Band of Light pierde el índice de golpe: se puede cambiar por Channeler's Ring",
-          "text": "Con las correcciones del 13 de noviembre, Blizzard ajustó varios objetos: Blessed Band of Light ya no tiene índice de golpe y Channeler's Ring ahora da poder con hechizos en vez de espíritu. Según Blizzard, puedes cambiar Blessed Band of Light por Channeler's Ring con Pix Xizzix; hasta que abran las bandas, el cambio es el primer artículo de su lista.",
-          "tipp": "Piensa bien qué anillo necesitas antes de cambiarlo: según Blizzard, el cambio no se puede deshacer.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Otras correcciones de objetos",
-              "punkte": [
-                "Gloves of Holy Might ahora solo se activan con hechizos y habilidades ofensivos que infligen daño.",
-                "Glimmering Mithril Insignia ya no exige poder llevar armadura de mallas.",
-                "Taran Icebreaker ahora es una maza de dos manos (antes de una mano).",
-                "Los sellos de los Lanza Negra ahora dan tanto maná cada 5 s como sus equivalentes de la Alianza.",
-                "Se corrigieron las estadísticas de Everstaring Abomination Eye, The Bad Hat y The Souvenir Sea Shell."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Blessed Band of Light лишилось меткости — его можно обменять на Channeler's Ring",
-          "text": "С хотфиксами от 13 ноября Blizzard исправила несколько предметов: у Blessed Band of Light больше нет рейтинга меткости, а Channeler's Ring теперь даёт силу заклинаний вместо духа. По словам Blizzard, Blessed Band of Light можно обменять на Channeler's Ring у Пикса Ксиззикса — до открытия рейдов этот обмен стоит первым в списке его товаров.",
-          "tipp": "Хорошо подумай, какое кольцо тебе нужно, — по словам Blizzard, обмен нельзя отменить.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Другие исправления предметов",
-              "punkte": [
-                "Gloves of Holy Might теперь срабатывают только от наносящих урон атакующих заклинаний и способностей.",
-                "Для Glimmering Mithril Insignia больше не требуется умение носить кольчужные доспехи.",
-                "Taran Icebreaker теперь двуручная булава (раньше одноручная).",
-                "Перстни Черного Копья теперь дают столько же маны раз в 5 сек., сколько их аналоги у Альянса.",
-                "Исправлены характеристики Everstaring Abomination Eye, The Bad Hat и The Souvenir Sea Shell."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-14-notfall-neustart-13-november",
-      "datum": "2026-11-14",
-      "kat": "Bugs",
-      "titel": "Notfall-Neustart am Freitagabend: Server wegen Absturz-Fehler kurz offline",
-      "text": "Am 13. November kündigte Blizzard gegen 19:37 Uhr im Spiel an, dass alle Server in 30 Minuten neu gestartet werden – Grund war laut Blizzard ein dringender Fehler, der Server abstürzen ließ. Laut MeinMMO sollte die Wartung ab 20 Uhr etwa eine Stunde dauern; ob dabei auch ein Patch kam, hat Blizzard nicht gesagt.",
-      "tipp": "Kündigt Blizzard im Chat einen Neustart an, bring deinen Charakter rechtzeitig in eine Stadt oder ein Gasthaus, damit du nach dem Neustart sicher weiterspielen kannst.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "MeinMMO – WoW Forever: Server Down am 13. November",
-          "url": "https://mein-mmo.de/wow-forever-server-down-13-november-im-live-ticker/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Bugs",
-          "titel": "Emergency restart on Friday evening: servers briefly offline due to a crash bug",
-          "text": "On November 13 at around 19:37 CET, Blizzard announced in-game that all realms would restart in 30 minutes – according to Blizzard, the reason was an urgent bug that was crashing servers. According to MeinMMO, the maintenance starting at 20:00 CET was expected to last about an hour; Blizzard did not say whether a patch came with it.",
-          "tipp": "When Blizzard announces a restart in chat, get your character to a city or inn in time so you can continue safely after the restart.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Bugs",
-          "titel": "Redémarrage d'urgence vendredi soir : serveurs brièvement hors ligne à cause d'un bug de crash",
-          "text": "Le 13 novembre vers 19h37 (heure de Paris), Blizzard a annoncé en jeu que tous les royaumes redémarreraient dans 30 minutes – selon Blizzard, à cause d'un bug urgent qui faisait planter les serveurs. Selon MeinMMO, la maintenance à partir de 20h devait durer environ une heure ; Blizzard n'a pas précisé si un patch l'accompagnait.",
-          "tipp": "Quand Blizzard annonce un redémarrage dans le chat, ramène ton personnage dans une ville ou une auberge à temps pour reprendre tranquillement après.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Errores",
-          "titel": "Reinicio de emergencia el viernes por la noche: servidores caídos brevemente por un error de cierre",
-          "text": "El 13 de noviembre, hacia las 19:37 (hora peninsular), Blizzard anunció en el juego que todos los reinos se reiniciarían en 30 minutos; según Blizzard, el motivo era un error urgente que hacía caer los servidores. Según MeinMMO, el mantenimiento a partir de las 20:00 duraría alrededor de una hora; Blizzard no dijo si incluía un parche.",
-          "tipp": "Cuando Blizzard anuncie un reinicio en el chat, lleva a tu personaje a una ciudad o posada a tiempo para seguir jugando tranquilo después.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Ошибки",
-          "titel": "Экстренный перезапуск в пятницу вечером: серверы ненадолго отключались из-за ошибки с вылетами",
-          "text": "13 ноября около 19:37 по центральноевропейскому времени Blizzard объявила в игре, что все миры будут перезапущены через 30 минут — по словам Blizzard, из-за срочной ошибки, из-за которой падали серверы. По данным MeinMMO, работы с 20:00 должны были продлиться около часа; был ли при этом патч, Blizzard не сообщила.",
-          "tipp": "Если Blizzard объявляет в чате перезапуск, заранее отведи персонажа в город или таверну, чтобы потом спокойно продолжить игру.",
-          "inhalt": []
         }
       }
     }
