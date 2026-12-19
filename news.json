@@ -1,12 +1,473 @@
 {
-  "stand": "2026-12-18",
+  "stand": "2026-12-19",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-19-hotfixes-18-dezember",
+      "datum": "2026-12-19",
+      "kat": "Patch",
+      "top": true,
+      "titel": "Hotfixes vom 18. Dezember: Lager-Buffs gehen nicht mehr verloren, Eiserner Wille wirkt richtig",
+      "text": "Mit den Hotfixes vom 18. Dezember verschwinden Lager-Buffs nicht mehr, wenn ein ähnlicher Buff dazukommt – sie pausieren nur und wirken danach weiter. Bei Kriegern verkürzt Eiserner Wille jetzt wie vorgesehen Furcht und Betäubung, und Paladine und Hexenmeister, denen noch die Lehrlings-Reitfertigkeit fehlt, bekommen sie kostenlos bei vier NPCs. Dazu kommen Fixes für Dungeons, Barrow Deeps und das Winterhauchfest.",
+      "tipp": "Fehlt eurem Paladin oder Hexenmeister nach dem Reittier für Stufe 40 noch die Reitfertigkeit, lohnt ein kurzer Besuch bei einem der vier NPCs aus der Tabelle.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Lager, Klassen und Sonstiges",
+          "punkte": [
+            "Lager-Buffs werden nicht mehr entfernt, wenn ein ähnlicher Buff wirkt. Sie fallen so lange auf 0 und wirken wieder, sobald der andere Buff endet – z. B. Mana Well neben Segen der Weisheit.",
+            "Krieger: Eiserner Wille verkürzt jetzt korrekt die Dauer von Furcht- und Betäubungseffekten.",
+            "Einige Set-Boni mit Angriffskraft gegen bestimmte Gegnerarten wirken jetzt auch auf die Distanzangriffskraft.",
+            "Winterhauchfest: Die Winter Wonderform in Powderfuse Port funktioniert wieder – ihr könnt euch erneut in Winterhelfer verwandeln."
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Dungeons und Raids",
+          "punkte": [
+            "Blackmaw Hold: Das Questitem für „The Reliquary of Tyr“ können jetzt mehrere Gruppenmitglieder plündern.",
+            "Gadgetzan: Zauber von Spielern verhalten sich dort nicht mehr sprunghaft.",
+            "Maraudon: Shadowshard Fragments fallen jetzt für alle Gruppenmitglieder.",
+            "Barrow Deeps, Sonya Darkhallow: Spieler bleiben im Seat of the Raven nicht mehr im Kampf hängen.",
+            "Barrow Deeps, Sonya Darkhallow: Der Cache of the Wardens ist beim Erscheinen nicht mehr verschlossen und für alle Beteiligten plünderbar."
+          ]
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Kostenlose Lehrlings-Reitfertigkeit",
+          "kopf": [
+            "NPC",
+            "Ort",
+            "Für"
+          ],
+          "zeilen": [
+            [
+              "Danitha Morr",
+              "Bandarion-Feste",
+              "Paladine der Verlassenen"
+            ],
+            [
+              "Lord Grayson Shadowbreaker",
+              "Kathedrale von Sturmwind",
+              "Paladine der Allianz"
+            ],
+            [
+              "Zevrost",
+              "Kluft der Schatten, Orgrimmar",
+              "Hexenmeister der Horde"
+            ],
+            [
+              "Ursula Deline",
+              "Zum Geschlachteten Lamm, Sturmwind",
+              "Hexenmeister der Allianz"
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard – WoW: Forever Hotfixes, 18. Dezember 2026",
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026"
+        },
+        {
+          "name": "Icy Veins – Campfire, Dungeon, Raid Fixes: WoW Forever Hotfixes, December 18th",
+          "url": "https://www.icy-veins.com/wow-forever/news/campfire-dungeon-raid-fixes-wow-forever-hotfixes-december-18th/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Patch",
+          "titel": "Hotfixes of December 18: Camping buffs no longer get lost, Iron Will works properly",
+          "text": "With the hotfixes of December 18, camping buffs no longer disappear when a similar buff is applied – they just pause and resume afterwards. For Warriors, Iron Will now reduces fear and stun durations as intended, and Paladins and Warlocks still missing Apprentice Riding can get it for free from four NPCs. On top of that come fixes for dungeons, Barrow Deeps and the Feast of Winter Veil.",
+          "tipp": "If your Paladin or Warlock is still missing the riding skill after the level 40 mount, a quick visit to one of the four NPCs in the table is worth it.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Camping, classes and misc",
+              "punkte": [
+                "Camping buffs are no longer removed while a similar buff is active. They drop to 0 for that time and resume once the other buff ends – e.g. Mana Well alongside Blessing of Wisdom.",
+                "Warrior: Iron Will now correctly reduces the duration of fear and stun effects.",
+                "Some creature-specific Attack Power set bonuses now also apply to Ranged Attack Power.",
+                "Feast of Winter Veil: The Winter Wonderform in Powderfuse Port works again – you can turn into a winter helper once more."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Dungeons and raids",
+              "punkte": [
+                "Blackmaw Hold: The quest item for \"The Reliquary of Tyr\" can now be looted by multiple party members.",
+                "Gadgetzan: Player spells no longer behave erratically there.",
+                "Maraudon: Shadowshard Fragments now drop for all group members.",
+                "Barrow Deeps, Sonya Darkhallow: Players no longer get stuck in combat inside the Seat of the Raven.",
+                "Barrow Deeps, Sonya Darkhallow: The Cache of the Wardens is no longer locked when it spawns and can be looted by everyone involved."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Free Apprentice Riding",
+              "kopf": [
+                "NPC",
+                "Location",
+                "For"
+              ],
+              "zeilen": [
+                [
+                  "Danitha Morr",
+                  "Bandarion Keep",
+                  "Forsaken Paladins"
+                ],
+                [
+                  "Lord Grayson Shadowbreaker",
+                  "Stormwind Cathedral",
+                  "Alliance Paladins"
+                ],
+                [
+                  "Zevrost",
+                  "Cleft of Shadow, Orgrimmar",
+                  "Horde Warlocks"
+                ],
+                [
+                  "Ursula Deline",
+                  "The Slaughtered Lamb, Stormwind",
+                  "Alliance Warlocks"
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Patch",
+          "titel": "Correctifs du 18 décembre : les bonus de camp ne se perdent plus, Volonté de fer fonctionne enfin",
+          "text": "Avec les correctifs du 18 décembre, les bonus de camp ne disparaissent plus quand un bonus similaire est appliqué – ils sont simplement mis en pause puis reprennent. Pour les guerriers, Volonté de fer réduit désormais comme prévu la durée des peurs et des étourdissements, et les paladins et démonistes à qui il manque encore la monte d'apprenti peuvent l'obtenir gratuitement auprès de quatre PNJ. S'y ajoutent des corrections pour les donjons, Barrow Deeps et la Fête du Voile d'hiver.",
+          "tipp": "S'il manque encore la compétence de monte à votre paladin ou démoniste après la monture du niveau 40, un petit détour par l'un des quatre PNJ du tableau vaut le coup.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Camp, classes et divers",
+              "punkte": [
+                "Les bonus de camp ne sont plus retirés quand un bonus similaire est actif. Ils tombent à 0 pendant ce temps et reprennent dès que l'autre bonus se termine – par ex. Mana Well avec Bénédiction de sagesse.",
+                "Guerrier : Volonté de fer réduit désormais correctement la durée des effets de peur et d'étourdissement.",
+                "Certains bonus d'ensemble de puissance d'attaque contre des types de créatures précis s'appliquent maintenant aussi à la puissance d'attaque à distance.",
+                "Fête du Voile d'hiver : la Winter Wonderform de Powderfuse Port fonctionne de nouveau – vous pouvez à nouveau vous transformer en assistant de l'hiver."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Donjons et raids",
+              "punkte": [
+                "Blackmaw Hold : l'objet de quête de « The Reliquary of Tyr » peut désormais être ramassé par plusieurs membres du groupe.",
+                "Gadgetzan : les sorts des joueurs n'y ont plus de comportement erratique.",
+                "Maraudon : les Shadowshard Fragments tombent maintenant pour tous les membres du groupe.",
+                "Barrow Deeps, Sonya Darkhallow : les joueurs ne restent plus bloqués en combat dans le Seat of the Raven.",
+                "Barrow Deeps, Sonya Darkhallow : le Cache of the Wardens n'est plus verrouillé à son apparition et peut être fouillé par tous les participants."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Monte d'apprenti gratuite",
+              "kopf": [
+                "PNJ",
+                "Lieu",
+                "Pour"
+              ],
+              "zeilen": [
+                [
+                  "Danitha Morr",
+                  "Bastion de Bandarion",
+                  "Paladins réprouvés"
+                ],
+                [
+                  "Lord Grayson Shadowbreaker",
+                  "Cathédrale de Hurlevent",
+                  "Paladins de l'Alliance"
+                ],
+                [
+                  "Zevrost",
+                  "Faille de l'ombre, Orgrimmar",
+                  "Démonistes de la Horde"
+                ],
+                [
+                  "Ursula Deline",
+                  "L'Agneau égorgé, Hurlevent",
+                  "Démonistes de l'Alliance"
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Parche",
+          "titel": "Hotfixes del 18 de diciembre: los beneficios de campamento ya no se pierden y Voluntad de hierro funciona bien",
+          "text": "Con los hotfixes del 18 de diciembre, los beneficios de campamento ya no desaparecen cuando se aplica un beneficio parecido: solo se pausan y vuelven a funcionar después. En los guerreros, Voluntad de hierro ahora reduce el miedo y los aturdimientos como estaba previsto, y los paladines y brujos a los que aún les falta la equitación de aprendiz pueden conseguirla gratis con cuatro PNJ. Además hay arreglos para mazmorras, Barrow Deeps y el Festival del Invierno.",
+          "tipp": "Si a tu paladín o brujo todavía le falta la habilidad de equitación tras la montura de nivel 40, merece la pena pasar por uno de los cuatro PNJ de la tabla.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Campamento, clases y otros",
+              "punkte": [
+                "Los beneficios de campamento ya no se eliminan mientras haya un beneficio parecido activo. Bajan a 0 durante ese tiempo y vuelven cuando termina el otro, p. ej. Mana Well junto a Bendición de sabiduría.",
+                "Guerrero: Voluntad de hierro ahora reduce correctamente la duración de los efectos de miedo y aturdimiento.",
+                "Algunas bonificaciones de conjunto de poder de ataque contra tipos concretos de criaturas ahora también afectan al poder de ataque a distancia.",
+                "Festival del Invierno: la Winter Wonderform de Powderfuse Port vuelve a funcionar y puedes transformarte de nuevo en ayudante invernal."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Mazmorras y bandas",
+              "punkte": [
+                "Blackmaw Hold: el objeto de misión de «The Reliquary of Tyr» ahora pueden saquearlo varios miembros del grupo.",
+                "Gadgetzan: los hechizos de los jugadores ya no se comportan de forma errática allí.",
+                "Maraudon: los Shadowshard Fragments ahora caen para todos los miembros del grupo.",
+                "Barrow Deeps, Sonya Darkhallow: los jugadores ya no se quedan atrapados en combate dentro del Seat of the Raven.",
+                "Barrow Deeps, Sonya Darkhallow: el Cache of the Wardens ya no está cerrado al aparecer y todos los participantes pueden saquearlo."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Equitación de aprendiz gratis",
+              "kopf": [
+                "PNJ",
+                "Lugar",
+                "Para"
+              ],
+              "zeilen": [
+                [
+                  "Danitha Morr",
+                  "Bastión de Bandarion",
+                  "Paladines renegados"
+                ],
+                [
+                  "Lord Grayson Shadowbreaker",
+                  "Catedral de Ventormenta",
+                  "Paladines de la Alianza"
+                ],
+                [
+                  "Zevrost",
+                  "Grieta de las Sombras, Orgrimmar",
+                  "Brujos de la Horda"
+                ],
+                [
+                  "Ursula Deline",
+                  "El Cordero Degollado, Ventormenta",
+                  "Brujos de la Alianza"
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Патч",
+          "titel": "Хотфиксы от 18 декабря: бонусы лагеря больше не пропадают, «Железная воля» работает правильно",
+          "text": "После хотфиксов от 18 декабря бонусы лагеря больше не исчезают, если появляется похожий бафф, – они лишь приостанавливаются и потом снова действуют. У воинов «Железная воля» теперь, как и задумано, сокращает страх и оглушение, а паладины и чернокнижники, у которых всё ещё нет навыка верховой езды (ученик), могут бесплатно получить его у четырёх NPC. Кроме того, исправлены подземелья, Barrow Deeps и Зимний Покров.",
+          "tipp": "Если у вашего паладина или чернокнижника после маунта 40-го уровня всё ещё нет навыка езды, загляните к одному из четырёх NPC из таблицы.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Лагерь, классы и прочее",
+              "punkte": [
+                "Бонусы лагеря больше не снимаются, пока действует похожий бафф. На это время они падают до 0 и возобновляются, когда другой бафф заканчивается, – например, Mana Well вместе с «Благословением мудрости».",
+                "Воин: «Железная воля» теперь правильно сокращает длительность эффектов страха и оглушения.",
+                "Некоторые комплектные бонусы к силе атаки против определённых типов существ теперь действуют и на силу атаки дальнего боя.",
+                "Зимний Покров: Winter Wonderform в Powderfuse Port снова работает – можно опять превратиться в зимнего помощника."
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Подземелья и рейды",
+              "punkte": [
+                "Blackmaw Hold: предмет для задания «The Reliquary of Tyr» теперь могут забрать несколько участников группы.",
+                "Прибамбасск: заклинания игроков там больше не ведут себя странно.",
+                "Мародон: Shadowshard Fragments теперь выпадают для всех участников группы.",
+                "Barrow Deeps, Sonya Darkhallow: игроки больше не застревают в бою в Seat of the Raven.",
+                "Barrow Deeps, Sonya Darkhallow: Cache of the Wardens больше не заперт при появлении, и его могут открыть все участники боя."
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Бесплатный навык верховой езды (ученик)",
+              "kopf": [
+                "NPC",
+                "Место",
+                "Для кого"
+              ],
+              "zeilen": [
+                [
+                  "Данита Морр",
+                  "Крепость Бандариона",
+                  "Паладины Отрекшихся"
+                ],
+                [
+                  "Лорд Грейсон Шэдоубрейкер",
+                  "Собор Штормграда",
+                  "Паладины Альянса"
+                ],
+                [
+                  "Зеврост",
+                  "Расселина Теней, Оргриммар",
+                  "Чернокнижники Орды"
+                ],
+                [
+                  "Урсула Делин",
+                  "«Забитый ягненок», Штормград",
+                  "Чернокнижники Альянса"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-19-brief-forever-team-weniger-aenderungen",
+      "datum": "2026-12-19",
+      "kat": "System",
+      "titel": "Brief vom Forever-Team: Künftig weniger große Änderungen",
+      "text": "In einem Brief im Blizzard-Forum (Kaivax, 19. Dezember) schreibt das WoW-Forever-Team, dass Umfang und Tempo der Änderungen der letzten Wochen nicht zur Regel werden sollen. Die schnellen Korrekturen seien wichtig gewesen, solange die meisten Spieler noch levelten und sich ausrüsteten. Im neuen Jahr will das Team mehr über kommende Inhalte und Systeme erzählen.",
+      "tipp": "Wer wegen der vielen Hotfixes mit Talenten und Ausrüstung abgewartet hat, kann jetzt wieder etwas ruhiger planen.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Blizzard-Forum – A Letter From the WoW Forever Team",
+          "url": "https://eu.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/652370/1"
+        },
+        {
+          "name": "Icy Veins – A Letter From the WoW Forever Team: Fewer Changes Will Be the Norm",
+          "url": "https://www.icy-veins.com/wow-forever/news/a-letter-from-the-wow-forever-team-fewer-changes-will-be-the-norm/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "System",
+          "titel": "Letter from the Forever team: fewer big changes from now on",
+          "text": "In a letter on the Blizzard forums (Kaivax, December 19), the WoW Forever team writes that the scale and pace of changes over the past weeks shouldn't become the norm. The quick fixes were important while most players were still leveling and gearing up. In the new year, the team wants to share more about upcoming content and systems.",
+          "tipp": "If you held off on talents and gear because of all the hotfixes, you can now plan a bit more calmly again.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Système",
+          "titel": "Lettre de l'équipe Forever : moins de gros changements à l'avenir",
+          "text": "Dans une lettre sur les forums Blizzard (Kaivax, 19 décembre), l'équipe de WoW Forever écrit que l'ampleur et le rythme des changements de ces dernières semaines ne doivent pas devenir la norme. Les corrections rapides étaient importantes tant que la plupart des joueurs montaient encore en niveau et s'équipaient. L'équipe veut en dire plus sur le contenu et les systèmes à venir au cours de la nouvelle année.",
+          "tipp": "Si vous avez attendu pour vos talents et votre équipement à cause des nombreux correctifs, vous pouvez désormais planifier un peu plus sereinement.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Sistema",
+          "titel": "Carta del equipo de Forever: a partir de ahora, menos cambios grandes",
+          "text": "En una carta en los foros de Blizzard (Kaivax, 19 de diciembre), el equipo de WoW Forever escribe que la magnitud y el ritmo de los cambios de las últimas semanas no deben ser lo habitual. Las correcciones rápidas eran importantes mientras la mayoría de jugadores aún subía de nivel y se equipaba. En el nuevo año, el equipo quiere contar más sobre el contenido y los sistemas que llegarán.",
+          "tipp": "Si esperaste con tus talentos y tu equipo por tantos hotfixes, ahora puedes planificar con algo más de calma.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "Система",
+          "titel": "Письмо команды Forever: крупных изменений станет меньше",
+          "text": "В письме на форуме Blizzard (Kaivax, 19 декабря) команда WoW Forever пишет, что масштаб и темп изменений последних недель не должны стать нормой. Быстрые исправления были важны, пока большинство игроков ещё качались и одевались. В новом году команда хочет подробнее рассказать о будущем контенте и системах.",
+          "tipp": "Если вы из-за частых хотфиксов откладывали выбор талантов и снаряжения, теперь можно планировать спокойнее.",
+          "inhalt": []
+        }
+      }
+    },
+    {
+      "id": "2026-12-19-barrow-deeps-beute-letzte-bosse",
+      "datum": "2026-12-19",
+      "kat": "Raids",
+      "titel": "Beute der letzten Bosse in Barrow Deeps entdeckt – laut Wowhead",
+      "text": "Laut Wowhead (gesammelt aus Spielerdaten, nicht von Blizzard bestätigt) sind die Gegenstände der letzten Bosse in Barrow Deeps jetzt bekannt. Darunter sind Waffen wie Sonya's Darkened Glaive, Riftbite und Buriza-Do Kyanon sowie Gegenstände wie Inverted Stopwatch und Umbrinoth's Heart. Einige haben ungewöhnliche Effekte, etwa schnelleres Rückwärtslaufen.",
+      "tipp": "Schaut euch die Beuteliste vor dem Raid an, damit in der Gruppe klar ist, wer welches Teil wirklich braucht.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Besondere Effekte (laut Wowhead, nicht von Blizzard bestätigt)",
+          "punkte": [
+            "Eine epische Waffe hat den eigenen Zauber Lydros' Inspection – laut Wowhead steckt dahinter vielleicht ein geheimer Effekt.",
+            "Ein Gegenstand lässt euch fast so schnell rückwärts laufen wie mit einem epischen Reittier.",
+            "Zwei Gegenstände senken die Chance, dass euch Bezauberungen bzw. Wurzeln und Verlangsamungen treffen."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead – All New Items Discovered in WoW: Forever Yesterday - Barrow Deeps Final Bosses",
+          "url": "https://www.wowhead.com/forever/news/all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-bosses-384265"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Loot from the last Barrow Deeps bosses discovered – according to Wowhead",
+          "text": "According to Wowhead (gathered from player data, not confirmed by Blizzard), the items from the last bosses in Barrow Deeps are now known. They include weapons like Sonya's Darkened Glaive, Riftbite and Buriza-Do Kyanon as well as items like Inverted Stopwatch and Umbrinoth's Heart. Some have unusual effects, such as faster backpedaling.",
+          "tipp": "Check the loot list before the raid so your group knows who really needs which piece.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Special effects (according to Wowhead, not confirmed by Blizzard)",
+              "punkte": [
+                "One epic weapon has its own spell, Lydros' Inspection – according to Wowhead it may hide a secret effect.",
+                "One item lets you backpedal almost as fast as on an epic mount.",
+                "Two items reduce the chance of being hit by charm effects or by roots and snares."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Butin des derniers boss de Barrow Deeps découvert – selon Wowhead",
+          "text": "Selon Wowhead (données recueillies auprès des joueurs, non confirmées par Blizzard), les objets des derniers boss de Barrow Deeps sont désormais connus. On y trouve des armes comme Sonya's Darkened Glaive, Riftbite et Buriza-Do Kyanon ainsi que des objets comme Inverted Stopwatch et Umbrinoth's Heart. Certains ont des effets inhabituels, par exemple un recul plus rapide.",
+          "tipp": "Consultez la liste du butin avant le raid pour que le groupe sache qui a vraiment besoin de quelle pièce.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Effets particuliers (selon Wowhead, non confirmés par Blizzard)",
+              "punkte": [
+                "Une arme épique possède son propre sort, Lydros' Inspection – selon Wowhead, il cache peut-être un effet secret.",
+                "Un objet vous permet de reculer presque aussi vite qu'avec une monture épique.",
+                "Deux objets réduisent les chances d'être touché par des effets de charme ou par des immobilisations et ralentissements."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Descubierto el botín de los últimos jefes de Barrow Deeps, según Wowhead",
+          "text": "Según Wowhead (datos recogidos de jugadores, sin confirmar por Blizzard), ya se conocen los objetos de los últimos jefes de Barrow Deeps. Entre ellos hay armas como Sonya's Darkened Glaive, Riftbite y Buriza-Do Kyanon y objetos como Inverted Stopwatch y Umbrinoth's Heart. Algunos tienen efectos poco habituales, como caminar hacia atrás más rápido.",
+          "tipp": "Mirad la lista de botín antes de la banda para que el grupo tenga claro quién necesita de verdad cada pieza.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Efectos especiales (según Wowhead, sin confirmar por Blizzard)",
+              "punkte": [
+                "Un arma épica tiene su propio hechizo, Lydros' Inspection; según Wowhead quizá esconda un efecto secreto.",
+                "Un objeto te permite caminar hacia atrás casi tan rápido como con una montura épica.",
+                "Dos objetos reducen la probabilidad de que te afecten los hechizos de encantamiento o los enraizamientos y ralentizaciones."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Добыча последних боссов Barrow Deeps найдена – по данным Wowhead",
+          "text": "По данным Wowhead (собрано из данных игроков, Blizzard не подтверждала), предметы последних боссов Barrow Deeps теперь известны. Среди них оружие вроде Sonya's Darkened Glaive, Riftbite и Buriza-Do Kyanon, а также предметы вроде Inverted Stopwatch и Umbrinoth's Heart. У некоторых есть необычные эффекты, например более быстрый бег назад.",
+          "tipp": "Изучите список добычи до рейда, чтобы в группе было ясно, кому какой предмет действительно нужен.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Особые эффекты (по данным Wowhead, Blizzard не подтверждала)",
+              "punkte": [
+                "У одного эпического оружия есть собственное заклинание Lydros' Inspection – по мнению Wowhead, за ним может скрываться секретный эффект.",
+                "Один предмет позволяет бегать назад почти так же быстро, как на эпическом маунте.",
+                "Два предмета снижают шанс попасть под эффекты подчинения или под обездвиживание и замедление."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-18-hotfixes-17-dezember-kraeuter",
       "datum": "2026-12-18",
       "kat": "Patch",
-      "top": true,
       "titel": "Hotfixes vom 17. Dezember: Doppelt so viele Kräuter und eine Chance auf Schwarzen Lotus",
       "text": "Mit den Hotfixes vom 17. Dezember gibt jedes Kräutervorkommen im Schnitt doppelt so viele Kräuter, und hochstufige Kräuter bringen mit 1–3 % Chance zusätzlich einen Schwarzen Lotus. Außerdem stellt Blizzard klar, dass The Wild King im Hyjalgipfel 40 % weniger Leben hat – die zuerst genannten 60 % waren ein Tippfehler. Dazu kommen Fixes für Magier, Hexenmeister, die Raids und das Winterhauchfest.",
       "tipp": "Mit Kräuterkunde lohnt sich jetzt eine Sammelrunde in den hohen Gebieten – jedes Vorkommen gibt mehr, und mit etwas Glück ist ein Schwarzer Lotus dabei.",
@@ -10688,655 +11149,6 @@
                 "Новое: вся группа теряет опыт, только если один из участников выше мобов более чем на 12 уровней.",
                 "Причина по словам Blizzard: старое правило не подходило для некоторых подземелий из-за большого разброса уровней мобов.",
                 "На подземелья, которые уже шли на момент изменения, оно пока не действует — если сомневаетесь, начните новое подземелье."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-15-pvp-fraktionsbalance",
-      "datum": "2026-11-15",
-      "kat": "PvP",
-      "titel": "PvP-Regelsätze: Blizzard erschwert neue Charaktere auf der volleren Fraktion",
-      "text": "Laut Kaivax schaut die Charaktererstellung auf PvP-Regelsätzen jetzt auf das Fraktionsverhältnis der ganzen Region über längere Zeit statt auf Momentaufnahmen. Auf der volleren Seite wird es schwerer, neue Charaktere zu erstellen – in Nordamerika (PvP) trifft es die Horde, in Europa auf dem Rollenspiel-PvP-Regelsatz die Allianz. Selbst der extremste Fall liegt laut Blizzard bei etwa 55 zu 45; das Ziel ist möglichst 50 zu 50, und die gesperrte Seite kann später wechseln.",
-      "tipp": "Willst du mit Freunden auf einem PvP-Regelsatz anfangen, erstellt eure Charaktere möglichst gemeinsam und früh – oder weicht auf einen Normal-Regelsatz aus, für den Blizzard keine solche Sperre angekündigt hat.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Wer ist betroffen? (laut Blizzard, Stand 10. November)",
-          "kopf": [
-            "Region / Regelsatz",
-            "Erschwert für"
-          ],
-          "zeilen": [
-            [
-              "Nordamerika – PvP",
-              "Horde"
-            ],
-            [
-              "Europa – Rollenspiel-PvP",
-              "Allianz"
-            ],
-            [
-              "Europa – PvP",
-              "von Blizzard nicht genannt"
-            ]
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Das Wichtigste",
-          "punkte": [
-            "Gezählt wird über einen längeren Zeitraum und über die ganze Region, nicht zu einem einzelnen Zeitpunkt.",
-            "Laut Blizzard liegt selbst der unausgeglichenste Fall bei etwa 55/45 – das ist Blizzard noch zu ungleich.",
-            "Die Sperre kann sich umdrehen, wenn sich die Spielerzahlen verschieben; ein Enddatum gibt es nicht."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard-Forum (US) – PvP Faction Balance Updates – November 10",
-          "url": "https://us.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-november-10/2408781"
-        },
-        {
-          "name": "Blizzard-Forum (EU) – PvP Faction Balance Updates – 11 November",
-          "url": "https://eu.forums.blizzard.com/en/wow/t/pvp-faction-balance-updates-11-november/641169"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "PvP",
-          "titel": "PvP rulesets: Blizzard makes new characters harder to create on the more populous faction",
-          "text": "According to Kaivax, character creation on PvP rulesets now looks at the faction balance of the whole region over time instead of point-in-time snapshots. On the more crowded side it becomes harder to create new characters – Horde on North American PvP and Alliance on the European Roleplay-PvP ruleset. Even the most extreme case is at roughly 55/45 according to Blizzard; the goal is as close to 50/50 as possible, and the restricted side may flip later.",
-          "tipp": "If you want to start on a PvP ruleset with friends, create your characters together and early – or go for a Normal ruleset, for which Blizzard hasn't announced such a restriction.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Who is affected? (according to Blizzard, as of November 10)",
-              "kopf": [
-                "Region / ruleset",
-                "Restricted for"
-              ],
-              "zeilen": [
-                [
-                  "North America – PvP",
-                  "Horde"
-                ],
-                [
-                  "Europe – Roleplay-PvP",
-                  "Alliance"
-                ],
-                [
-                  "Europe – PvP",
-                  "not named by Blizzard"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Key points",
-              "punkte": [
-                "Balance is measured over a longer period and across the whole region, not at a single moment.",
-                "According to Blizzard, even the most unbalanced case is at roughly 55/45 – still too uneven for Blizzard.",
-                "The restriction can flip if populations shift; there is no end date."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "PvP",
-          "titel": "Règles JcJ : Blizzard complique la création de personnages dans la faction la plus peuplée",
-          "text": "Selon Kaivax, la création de personnages sur les règles JcJ tient désormais compte de l'équilibre des factions de toute la région sur la durée, et non plus d'instantanés. Du côté le plus peuplé, il devient plus difficile de créer de nouveaux personnages – la Horde en Amérique du Nord (JcJ) et l'Alliance en Europe sur les règles JcJ RP. Selon Blizzard, même le cas le plus extrême est d'environ 55/45 ; l'objectif est d'approcher le 50/50, et le côté restreint peut s'inverser plus tard.",
-          "tipp": "Si tu veux commencer sur des règles JcJ avec des amis, créez vos personnages ensemble et tôt – ou choisissez des règles Normales, pour lesquelles Blizzard n'a pas annoncé une telle restriction.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Qui est concerné ? (selon Blizzard, au 10 novembre)",
-              "kopf": [
-                "Région / règles",
-                "Restreint pour"
-              ],
-              "zeilen": [
-                [
-                  "Amérique du Nord – JcJ",
-                  "Horde"
-                ],
-                [
-                  "Europe – JcJ RP",
-                  "Alliance"
-                ],
-                [
-                  "Europe – JcJ",
-                  "non précisé par Blizzard"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "L'essentiel",
-              "punkte": [
-                "L'équilibre est mesuré sur une longue période et sur toute la région, pas à un instant donné.",
-                "Selon Blizzard, même le cas le plus déséquilibré est d'environ 55/45 – encore trop inégal pour Blizzard.",
-                "La restriction peut s'inverser si les populations évoluent ; aucune date de fin n'est prévue."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "JcJ",
-          "titel": "Reglas JcJ: Blizzard dificulta crear personajes en la facción más poblada",
-          "text": "Según Kaivax, la creación de personajes en las reglas JcJ ahora tiene en cuenta el equilibrio de facciones de toda la región a lo largo del tiempo, en vez de instantáneas puntuales. En el lado más poblado cuesta más crear personajes nuevos: la Horda en Norteamérica (JcJ) y la Alianza en Europa en las reglas JcJ de rol. Según Blizzard, incluso el caso más extremo ronda el 55/45; el objetivo es acercarse al 50/50, y el lado restringido puede cambiar más adelante.",
-          "tipp": "Si quieres empezar en unas reglas JcJ con amigos, cread los personajes juntos y pronto, o elegid unas reglas Normales, para las que Blizzard no ha anunciado esta restricción.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "¿A quién afecta? (según Blizzard, a 10 de noviembre)",
-              "kopf": [
-                "Región / reglas",
-                "Restringido para"
-              ],
-              "zeilen": [
-                [
-                  "Norteamérica – JcJ",
-                  "Horda"
-                ],
-                [
-                  "Europa – JcJ de rol",
-                  "Alianza"
-                ],
-                [
-                  "Europa – JcJ",
-                  "Blizzard no lo ha dicho"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Lo más importante",
-              "punkte": [
-                "El equilibrio se mide durante un periodo largo y en toda la región, no en un momento concreto.",
-                "Según Blizzard, incluso el caso más desequilibrado ronda el 55/45, algo todavía demasiado desigual para Blizzard.",
-                "La restricción puede invertirse si cambian las poblaciones; no hay fecha de fin."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "PvP",
-          "titel": "PvP-наборы правил: Blizzard усложняет создание персонажей за более населённую фракцию",
-          "text": "По словам Kaivax, при создании персонажей на PvP-наборах правил теперь учитывается баланс фракций по всему региону за длительный период, а не моментальные снимки. За более населённую сторону создавать новых персонажей станет сложнее – в Северной Америке (PvP) это Орда, в Европе на ролевом PvP-наборе правил – Альянс. По данным Blizzard, даже самый крайний случай – около 55 на 45; цель – как можно ближе к 50 на 50, а ограниченная сторона позже может смениться.",
-          "tipp": "Если хотите начать с друзьями на PvP-наборе правил, создавайте персонажей вместе и пораньше – или выберите обычный набор правил, для него Blizzard такого ограничения не объявляла.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Кого это касается? (по данным Blizzard, на 10 ноября)",
-              "kopf": [
-                "Регион / набор правил",
-                "Ограничено для"
-              ],
-              "zeilen": [
-                [
-                  "Северная Америка – PvP",
-                  "Орда"
-                ],
-                [
-                  "Европа – ролевой PvP",
-                  "Альянс"
-                ],
-                [
-                  "Европа – PvP",
-                  "Blizzard не уточнила"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Главное",
-              "punkte": [
-                "Баланс считается за длительный период и по всему региону, а не в отдельный момент.",
-                "По данным Blizzard, даже самый несбалансированный случай – около 55/45, и это для Blizzard всё ещё слишком неравномерно.",
-                "Ограничение может смениться, если изменится население; даты окончания нет."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-15-erstattung-lehrerkosten",
-      "datum": "2026-11-15",
-      "kat": "Bugs",
-      "titel": "Verlorene Fähigkeiten vom 9. November: Blizzard erstattet das Gold per Post",
-      "text": "Wer am Montag, 9. November, zwischen 22:17 und 23:17 Uhr bei einem Lehrer Fähigkeiten gekauft und sie durch die damaligen Serverprobleme wieder verloren hat, bekommt das Gold zurück. Laut Kaivax ist die Erstattung bereits per Post im Spiel an alle Betroffenen verschickt. Im Forum melden einige Spieler, dass die Summe kleiner ist als das, was sie bezahlt haben – dazu hat Blizzard sich noch nicht geäußert.",
-      "tipp": "Schau in deinen Briefkasten und lerne die Fähigkeiten beim Lehrer neu; fehlt dir trotzdem etwas, melde es mit Uhrzeit beim Blizzard-Support.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "Blizzard-Forum (EU) – Lost Training Purchase Refunds – 13 November",
-          "url": "https://eu.forums.blizzard.com/en/wow/t/lost-training-purchase-refunds-13-november/642655/1"
-        },
-        {
-          "name": "Blizzard-Forum (US) – Lost Training Purchase Refunds – November 13",
-          "url": "https://us.forums.blizzard.com/en/wow/t/lost-training-purchase-refunds-november-13/2415068"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Bugs",
-          "titel": "Skills lost on November 9: Blizzard refunds the gold by mail",
-          "text": "If you bought skills from a trainer on Monday, November 9, between 22:17 and 23:17 CET and lost them again due to the server issues at the time, you'll get the gold back. According to Kaivax, the refund has already been sent to all affected players via in-game mail. On the forums, some players report the amount is smaller than what they paid – Blizzard hasn't commented on that yet.",
-          "tipp": "Check your mailbox and relearn the skills at your trainer; if something is still missing, report it to Blizzard Support with the time.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Bugs",
-          "titel": "Techniques perdues le 9 novembre : Blizzard rembourse l'or par courrier",
-          "text": "Si tu as acheté des techniques chez un maître le lundi 9 novembre entre 22h17 et 23h17 (heure de Paris) et que tu les as perdues à cause des problèmes de serveur, tu récupères l'or. Selon Kaivax, le remboursement a déjà été envoyé par courrier en jeu à tous les joueurs concernés. Sur le forum, certains joueurs signalent que la somme est inférieure à ce qu'ils ont payé – Blizzard ne s'est pas encore exprimé à ce sujet.",
-          "tipp": "Vérifie ta boîte aux lettres et réapprends les techniques chez ton maître ; s'il manque encore quelque chose, signale-le au support Blizzard en indiquant l'heure.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Errores",
-          "titel": "Habilidades perdidas el 9 de noviembre: Blizzard devuelve el oro por correo",
-          "text": "Si compraste habilidades a un instructor el lunes 9 de noviembre entre las 22:17 y las 23:17 (hora peninsular) y las perdiste por los problemas de servidor de entonces, recuperarás el oro. Según Kaivax, el reembolso ya se ha enviado por correo del juego a todos los afectados. En el foro, algunos jugadores dicen que la cantidad es menor de lo que pagaron; Blizzard aún no se ha pronunciado al respecto.",
-          "tipp": "Mira tu buzón y vuelve a aprender las habilidades con tu instructor; si aún te falta algo, avisa al soporte de Blizzard indicando la hora.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Ошибки",
-          "titel": "Способности, потерянные 9 ноября: Blizzard возвращает золото по почте",
-          "text": "Если вы купили способности у учителя в понедельник, 9 ноября, с 22:17 до 23:17 (CET) и потеряли их из-за тогдашних проблем с серверами, золото вернут. По словам Kaivax, возмещение уже отправлено всем пострадавшим через внутриигровую почту. На форуме некоторые игроки пишут, что сумма меньше, чем они заплатили, – Blizzard это пока не прокомментировала.",
-          "tipp": "Проверьте почтовый ящик и заново выучите способности у учителя; если чего-то всё ещё не хватает, сообщите в поддержку Blizzard, указав время.",
-          "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-14-hotfixes-13-november",
-      "datum": "2026-11-14",
-      "kat": "Patch",
-      "titel": "Hotfixes vom 13. November: Wildwuchs heilt doppelt so stark, graue Dungeon-Gegner geben keine Erfahrung mehr",
-      "text": "Blizzard hat am 13. November die nächste Runde Hotfixes eingespielt. Wildwuchs heilt jetzt doppelt so stark, Totem des Windzorns löst durch alle Nahkampffähigkeiten aus und Berserkerwut entfernt Kopfnuss. In Dungeons gibt es keine Erfahrung mehr, wenn die Gegner für ein Gruppenmitglied grau sind – und in The Drowned City kommen normale Gegner erst nach 2 Stunden zurück.",
-      "tipp": "Wer sich von einem hochstufigen Freund durch Dungeons ziehen lassen wollte: Das bringt jetzt keine Erfahrung mehr – such dir lieber eine Gruppe auf deiner Stufe.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Klassen",
-          "kopf": [
-            "Klasse",
-            "Änderung"
-          ],
-          "zeilen": [
-            [
-              "Alle",
-              "Betäubungen gegen Gegner (nicht Spieler) haben wieder abnehmende Wirkung (Diminishing Returns)."
-            ],
-            [
-              "Druide",
-              "Wildwuchs kann nicht mehr in der Bewegung gewirkt werden, heilt dafür doppelt so stark (Koeffizient 6,6 % statt 3,3 %)."
-            ],
-            [
-              "Magier",
-              "Frostnova bricht jetzt auch durch Schaden von Procs und von Blizzard."
-            ],
-            [
-              "Paladin",
-              "Richturteil des Befehls gilt als Nahkampfangriff und löst Treffer-Effekte aus; alle anderen Richturteile bleiben Fernkampf."
-            ],
-            [
-              "Priester",
-              "Das Legacy-Perk The Quick and the Dead senkt jetzt auch die Manakosten von Göttlicher Willen."
-            ],
-            [
-              "Schamane",
-              "Totem des Windzorns löst durch alle Nahkampffähigkeiten aus, auch ohne Haupthandwaffe – reine Schildhand-Schläge (z. B. von Wirbelwind oder Verstümmeln) weiterhin nicht."
-            ],
-            [
-              "Hexenmeister",
-              "Lebensentzug Rang 1 kann nicht mehr gewirkt werden, während ihr zum Schweigen gebracht seid."
-            ],
-            [
-              "Krieger",
-              "Berserkerwut entfernt jetzt Kopfnuss."
-            ]
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Dungeons und Welt",
-          "punkte": [
-            "Dungeon-Gegner geben der ganzen Gruppe 0 Erfahrung, wenn sie für mindestens ein Gruppenmitglied grau (zu niedrig) sind.",
-            "The Drowned City: Normale Gegner erscheinen erst nach 2 Stunden wieder (vorher 1 Stunde).",
-            "Die Todesminen: Sneed fällt richtig aus seinem Schredder, auch wenn dieser bei 0 % Leben betäubt ist.",
-            "Stratholme: Balnazzar zählt jetzt für die Legacy-Herausforderung Master Spelunker.",
-            "Mehr Gegner: Kleine Felselementare im Ödland sowie Tiger, Panther und Raptoren im Schlingendorntal erscheinen häufiger.",
-            "Mulgore: Im Startgebiet gibt es weniger Stachelebereber und Venture Co.-Gegner.",
-            "Wachen der Burg Nethergarde (Verwüstete Lande) lassen keine Beute mehr fallen."
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Quests und Sonstiges",
-          "punkte": [
-            "Viele Quest-Gegenstände (z. B. Deadwood Key, Ring of the Fallen Soldier) fallen jetzt für alle Gruppenmitglieder.",
-            "Die wöchentlichen Dungeonquests von Pix Xizzix verschwinden beim Wochen-Reset aus dem Questlog.",
-            "Owen Thadd (Unterstadt) und Garion Wendell (Sturmwind) nehmen wieder Bücher an.",
-            "Beim Angelwettbewerb im Schlingendorntal können pro Servertyp jetzt viel mehr Spieler gewinnen.",
-            "Aktionsleisten-Einstellungen werden beim Ausloggen nicht mehr zurückgesetzt, wenn ihr eine zweite Talentverteilung habt."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard – WoW: Forever Hotfixes, 13. November 2026",
-          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-13-2026"
-        },
-        {
-          "name": "Blizzard-Forum – Kaivax: Hotfixes vom 13. November",
-          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-13-2026/2403040/10"
-        },
-        {
-          "name": "Wowhead – Hotfixes for November 13, 2026",
-          "url": "https://www.wowhead.com/forever/news/many-fixes-to-dungeons-quests-enemies-and-classes-wow-forever-hotfixes-for-383876"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "Hotfixes from November 13: Wild Growth heals twice as much, grey dungeon mobs no longer give XP",
-          "text": "Blizzard deployed the next round of hotfixes on November 13. Wild Growth now heals twice as much, Windfury Totem procs from all melee abilities and Berserker Rage removes Sap. Dungeon mobs no longer give any experience if they are grey to someone in the group – and in The Drowned City, trash now takes 2 hours to respawn.",
-          "tipp": "If you were planning to get boosted through dungeons by a high-level friend: that no longer gives any XP – find a group at your own level instead.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Classes",
-              "kopf": [
-                "Class",
-                "Change"
-              ],
-              "zeilen": [
-                [
-                  "All",
-                  "Stuns against creatures (not players) have diminishing returns again."
-                ],
-                [
-                  "Druid",
-                  "Wild Growth can no longer be cast while moving, but heals twice as much (coefficient 6.6% instead of 3.3%)."
-                ],
-                [
-                  "Mage",
-                  "Frost Nova now also breaks from proc damage and from Blizzard."
-                ],
-                [
-                  "Paladin",
-                  "Judgement of Command counts as a melee attack and triggers on-hit effects; all other Judgements remain ranged."
-                ],
-                [
-                  "Priest",
-                  "The Legacy perk The Quick and the Dead now also reduces the mana cost of Divine Spirit."
-                ],
-                [
-                  "Shaman",
-                  "Windfury Totem procs from all melee abilities, even without the main-hand weapon – pure off-hand strikes (e.g. from Whirlwind or Mutilate) still don't."
-                ],
-                [
-                  "Warlock",
-                  "Siphon Life Rank 1 can no longer be cast while silenced."
-                ],
-                [
-                  "Warrior",
-                  "Berserker Rage now removes Sap."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Dungeons and world",
-              "punkte": [
-                "Dungeon mobs give the whole group 0 experience if they are grey (too low) for at least one group member.",
-                "The Drowned City: Trash mobs now respawn after 2 hours (previously 1 hour).",
-                "The Deadmines: Sneed now ejects properly even if his Shredder is stunned at 0% health.",
-                "Stratholme: Balnazzar now counts toward the Legacy Challenge Master Spelunker.",
-                "More mobs: Lesser Rock Elementals in the Badlands and tigers, panthers and raptors in Stranglethorn Vale spawn more often.",
-                "Mulgore: Fewer Quillboar and Venture Co. mobs in the starting area.",
-                "Nethergarde Keep guards (Blasted Lands) no longer drop loot."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Quests and other",
-              "punkte": [
-                "Many quest items (e.g. Deadwood Key, Ring of the Fallen Soldier) now drop for all group members.",
-                "Pix Xizzix's weekly dungeon quests are removed from the quest log at the weekly reset.",
-                "Owen Thadd (Undercity) and Garion Wendell (Stormwind) accept books again.",
-                "Many more players per ruleset can now win the Stranglethorn fishing tournament.",
-                "Action bar settings no longer reset on logout if you have a second talent spec."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Correctifs du 13 novembre : Croissance sauvage soigne deux fois plus, plus d'XP sur les monstres gris en donjon",
-          "text": "Blizzard a déployé une nouvelle série de correctifs le 13 novembre. Croissance sauvage soigne désormais deux fois plus, le Totem Furie-des-vents se déclenche avec toutes les techniques de mêlée et Rage berserker retire Assommer. En donjon, les monstres ne donnent plus d'expérience s'ils sont gris pour un membre du groupe – et dans The Drowned City, les monstres normaux mettent maintenant 2 heures à réapparaître.",
-          "tipp": "Si tu comptais te faire « rush » en donjon par un ami de haut niveau : ça ne rapporte plus d'XP – cherche plutôt un groupe de ton niveau.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Classes",
-              "kopf": [
-                "Classe",
-                "Changement"
-              ],
-              "zeilen": [
-                [
-                  "Toutes",
-                  "Les étourdissements contre les créatures (pas les joueurs) ont de nouveau des rendements décroissants."
-                ],
-                [
-                  "Druide",
-                  "Croissance sauvage ne peut plus être lancée en mouvement, mais soigne deux fois plus (coefficient 6,6 % au lieu de 3,3 %)."
-                ],
-                [
-                  "Mage",
-                  "Nova de givre se brise désormais aussi avec les dégâts de procs et de Blizzard."
-                ],
-                [
-                  "Paladin",
-                  "Jugement d'autorité compte comme une attaque de mêlée et déclenche les effets à l'impact ; tous les autres Jugements restent à distance."
-                ],
-                [
-                  "Prêtre",
-                  "L'avantage Legacy The Quick and the Dead réduit désormais aussi le coût en mana d'Esprit divin."
-                ],
-                [
-                  "Chaman",
-                  "Le Totem Furie-des-vents se déclenche avec toutes les techniques de mêlée, même sans l'arme principale – les frappes uniquement en main gauche (p. ex. Tourbillon ou Mutilation) toujours pas."
-                ],
-                [
-                  "Démoniste",
-                  "Siphon de vie rang 1 ne peut plus être lancé sous l'effet d'un silence."
-                ],
-                [
-                  "Guerrier",
-                  "Rage berserker retire désormais Assommer."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Donjons et monde",
-              "punkte": [
-                "Les monstres de donjon donnent 0 expérience à tout le groupe s'ils sont gris (trop bas niveau) pour au moins un membre.",
-                "The Drowned City : les monstres normaux réapparaissent après 2 heures (au lieu d'1 heure).",
-                "Les Mortemines : Sneed est correctement éjecté même si son Déchiqueteur est étourdi à 0 % de vie.",
-                "Stratholme : Balnazzar compte désormais pour le défi Legacy Master Spelunker.",
-                "Plus de monstres : les petits élémentaires de roche dans les Terres ingrates ainsi que les tigres, panthères et raptors de Strangleronce réapparaissent plus souvent.",
-                "Mulgore : moins de Huran-brocheurs et de monstres de la KapitalRisk dans la zone de départ.",
-                "Les gardes du donjon de Rempart-du-Néant (Terres foudroyées) ne donnent plus de butin."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Quêtes et divers",
-              "punkte": [
-                "De nombreux objets de quête (p. ex. Deadwood Key, Ring of the Fallen Soldier) tombent désormais pour tous les membres du groupe.",
-                "Les quêtes hebdomadaires de donjon de Pix Xizzix disparaissent du journal lors de la réinitialisation hebdomadaire.",
-                "Owen Thadd (Fossoyeuse) et Garion Wendell (Hurlevent) acceptent de nouveau les livres.",
-                "Beaucoup plus de joueurs par type de royaume peuvent désormais gagner le concours de pêche de Strangleronce.",
-                "Les réglages des barres d'action ne sont plus réinitialisés à la déconnexion si vous avez une deuxième spécialisation."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Correcciones del 13 de noviembre: Crecimiento salvaje cura el doble y los enemigos grises de mazmorra ya no dan experiencia",
-          "text": "Blizzard aplicó una nueva tanda de correcciones el 13 de noviembre. Crecimiento salvaje ahora cura el doble, el Tótem Viento Furioso se activa con todas las habilidades cuerpo a cuerpo y Rabia rabiosa elimina Aporrear. En las mazmorras ya no se gana experiencia si los enemigos son grises para algún miembro del grupo, y en The Drowned City los enemigos normales tardan ahora 2 horas en reaparecer.",
-          "tipp": "Si pensabas dejarte llevar por mazmorras con un amigo de nivel alto: eso ya no da experiencia; mejor busca un grupo de tu nivel.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Clases",
-              "kopf": [
-                "Clase",
-                "Cambio"
-              ],
-              "zeilen": [
-                [
-                  "Todas",
-                  "Los aturdimientos contra criaturas (no jugadores) vuelven a tener rendimientos decrecientes."
-                ],
-                [
-                  "Druida",
-                  "Crecimiento salvaje ya no se puede lanzar en movimiento, pero cura el doble (coeficiente del 6,6 % en vez del 3,3 %)."
-                ],
-                [
-                  "Mago",
-                  "Nova de Escarcha ahora también se rompe con el daño de procs y de Ventisca."
-                ],
-                [
-                  "Paladín",
-                  "Sentencia de orden cuenta como ataque cuerpo a cuerpo y activa efectos al golpear; las demás Sentencias siguen siendo a distancia."
-                ],
-                [
-                  "Sacerdote",
-                  "La ventaja Legacy The Quick and the Dead ahora también reduce el coste de maná de Espíritu divino."
-                ],
-                [
-                  "Chamán",
-                  "El Tótem Viento Furioso se activa con todas las habilidades cuerpo a cuerpo, aunque no usen el arma principal; los golpes solo de mano izquierda (p. ej. de Torbellino o Mutilar) siguen sin activarlo."
-                ],
-                [
-                  "Brujo",
-                  "Succionar vida rango 1 ya no se puede lanzar estando silenciado."
-                ],
-                [
-                  "Guerrero",
-                  "Rabia rabiosa ahora elimina Aporrear."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Mazmorras y mundo",
-              "punkte": [
-                "Los enemigos de mazmorra dan 0 de experiencia a todo el grupo si son grises (de nivel demasiado bajo) para al menos un miembro.",
-                "The Drowned City: los enemigos normales reaparecen tras 2 horas (antes 1 hora).",
-                "Las Minas de la Muerte: Sneed sale correctamente de su Trituradora aunque esta esté aturdida al 0 % de salud.",
-                "Stratholme: Balnazzar ahora cuenta para el desafío Legacy Master Spelunker.",
-                "Más enemigos: los elementales de roca menores en las Tierras Inhóspitas y los tigres, panteras y raptores de la Vega de Tuercespina aparecen más a menudo.",
-                "Mulgore: hay menos jabaespines y enemigos de Ventura y Cía. en la zona inicial.",
-                "Los guardias del Castillo de Nethergarde (Las Tierras Devastadas) ya no sueltan botín."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Misiones y otros",
-              "punkte": [
-                "Muchos objetos de misión (p. ej. Deadwood Key, Ring of the Fallen Soldier) ahora caen para todos los miembros del grupo.",
-                "Las misiones semanales de mazmorra de Pix Xizzix desaparecen del registro con el reinicio semanal.",
-                "Owen Thadd (Entrañas) y Garion Wendell (Ventormenta) vuelven a aceptar libros.",
-                "Ahora muchos más jugadores por tipo de reino pueden ganar el torneo de pesca de Tuercespina.",
-                "La configuración de las barras de acción ya no se reinicia al desconectarse si tienes una segunda especialización."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Хотфиксы от 13 ноября: «Буйный рост» лечит вдвое сильнее, серые мобы в подземельях больше не дают опыта",
-          "text": "13 ноября Blizzard выпустила очередную порцию хотфиксов. «Буйный рост» теперь лечит вдвое сильнее, «Тотем неистовства ветра» срабатывает от всех атак ближнего боя, а «Ярость берсерка» снимает «Ошеломление». В подземельях больше не дают опыта, если мобы серые хотя бы для одного члена группы, а в The Drowned City обычные противники теперь возрождаются через 2 часа.",
-          "tipp": "Если собирался прокачаться, пока тебя «протаскивает» по подземельям высокоуровневый друг, — это больше не даёт опыта, лучше найди группу своего уровня.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Классы",
-              "kopf": [
-                "Класс",
-                "Изменение"
-              ],
-              "zeilen": [
-                [
-                  "Все",
-                  "Оглушения против существ (не игроков) снова подвержены эффекту убывающей отдачи."
-                ],
-                [
-                  "Друид",
-                  "«Буйный рост» больше нельзя применять в движении, зато он лечит вдвое сильнее (коэффициент 6,6 % вместо 3,3 %)."
-                ],
-                [
-                  "Маг",
-                  "«Кольцо льда» теперь также спадает от урона проков и «Снежной бури»."
-                ],
-                [
-                  "Паладин",
-                  "«Правосудие повелителя» считается атакой ближнего боя и срабатывает с эффектами при ударе; все остальные «Правосудия» остаются дальнобойными."
-                ],
-                [
-                  "Жрец",
-                  "Перк Legacy The Quick and the Dead теперь также снижает стоимость маны «Божественного духа»."
-                ],
-                [
-                  "Шаман",
-                  "«Тотем неистовства ветра» срабатывает от всех атак ближнего боя, даже без основного оружия, — удары только левой рукой (например, от «Вихря» или «Расправы») по-прежнему нет."
-                ],
-                [
-                  "Чернокнижник",
-                  "«Вытягивание жизни» 1-го ранга больше нельзя применять под эффектом немоты."
-                ],
-                [
-                  "Воин",
-                  "«Ярость берсерка» теперь снимает «Ошеломление»."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Подземелья и мир",
-              "punkte": [
-                "Мобы в подземельях дают всей группе 0 опыта, если они серые (слишком низкого уровня) хотя бы для одного члена группы.",
-                "The Drowned City: обычные противники возрождаются через 2 часа (раньше через 1 час).",
-                "Мертвые копи: Снид корректно выпадает из своего крошшера, даже если тот оглушён при 0 % здоровья.",
-                "Стратхольм: Балназар теперь засчитывается в испытание Legacy Master Spelunker.",
-                "Больше мобов: малые каменные элементали в Бесплодных землях, а также тигры, пантеры и ящеры в Тернистой долине появляются чаще.",
-                "Мулгор: в стартовой зоне меньше иглогривов и мобов Торговой компании.",
-                "Стражи крепости Стражей Пустоты (Выжженные земли) больше не оставляют добычу."
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Задания и прочее",
-              "punkte": [
-                "Многие предметы для заданий (например, Deadwood Key, Ring of the Fallen Soldier) теперь выпадают для всех членов группы.",
-                "Еженедельные задания в подземельях от Пикса Ксиззикса удаляются из журнала при еженедельном сбросе.",
-                "Оуэн Тадд (Подгород) и Гарион Венделл (Штормград) снова принимают книги.",
-                "Теперь гораздо больше игроков на каждом типе миров могут выиграть рыболовный турнир в Тернистой долине.",
-                "Настройки панелей команд больше не сбрасываются при выходе, если у вас есть вторая специализация."
               ]
             }
           ]
