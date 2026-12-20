@@ -1,12 +1,223 @@
 {
-  "stand": "2026-12-19",
+  "stand": "2026-12-20",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-20-geheime-quest-quel-shalla",
+      "datum": "2026-12-20",
+      "kat": "Events",
+      "top": true,
+      "titel": "Noch ein Geheimnis: Sonya's Darkened Glaive wird zu Quel'Shalla – laut Wowhead",
+      "text": "Laut Wowhead (Fund der Spieler-Community, nicht von Blizzard bestätigt) steckt hinter Sonya's Darkened Glaive aus Barrow Deeps eine versteckte Questreihe. Am Ende wird die eher schwache Waffe zu Quel'Shalla, the Perfect Darkness aufgewertet – dafür tötet man mit ihr die Diener von Umbrinoth und besiegt ihn danach. Laut Wowhead könnte Quel'Shalla beim Geheimnis Dawn Waker später Quel'Serrar ersetzen.",
+      "tipp": "Droppt Sonya's Darkened Glaive bei euch, verkauft sie nicht vorschnell – sie ist der Start dieser Questreihe.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Der Weg in Kürze (laut wowforever.be und Wowhead, nicht von Blizzard bestätigt)",
+          "punkte": [
+            "Nach dem Sieg über Sonya Darkhallow die Gleve anlegen und mit Maerion Thaelemaches am Hyjal bei Dae'gun sprechen.",
+            "Die Klinge zu Wissenshüter Lydros in die Bibliothek von Düsterbruch bringen – er nennt sie Quel'Shalla und schickt euch zurück zu Maerion.",
+            "Im Kampf gegen Umbrinoth, den versteckten Bonusboss von Barrow Deeps, mit angelegter Waffe seine Diener töten, bis sie genug dämonische Energie aufgenommen hat – danach Umbrinoth besiegen.",
+            "Belohnung: Quel'Shalla, the Perfect Darkness – Einhandschwert mit Gegenstandsstufe 70, weiterhin -11 Ausdauer, dazu 1 % kritische Trefferchance und 20 Angriffskraft; bei Treffern zeitweise 60 Angriffskraft für 10 Sek., gegen Dämonen doppelt so viel.",
+            "Laut Wowhead hatten zum Zeitpunkt des Berichts erst 17 Gilden Umbrinoth besiegt; dass schon jemand Quel'Shalla erhalten hat, war noch nicht bestätigt."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead – Another Secret Quest Chain Discovered in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/news/another-secret-quest-chain-discovered-in-wow-forever-384301"
+        },
+        {
+          "name": "wowforever.be – Sonya's Darkened Glaive hides a secret quest",
+          "url": "https://wowforever.be/news/sonyas-darkened-glaive-hides-a-secret-quest/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Events",
+          "titel": "Another secret: Sonya's Darkened Glaive becomes Quel'Shalla – according to Wowhead",
+          "text": "According to Wowhead (a community discovery, not confirmed by Blizzard), Sonya's Darkened Glaive from Barrow Deeps hides a secret quest chain. At the end, the rather weak weapon is upgraded to Quel'Shalla, the Perfect Darkness – you kill Umbrinoth's minions with it and then defeat him. According to Wowhead, Quel'Shalla might later replace Quel'Serrar in the Dawn Waker secret.",
+          "tipp": "If Sonya's Darkened Glaive drops for you, don't vendor it too quickly – it starts this quest chain.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "The path in short (according to wowforever.be and Wowhead, not confirmed by Blizzard)",
+              "punkte": [
+                "After defeating Sonya Darkhallow, equip the glaive and talk to Maerion Thaelemaches on Mount Hyjal near Dae'gun.",
+                "Bring the blade to Lorekeeper Lydros in the Dire Maul library – he names it Quel'Shalla and sends you back to Maerion.",
+                "In the fight against Umbrinoth, the hidden bonus boss of Barrow Deeps, kill his minions with the weapon equipped until it has absorbed enough demonic energy – then defeat Umbrinoth.",
+                "Reward: Quel'Shalla, the Perfect Darkness – one-handed sword with item level 70, still -11 Stamina, plus 1% critical strike chance and 20 attack power; on hit it can grant 60 attack power for 10 sec., twice as much against Demons.",
+                "According to Wowhead, only 17 guilds had killed Umbrinoth at the time of the report; nobody had been confirmed to own Quel'Shalla yet."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Événements",
+          "titel": "Encore un secret : Sonya's Darkened Glaive devient Quel'Shalla – selon Wowhead",
+          "text": "Selon Wowhead (découverte de la communauté, non confirmée par Blizzard), Sonya's Darkened Glaive de Barrow Deeps cache une chaîne de quêtes secrète. À la fin, cette arme plutôt faible devient Quel'Shalla, the Perfect Darkness – il faut tuer les serviteurs d'Umbrinoth avec elle, puis le vaincre. Selon Wowhead, Quel'Shalla pourrait plus tard remplacer Quel'Serrar dans le secret Dawn Waker.",
+          "tipp": "Si Sonya's Darkened Glaive tombe pour vous, ne la vendez pas trop vite – elle lance cette chaîne de quêtes.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Le parcours en bref (selon wowforever.be et Wowhead, non confirmé par Blizzard)",
+              "punkte": [
+                "Après avoir vaincu Sonya Darkhallow, équipez la glaive et parlez à Maerion Thaelemaches sur le mont Hyjal, près de Dae'gun.",
+                "Apportez la lame au Gardien du savoir Lydros dans la bibliothèque de Hache-Tripes – il la nomme Quel'Shalla et vous renvoie à Maerion.",
+                "Pendant le combat contre Umbrinoth, le boss bonus caché de Barrow Deeps, tuez ses serviteurs avec l'arme équipée jusqu'à ce qu'elle ait absorbé assez d'énergie démoniaque – puis vainquez Umbrinoth.",
+                "Récompense : Quel'Shalla, the Perfect Darkness – épée à une main de niveau d'objet 70, toujours -11 Endurance, plus 1 % de chances de coup critique et 20 puissance d'attaque ; en touchant, elle peut donner 60 puissance d'attaque pendant 10 s, le double contre les démons.",
+                "Selon Wowhead, seules 17 guildes avaient vaincu Umbrinoth au moment de l'article ; personne n'avait encore confirmé avoir obtenu Quel'Shalla."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Eventos",
+          "titel": "Otro secreto: Sonya's Darkened Glaive se convierte en Quel'Shalla – según Wowhead",
+          "text": "Según Wowhead (un hallazgo de la comunidad, no confirmado por Blizzard), Sonya's Darkened Glaive de Barrow Deeps esconde una cadena de misiones secreta. Al final, esta arma más bien floja se mejora a Quel'Shalla, the Perfect Darkness: hay que matar con ella a los esbirros de Umbrinoth y luego derrotarlo. Según Wowhead, Quel'Shalla podría sustituir más adelante a Quel'Serrar en el secreto Dawn Waker.",
+          "tipp": "Si te cae Sonya's Darkened Glaive, no la vendas a la ligera: es el inicio de esta cadena de misiones.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "El camino en resumen (según wowforever.be y Wowhead, no confirmado por Blizzard)",
+              "punkte": [
+                "Tras derrotar a Sonya Darkhallow, equípate la guja y habla con Maerion Thaelemaches en el Monte Hyjal, cerca de Dae'gun.",
+                "Lleva la hoja al Tradicionalista Lydros en la biblioteca de La Masacre: la llama Quel'Shalla y te envía de vuelta con Maerion.",
+                "En el combate contra Umbrinoth, el jefe extra oculto de Barrow Deeps, mata a sus esbirros con el arma equipada hasta que haya absorbido suficiente energía demoníaca y luego derrota a Umbrinoth.",
+                "Recompensa: Quel'Shalla, the Perfect Darkness: espada de una mano con nivel de objeto 70, sigue con -11 de aguante, además de 1 % de probabilidad de golpe crítico y 20 de poder de ataque; al golpear puede dar 60 de poder de ataque durante 10 s, el doble contra demonios.",
+                "Según Wowhead, cuando se publicó el artículo solo 17 hermandades habían derrotado a Umbrinoth; aún no se había confirmado que alguien tuviera Quel'Shalla."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "События",
+          "titel": "Ещё один секрет: Sonya's Darkened Glaive превращается в Quel'Shalla – по данным Wowhead",
+          "text": "По данным Wowhead (находка игрового сообщества, Blizzard не подтверждала), за Sonya's Darkened Glaive из Barrow Deeps скрывается тайная цепочка заданий. В конце довольно слабое оружие улучшается до Quel'Shalla, the Perfect Darkness: нужно убивать им приспешников Umbrinoth, а затем победить его самого. По данным Wowhead, позже Quel'Shalla может заменить Quel'Serrar в секрете Dawn Waker.",
+          "tipp": "Если вам выпала Sonya's Darkened Glaive, не спешите её продавать – с неё начинается эта цепочка.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Путь вкратце (по данным wowforever.be и Wowhead, Blizzard не подтверждала)",
+              "punkte": [
+                "После победы над Sonya Darkhallow наденьте глефу и поговорите с Maerion Thaelemaches на Хиджале возле Dae'gun.",
+                "Отнесите клинок Хранителю мудрости Лидросу в библиотеку Забытого города – он назовёт его Quel'Shalla и отправит вас обратно к Maerion.",
+                "В бою с Umbrinoth, скрытым бонусным боссом Barrow Deeps, убивайте его приспешников с надетым оружием, пока оно не впитает достаточно демонической энергии, – затем победите Umbrinoth.",
+                "Награда: Quel'Shalla, the Perfect Darkness – одноручный меч 70-го уровня предмета, по-прежнему -11 к выносливости, плюс 1% к шансу критического удара и 20 к силе атаки; при ударе может дать 60 к силе атаки на 10 сек., против демонов вдвое больше.",
+                "По данным Wowhead, на момент публикации Umbrinoth победили лишь 17 гильдий; что кто-то уже получил Quel'Shalla, ещё не подтверждено."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-20-neue-beute-umbrinoth",
+      "datum": "2026-12-20",
+      "kat": "Raids",
+      "titel": "Noch mehr Beute aus Barrow Deeps: Hauer von Umbrinoth und neue Waffen – laut Wowhead",
+      "text": "Laut Wowhead (gesammelt aus Spielerdaten, nicht von Blizzard bestätigt) sind weitere Gegenstände aus Barrow Deeps aufgetaucht. Dazu gehören die Waffen Drazhuul, Harvester of Empires und Felbrand, der Umhang Drape of the Black March sowie Left Tusk und Right Tusk of Umbrinoth. Einige Teile haben ungewöhnliche Effekte.",
+      "tipp": "Heiler sollten neue Teile genau vergleichen – laut Wowhead hat eines sehr viel Heilung, kostet aber Willenskraft.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Besondere Effekte (laut Wowhead, nicht von Blizzard bestätigt)",
+          "punkte": [
+            "Ein Heiler-Gegenstand gibt viel Heilung, kritische Trefferchance und Tempo, aber negative Willenskraft.",
+            "Ein Gegenstand verdoppelt die Heilung, wenn ihr euch 5 Sekunden lang nicht bewegt habt.",
+            "Ein Gegenstand gibt Trefferchance und Bonusschaden gegen Dämonen.",
+            "Dazu kommt die aufgewertete Version von Sonya's Darkened Glaive: Quel'Shalla, the Perfect Darkness."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Wowhead – Latest Items Discovered in WoW: Forever - More Barrow Deeps Raid Drops",
+          "url": "https://www.wowhead.com/forever/news/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops-384295"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "More loot from Barrow Deeps: Umbrinoth's tusks and new weapons – according to Wowhead",
+          "text": "According to Wowhead (gathered from player data, not confirmed by Blizzard), more items from Barrow Deeps have turned up. They include the weapons Drazhuul, Harvester of Empires and Felbrand, the cloak Drape of the Black March, and the Left Tusk and Right Tusk of Umbrinoth. Some pieces have unusual effects.",
+          "tipp": "Healers should compare new pieces carefully – according to Wowhead, one has a lot of healing but costs Spirit.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Special effects (according to Wowhead, not confirmed by Blizzard)",
+              "punkte": [
+                "A healer item gives lots of healing, critical strike chance and haste, but negative Spirit.",
+                "An item doubles your healing once you haven't moved for 5 seconds.",
+                "An item gives hit chance and bonus damage against Demons.",
+                "Plus the upgraded version of Sonya's Darkened Glaive: Quel'Shalla, the Perfect Darkness."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Encore du butin de Barrow Deeps : les défenses d'Umbrinoth et de nouvelles armes – selon Wowhead",
+          "text": "Selon Wowhead (données récoltées auprès des joueurs, non confirmées par Blizzard), d'autres objets de Barrow Deeps sont apparus. On y trouve les armes Drazhuul, Harvester of Empires et Felbrand, la cape Drape of the Black March ainsi que Left Tusk et Right Tusk of Umbrinoth. Certaines pièces ont des effets inhabituels.",
+          "tipp": "Les soigneurs devraient bien comparer les nouvelles pièces – selon Wowhead, l'une d'elles donne beaucoup de soins mais coûte de l'Esprit.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Effets spéciaux (selon Wowhead, non confirmé par Blizzard)",
+              "punkte": [
+                "Un objet de soigneur donne beaucoup de soins, de chances de coup critique et de hâte, mais de l'Esprit négatif.",
+                "Un objet double vos soins si vous n'avez pas bougé pendant 5 secondes.",
+                "Un objet donne des chances de toucher et des dégâts bonus contre les démons.",
+                "S'y ajoute la version améliorée de Sonya's Darkened Glaive : Quel'Shalla, the Perfect Darkness."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Más botín de Barrow Deeps: los colmillos de Umbrinoth y armas nuevas – según Wowhead",
+          "text": "Según Wowhead (datos recogidos de jugadores, no confirmados por Blizzard), han aparecido más objetos de Barrow Deeps. Entre ellos están las armas Drazhuul, Harvester of Empires y Felbrand, la capa Drape of the Black March y Left Tusk y Right Tusk of Umbrinoth. Algunas piezas tienen efectos poco habituales.",
+          "tipp": "Los sanadores deberían comparar bien las piezas nuevas: según Wowhead, una da mucha sanación pero cuesta espíritu.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Efectos especiales (según Wowhead, no confirmado por Blizzard)",
+              "punkte": [
+                "Un objeto de sanador da mucha sanación, probabilidad de golpe crítico y celeridad, pero espíritu negativo.",
+                "Un objeto duplica tu sanación si no te has movido durante 5 segundos.",
+                "Un objeto da probabilidad de golpe y daño adicional contra demonios.",
+                "Además está la versión mejorada de Sonya's Darkened Glaive: Quel'Shalla, the Perfect Darkness."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Ещё добыча из Barrow Deeps: бивни Umbrinoth и новое оружие – по данным Wowhead",
+          "text": "По данным Wowhead (собрано из данных игроков, Blizzard не подтверждала), обнаружены новые предметы из Barrow Deeps. Среди них оружие Drazhuul, Harvester of Empires и Felbrand, плащ Drape of the Black March, а также Left Tusk и Right Tusk of Umbrinoth. У некоторых предметов необычные эффекты.",
+          "tipp": "Лекарям стоит внимательно сравнивать новые вещи – по данным Wowhead, одна даёт много исцеления, но снижает дух.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Особые эффекты (по данным Wowhead, Blizzard не подтверждала)",
+              "punkte": [
+                "Предмет для лекарей даёт много исцеления, шанс критического удара и скорость, но отрицательный дух.",
+                "Предмет удваивает исцеление, если вы не двигались 5 секунд.",
+                "Предмет даёт меткость и дополнительный урон по демонам.",
+                "А также улучшенная версия Sonya's Darkened Glaive: Quel'Shalla, the Perfect Darkness."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-19-hotfixes-18-dezember",
       "datum": "2026-12-19",
       "kat": "Patch",
-      "top": true,
       "titel": "Hotfixes vom 18. Dezember: Lager-Buffs gehen nicht mehr verloren, Eiserner Wille wirkt richtig",
       "text": "Mit den Hotfixes vom 18. Dezember verschwinden Lager-Buffs nicht mehr, wenn ein ähnlicher Buff dazukommt – sie pausieren nur und wirken danach weiter. Bei Kriegern verkürzt Eiserner Wille jetzt wie vorgesehen Furcht und Betäubung, und Paladine und Hexenmeister, denen noch die Lehrlings-Reitfertigkeit fehlt, bekommen sie kostenlos bei vier NPCs. Dazu kommen Fixes für Dungeons, Barrow Deeps und das Winterhauchfest.",
       "tipp": "Fehlt eurem Paladin oder Hexenmeister nach dem Reittier für Stufe 40 noch die Reitfertigkeit, lohnt ein kurzer Besuch bei einem der vier NPCs aus der Tabelle.",
@@ -10779,379 +10990,6 @@
           "text": "В выходные перед 17 ноября большая группа обычных (не элитных) противников в Blackmaw Hold по ошибке роняла полную добычу элитного противника; 16 ноября баг исправили хотфиксом. По словам Blizzard, несколько сотен игроков по всему миру намеренно фармили только эту группу – их аккаунтам сначала ограничили экономические действия, теперь заработанное так золото изымается, а злостных нарушителей временно блокируют. Тем, кто просто проходил подземелье как обычно, по словам Blizzard, беспокоиться не о чем.",
           "tipp": "Если заметили в игре явный баг (например, слишком много добычи), лучше сообщите о нём, а не фармите его намеренно.",
           "inhalt": []
-        }
-      }
-    },
-    {
-      "id": "2026-11-17-hotfixes-16-november",
-      "datum": "2026-11-17",
-      "kat": "Patch",
-      "titel": "Hotfixes vom 16. November: Vampirumarmung umgebaut, Totem des Windzorns repariert",
-      "text": "Blizzard hat am 16. November die nächste Runde Hotfixes veröffentlicht. Am wichtigsten: Vampirumarmung heilt die Gruppe nur noch halb so stark, der Priester selbst dafür doppelt so stark – laut Blizzard ändert sich solo nichts, die Änderung kommt mit der wöchentlichen Wartung. Dazu gibt es Fehlerbehebungen für Schamanen, Krieger, Druiden und Schurken, Entschärfungen in The Drowned City und viele Quest-Fixes.",
-      "tipp": "Spielst du Schattenpriester in Gruppen, plane etwas weniger Gruppenheilung durch Vampirumarmung ein – solo merkst du nichts.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Klassen",
-          "kopf": [
-            "Klasse",
-            "Änderung"
-          ],
-          "zeilen": [
-            [
-              "Priester",
-              "Vampirumarmung heilt die Gruppe nur noch mit 10 % deines Schattenschadens (vorher 20 %), du selbst bekommst doppelt so viel – kommt mit der wöchentlichen Wartung. Dark Inspiration stapelt sich nicht mehr bei mehreren Schattenpriestern."
-            ],
-            [
-              "Schamane",
-              "Totem des Windzorns ignoriert keine Rüstung mehr und hat eine interne Abklingzeit; Waffe des Mahlstroms verstärkt nicht mehr zwei Zauber auf einmal; Donnernde Stöße wirkt auch ohne angelegte Waffe."
-            ],
-            [
-              "Krieger",
-              "Spalten und Heldenhafter Stoß lösen Entfesselter Zorn und Reckless Swings aus und verbrauchen keine Schlaghagel-Stapel mehr. Der NPC Revered Champion bietet Legacy of Valor wieder allen berechtigten Kriegern an."
-            ],
-            [
-              "Druide",
-              "Alle Ränge von Wildwuchs lösen die Abklingzeit korrekt aus; Genesis verstärkt wieder die Blutung von Anspringen."
-            ],
-            [
-              "Schurke",
-              "Gifte steigen nicht mehr über ihren Höchstrang; Shank löscht keine Combopunkte auf anderen Zielen mehr."
-            ]
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Dungeons, Gegenstände, PvP & Quests",
-          "punkte": [
-            "The Drowned City: Captain Dreadrise kann jetzt betäubt werden, seine Abyssal Bubble kann nicht mehr blocken, ausweichen oder parieren; der seltene Gegner Pyromancer Braxton reagiert jetzt auf Kämpfe.",
-            "Tempel von Atal'Hakkar: Die Schlangenstatuen lassen sich wieder benutzen, wenn man sie in der falschen Reihenfolge aktiviert hat.",
-            "Das Fishing Rack am Lagerplatz gibt jetzt allen Spielern Köder; Bloated Fish fallen öfter.",
-            "Die Formel „Stiefel verzaubern – Tempo“ (Ruf) ist jetzt beim Aufheben gebunden; The Violet Tragan unterbricht keine Kontrolleffekte mehr.",
-            "Arathibecken: Wer in der Goldmine stirbt, landet nicht mehr auf einem Friedhof in den Riverglades.",
-            "Quests: Blood Red Bandanas fallen öfter, die wiederholbare Quest „Water Pouch Bounty“ gibt keine Erfahrung mehr, „The Return of the King?“ in Theramore lässt sich wieder abschließen."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard News – WoW: Forever Hotfixes, 16. November 2026",
-          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-16-2026"
-        },
-        {
-          "name": "Blizzard-Forum (EU) – Kaivax: Hotfixes 16. November",
-          "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-16-2026/639885/10"
-        },
-        {
-          "name": "Wowhead Blue Tracker – Hotfixes 16. November",
-          "url": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-november-16-2026-world-of-warcraft-blizzard-news-24315281"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "Hotfixes from November 16: Vampiric Embrace reworked, Windfury Totem fixed",
-          "text": "Blizzard released the next round of hotfixes on November 16. The biggest one: Vampiric Embrace now heals the group only half as much, while the Priest gets twice as much – according to Blizzard nothing changes when playing solo, and the change arrives with weekly maintenance. There are also bug fixes for Shamans, Warriors, Druids and Rogues, nerfs in The Drowned City and lots of quest fixes.",
-          "tipp": "If you play Shadow Priest in groups, count on a bit less group healing from Vampiric Embrace – solo you won't notice anything.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Classes",
-              "kopf": [
-                "Class",
-                "Change"
-              ],
-              "zeilen": [
-                [
-                  "Priest",
-                  "Vampiric Embrace now heals the group for only 10% of your Shadow damage (was 20%), while you yourself get twice as much – arrives with weekly maintenance. Dark Inspiration no longer stacks with multiple Shadow Priests."
-                ],
-                [
-                  "Shaman",
-                  "Windfury Totem no longer ignores armor and now has an internal cooldown; Maelstrom Weapon no longer empowers two spells at once; Thundering Strikes now works without a weapon equipped."
-                ],
-                [
-                  "Warrior",
-                  "Cleave and Heroic Strike now trigger Unbridled Wrath and Reckless Swings and no longer consume Flurry stacks. The NPC Revered Champion offers Legacy of Valor to all eligible Warriors again."
-                ],
-                [
-                  "Druid",
-                  "All ranks of Wild Growth now correctly trigger the cooldown; Genesis once again boosts the Pounce bleed."
-                ],
-                [
-                  "Rogue",
-                  "Poisons no longer stack beyond their max rank; Shank no longer wipes combo points on other targets."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Dungeons, items, PvP & quests",
-              "punkte": [
-                "The Drowned City: Captain Dreadrise can now be stunned, his Abyssal Bubble can no longer block, dodge or parry; the rare Pyromancer Braxton now reacts to combat.",
-                "Sunken Temple: the serpent statues can be used again if you activated them in the wrong order.",
-                "The Fishing Rack at camp now gives bait to all players; Bloated Fish drop more often.",
-                "Formula: Enchant Boots – Speed (reputation) is now Bind on Pickup; The Violet Tragan no longer breaks crowd control.",
-                "Arathi Basin: dying in the Gold Mine no longer sends you to a graveyard in the Riverglades.",
-                "Quests: Blood Red Bandanas drop more often, the repeatable \"Water Pouch Bounty\" no longer grants experience, and \"The Return of the King?\" in Theramore can be completed again."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Correctifs du 16 novembre : Étreinte vampirique revue, Totem Furie-des-vents corrigé",
-          "text": "Blizzard a publié une nouvelle série de correctifs le 16 novembre. Le plus important : Étreinte vampirique soigne le groupe deux fois moins, mais le prêtre lui-même deux fois plus – selon Blizzard, rien ne change en solo, et le changement arrive avec la maintenance hebdomadaire. S'y ajoutent des corrections pour les chamans, guerriers, druides et voleurs, des allègements dans The Drowned City et de nombreuses corrections de quêtes.",
-          "tipp": "Si vous jouez prêtre Ombre en groupe, comptez sur un peu moins de soins de groupe via Étreinte vampirique – en solo, vous ne verrez aucune différence.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Classes",
-              "kopf": [
-                "Classe",
-                "Changement"
-              ],
-              "zeilen": [
-                [
-                  "Prêtre",
-                  "Étreinte vampirique ne soigne plus le groupe qu'à hauteur de 10 % de vos dégâts d'Ombre (contre 20 %), mais vous recevez deux fois plus – arrive avec la maintenance hebdomadaire. Dark Inspiration ne se cumule plus avec plusieurs prêtres Ombre."
-                ],
-                [
-                  "Chaman",
-                  "Le Totem Furie-des-vents n'ignore plus l'armure et a désormais un temps de recharge interne ; Arme du Maelström ne renforce plus deux sorts à la fois ; Frappes foudroyantes fonctionne aussi sans arme équipée."
-                ],
-                [
-                  "Guerrier",
-                  "Enchaînement et Frappe héroïque déclenchent Courroux déchaîné et Reckless Swings et ne consomment plus les charges de Rafale. Le PNJ Revered Champion propose de nouveau Legacy of Valor à tous les guerriers éligibles."
-                ],
-                [
-                  "Druide",
-                  "Tous les rangs de Croissance sauvage déclenchent correctement le temps de recharge ; Genèse augmente de nouveau le saignement de Traquenard."
-                ],
-                [
-                  "Voleur",
-                  "Les poisons ne dépassent plus leur rang maximal ; Shank n'efface plus les points de combo sur d'autres cibles."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Donjons, objets, JcJ et quêtes",
-              "punkte": [
-                "The Drowned City : Captain Dreadrise peut désormais être étourdi, son Abyssal Bubble ne peut plus bloquer, esquiver ni parer ; le rare Pyromancer Braxton réagit maintenant aux combats.",
-                "Temple d'Atal'Hakkar : les statues de serpent redeviennent utilisables si on les a activées dans le mauvais ordre.",
-                "Le Fishing Rack du campement donne maintenant des appâts à tous les joueurs ; les Bloated Fish tombent plus souvent.",
-                "La formule Enchantement de bottes – Vitesse (réputation) est désormais liée quand ramassée ; The Violet Tragan n'interrompt plus les effets de contrôle.",
-                "Bassin Arathi : mourir dans la mine d'or ne vous envoie plus à un cimetière des Riverglades.",
-                "Quêtes : les Blood Red Bandanas tombent plus souvent, la quête répétable « Water Pouch Bounty » ne donne plus d'expérience et « The Return of the King? » à Theramore peut de nouveau être terminée."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Hotfixes del 16 de noviembre: Abrazo vampírico rehecho, Tótem Viento Furioso corregido",
-          "text": "Blizzard publicó el 16 de noviembre la siguiente tanda de hotfixes. Lo más importante: Abrazo vampírico cura al grupo solo la mitad, pero al sacerdote el doble – según Blizzard, en solitario no cambia nada, y el cambio llega con el mantenimiento semanal. Además hay correcciones para chamanes, guerreros, druidas y pícaros, ajustes a la baja en The Drowned City y muchas correcciones de misiones.",
-          "tipp": "Si juegas sacerdote de Sombras en grupo, cuenta con algo menos de curación de grupo de Abrazo vampírico; en solitario no notarás nada.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Clases",
-              "kopf": [
-                "Clase",
-                "Cambio"
-              ],
-              "zeilen": [
-                [
-                  "Sacerdote",
-                  "Abrazo vampírico ahora cura al grupo solo con el 10 % de tu daño de Sombras (antes 20 %), pero tú recibes el doble – llega con el mantenimiento semanal. Dark Inspiration ya no se acumula con varios sacerdotes de Sombras."
-                ],
-                [
-                  "Chamán",
-                  "El Tótem Viento Furioso ya no ignora la armadura y ahora tiene un tiempo de reutilización interno; Arma vorágine ya no potencia dos hechizos a la vez; Golpes atronadores funciona también sin arma equipada."
-                ],
-                [
-                  "Guerrero",
-                  "Rajar y Golpe heroico ahora activan Cólera desatada y Reckless Swings y ya no consumen acumulaciones de Ráfaga. El PNJ Revered Champion vuelve a ofrecer Legacy of Valor a todos los guerreros que cumplan los requisitos."
-                ],
-                [
-                  "Druida",
-                  "Todos los rangos de Crecimiento salvaje activan correctamente el tiempo de reutilización; Génesis vuelve a potenciar el sangrado de Abalanzarse."
-                ],
-                [
-                  "Pícaro",
-                  "Los venenos ya no superan su rango máximo; Shank ya no borra los puntos de combo de otros objetivos."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Mazmorras, objetos, JcJ y misiones",
-              "punkte": [
-                "The Drowned City: Captain Dreadrise ahora puede ser aturdido, su Abyssal Bubble ya no puede bloquear, esquivar ni parar; el raro Pyromancer Braxton ahora reacciona al combate.",
-                "Templo de Atal'Hakkar: las estatuas de serpiente vuelven a poder usarse si las activaste en el orden equivocado.",
-                "El Fishing Rack del campamento ahora da cebo a todos los jugadores; los Bloated Fish caen más a menudo.",
-                "La fórmula Encantar botas: velocidad (reputación) ahora se liga al recogerla; The Violet Tragan ya no rompe los efectos de control.",
-                "Cuenca de Arathi: morir en la mina de oro ya no te manda a un cementerio de los Riverglades.",
-                "Misiones: los Blood Red Bandanas caen más a menudo, la misión repetible «Water Pouch Bounty» ya no da experiencia y «The Return of the King?» en Theramore vuelve a poder completarse."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Хотфиксы от 16 ноября: «Объятия вампира» переработаны, «Тотем неистовства ветра» исправлен",
-          "text": "16 ноября Blizzard выпустила новую порцию хотфиксов. Главное: «Объятия вампира» теперь лечат группу вдвое слабее, а самого жреца – вдвое сильнее; по словам Blizzard, при соло-игре ничего не меняется, а изменение вступит в силу с еженедельным обслуживанием. Кроме того, исправлены ошибки шаманов, воинов, друидов и разбойников, ослаблена The Drowned City и исправлено много заданий.",
-          "tipp": "Если играете жрецом Тьмы в группе, рассчитывайте на чуть меньшее групповое лечение от «Объятий вампира» – соло вы ничего не заметите.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Классы",
-              "kopf": [
-                "Класс",
-                "Изменение"
-              ],
-              "zeilen": [
-                [
-                  "Жрец",
-                  "«Объятия вампира» теперь лечат группу лишь на 10 % от вашего урона от темной магии (было 20 %), зато сам жрец получает вдвое больше – вступит в силу с еженедельным обслуживанием. Dark Inspiration больше не складывается от нескольких жрецов Тьмы."
-                ],
-                [
-                  "Шаман",
-                  "«Тотем неистовства ветра» больше не игнорирует броню и получил внутреннее время восстановления; «Оружие Водоворота» больше не усиливает два заклинания сразу; «Громовые удары» работают и без надетого оружия."
-                ],
-                [
-                  "Воин",
-                  "«Рассекающий удар» и «Удар героя» теперь вызывают «Необузданный гнев» и Reckless Swings и больше не тратят заряды «Шквала». NPC Revered Champion снова предлагает Legacy of Valor всем подходящим воинам."
-                ],
-                [
-                  "Друид",
-                  "Все ранги «Буйного роста» корректно запускают время восстановления; «Генезис» снова усиливает кровотечение от «Наскока»."
-                ],
-                [
-                  "Разбойник",
-                  "Яды больше не превышают максимальный ранг; Shank больше не сбрасывает приемы серии на других целях."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Подземелья, предметы, PvP и задания",
-              "punkte": [
-                "The Drowned City: Captain Dreadrise теперь можно оглушить, его Abyssal Bubble больше не может блокировать, уклоняться и парировать; редкий Pyromancer Braxton теперь реагирует на бой.",
-                "Затонувший храм: статуи змей снова можно использовать, если активировать их в неправильном порядке.",
-                "Fishing Rack в лагере теперь дает наживку всем игрокам; Bloated Fish выпадают чаще.",
-                "Формула «Чары для обуви – скорость» (репутация) теперь становится персональной при поднятии; The Violet Tragan больше не снимает эффекты контроля.",
-                "Низина Арати: смерть в Золотом руднике больше не отправляет на кладбище в Riverglades.",
-                "Задания: Blood Red Bandanas выпадают чаще, повторяемое задание «Water Pouch Bounty» больше не дает опыта, а «The Return of the King?» в Тераморе снова можно выполнить."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-16-dungeon-xp-12-stufen",
-      "datum": "2026-11-16",
-      "kat": "Dungeons",
-      "titel": "Dungeon-Erfahrung: Blizzard lockert die Regel – erst ab 12 Stufen Unterschied gibt es keine EP mehr",
-      "text": "Seit dem Hotfix vom 13. November bekam die ganze Gruppe in Dungeons keine Erfahrung mehr, sobald Gegner für ein Mitglied zu niedrig waren. Laut Warcraft Tavern traf das aber auch Gruppen auf passender Stufe, etwa in den Hügeln der Klingenhauer. Blizzard hat deshalb per Hotfix vom 14. November nachgebessert: Die Erfahrung fällt nur noch weg, wenn ein Spieler mehr als 12 Stufen über den Gegnern liegt.",
-      "tipp": "Ein paar Stufen Unterschied in der Gruppe sind wieder kein Problem – wer sich aber von einem viel höheren Freund ziehen lässt, bekommt weiterhin keine Erfahrung.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Das Wichtigste",
-          "punkte": [
-            "Neu: Die Erfahrung der ganzen Gruppe fällt nur noch weg, wenn ein Gruppenmitglied mehr als 12 Stufen über den Gegnern liegt.",
-            "Grund laut Blizzard: Die alte Regel passte in manchen Dungeons wegen der großen Stufenspanne der Gegner nicht.",
-            "Dungeons, die beim Einspielen schon liefen, sind von der Änderung noch nicht betroffen – im Zweifel eine neue Instanz starten."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard-Forum (EU) – Kaivax: Player-Level Dungeon XP Adjustment, 15. November",
-          "url": "https://eu.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-15-november/642962/1"
-        },
-        {
-          "name": "Blizzard-Forum (US) – Kaivax: Player-Level Dungeon XP Adjustment, 14. November",
-          "url": "https://us.forums.blizzard.com/en/wow/t/player-level-dungeon-xp-adjustment-november-14/2416343"
-        },
-        {
-          "name": "Warcraft Tavern – Spieler melden Dungeons ohne Erfahrung",
-          "url": "https://www.warcrafttavern.com/forever/news/wow-forever-players-reporting-dungeons-giving-no-exp-after-recent-change/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Dungeons",
-          "titel": "Dungeon XP: Blizzard relaxes the rule – XP is only lost at a 12-level gap",
-          "text": "Since the November 13 hotfix, the whole group got no experience in dungeons as soon as mobs were too low for one member. According to Warcraft Tavern, this also hit groups at the right level, for example in Razorfen Downs. Blizzard adjusted it with a hotfix on November 14: experience is now only lost if a player is more than 12 levels above the mobs.",
-          "tipp": "A few levels of difference in your group are fine again – but getting carried by a much higher friend still gives no experience.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Key points",
-              "punkte": [
-                "New: the whole group only loses experience if one member is more than 12 levels above the mobs.",
-                "Reason according to Blizzard: the old rule didn't fit some dungeons because of their wide range of mob levels.",
-                "Instances that were already running when the change went live aren't affected yet – if in doubt, start a new instance."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Donjons",
-          "titel": "XP en donjon : Blizzard assouplit la règle – plus d'XP seulement à partir de 12 niveaux d'écart",
-          "text": "Depuis le correctif du 13 novembre, tout le groupe ne gagnait plus d'expérience en donjon dès que les monstres étaient trop bas niveau pour un membre. Selon Warcraft Tavern, cela touchait aussi des groupes du bon niveau, par exemple à Souilles de Tranchebauge. Blizzard a corrigé le tir avec un correctif le 14 novembre : l'expérience n'est supprimée que si un joueur a plus de 12 niveaux de plus que les monstres.",
-          "tipp": "Quelques niveaux d'écart dans le groupe ne posent plus problème – mais se faire porter par un ami de bien plus haut niveau ne rapporte toujours pas d'expérience.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "L'essentiel",
-              "punkte": [
-                "Nouveau : tout le groupe ne perd l'expérience que si un membre a plus de 12 niveaux de plus que les monstres.",
-                "Raison selon Blizzard : l'ancienne règle ne convenait pas à certains donjons à cause du large écart de niveau des monstres.",
-                "Les instances déjà en cours au moment du déploiement ne sont pas encore concernées – dans le doute, lancez une nouvelle instance."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Mazmorras",
-          "titel": "Experiencia en mazmorras: Blizzard suaviza la regla – solo se pierde la EXP con 12 niveles de diferencia",
-          "text": "Desde la corrección del 13 de noviembre, todo el grupo dejaba de recibir experiencia en mazmorras en cuanto los enemigos eran de nivel demasiado bajo para un miembro. Según Warcraft Tavern, esto también afectaba a grupos del nivel adecuado, por ejemplo en Zahúrda Rajacieno. Blizzard lo ajustó con una corrección el 14 de noviembre: la experiencia solo se pierde si un jugador está más de 12 niveles por encima de los enemigos.",
-          "tipp": "Unos pocos niveles de diferencia en el grupo vuelven a no ser un problema, pero dejarse llevar por un amigo de nivel mucho más alto sigue sin dar experiencia.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Lo más importante",
-              "punkte": [
-                "Novedad: todo el grupo solo pierde la experiencia si un miembro está más de 12 niveles por encima de los enemigos.",
-                "Motivo según Blizzard: la regla anterior no encajaba en algunas mazmorras por el amplio rango de niveles de sus enemigos.",
-                "Las instancias que ya estaban en curso al aplicarse el cambio todavía no se ven afectadas; en caso de duda, empieza una instancia nueva."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Подземелья",
-          "titel": "Опыт в подземельях: Blizzard смягчила правило – опыт пропадает только при разнице в 12 уровней",
-          "text": "После хотфикса от 13 ноября вся группа переставала получать опыт в подземельях, как только мобы были слишком низкого уровня для одного из участников. По данным Warcraft Tavern, это задело и группы подходящего уровня, например в Курганах Иглошкурых. Blizzard исправила это хотфиксом от 14 ноября: опыт теперь пропадает, только если игрок выше мобов более чем на 12 уровней.",
-          "tipp": "Небольшая разница в уровнях в группе снова не проблема, но если вас тащит намного более высокоуровневый друг, опыта по-прежнему не будет.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Главное",
-              "punkte": [
-                "Новое: вся группа теряет опыт, только если один из участников выше мобов более чем на 12 уровней.",
-                "Причина по словам Blizzard: старое правило не подходило для некоторых подземелий из-за большого разброса уровней мобов.",
-                "На подземелья, которые уже шли на момент изменения, оно пока не действует — если сомневаетесь, начните новое подземелье."
-              ]
-            }
-          ]
         }
       }
     }
