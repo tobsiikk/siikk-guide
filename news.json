@@ -1,12 +1,193 @@
 {
-  "stand": "2026-12-20",
+  "stand": "2026-12-21",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-21-greathelm-of-the-colossus",
+      "datum": "2026-12-21",
+      "kat": "Raids",
+      "top": true,
+      "titel": "Riesig werden mit dem Greathelm of the Colossus – laut Icy Veins",
+      "text": "Laut Icy Veins (keine Blizzard-Angabe) gibt es in WoW Forever einen neuen epischen Plattenhelm: den Greathelm of the Colossus. Er fällt von Vaelorian, einem Gegner des Time-Lost Battalion im Hyjalgipfel, und bringt +1 Meter Nahkampfreichweite sowie +1 % Trefferchance. Außerdem macht er den Charakter 10 % größer – und das lässt sich laut Icy Veins sogar mit Winterfall-Feuerwasser kombinieren.",
+      "tipp": "Für Krieger lohnt sich der Helm vor allem wegen der Trefferchance und der größeren Reichweite – die Größe ist ein lustiger Bonus obendrauf.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Greathelm of the Colossus (laut Icy Veins)",
+          "kopf": [
+            "Eigenschaft",
+            "Wert"
+          ],
+          "zeilen": [
+            [
+              "Art",
+              "Epischer Plattenhelm, nur in WoW Forever"
+            ],
+            [
+              "Fundort",
+              "Beute von Vaelorian (Time-Lost Battalion) im Hyjalgipfel"
+            ],
+            [
+              "Boni",
+              "+1 Meter Nahkampfreichweite, +1 % Trefferchance"
+            ],
+            [
+              "Besonderheit",
+              "Charakter wird 10 % größer"
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Icy Veins: WoW Forever Players Can Become Colossal With This New Plate Helmet",
+          "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-can-become-colossal-with-this-new-warrior-helmet/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Become huge with the Greathelm of the Colossus – according to Icy Veins",
+          "text": "According to Icy Veins (not a Blizzard statement), WoW Forever has a new epic plate helmet: the Greathelm of the Colossus. It drops from Vaelorian, a Time-Lost Battalion enemy in Hyjal Summit, and grants +1 yard of melee range and +1% hit chance. It also makes your character 10% bigger – and according to Icy Veins this even stacks with Winterfall Firewater.",
+          "tipp": "For warriors the helmet is mainly worth it for the hit chance and extra reach – the size is a fun bonus on top.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Greathelm of the Colossus (according to Icy Veins)",
+              "kopf": [
+                "Property",
+                "Value"
+              ],
+              "zeilen": [
+                [
+                  "Type",
+                  "Epic plate helmet, WoW Forever only"
+                ],
+                [
+                  "Source",
+                  "Dropped by Vaelorian (Time-Lost Battalion) in Hyjal Summit"
+                ],
+                [
+                  "Bonuses",
+                  "+1 yard melee range, +1% hit chance"
+                ],
+                [
+                  "Special",
+                  "Character becomes 10% larger"
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Devenir gigantesque avec le Greathelm of the Colossus – selon Icy Veins",
+          "text": "Selon Icy Veins (pas une information de Blizzard), WoW Forever propose un nouveau casque épique en plaques : le Greathelm of the Colossus. Il est lâché par Vaelorian, un ennemi du Time-Lost Battalion au Sommet d'Hyjal, et octroie +1 mètre d'allonge en mêlée et +1 % de chances de toucher. Il rend aussi votre personnage 10 % plus grand – et selon Icy Veins, l'effet se cumule même avec l'Eau-de-feu des Tombe-hiver.",
+          "tipp": "Pour les guerriers, le casque vaut surtout le coup pour le toucher et l'allonge supplémentaire – la taille est un bonus amusant en plus.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Greathelm of the Colossus (selon Icy Veins)",
+              "kopf": [
+                "Caractéristique",
+                "Valeur"
+              ],
+              "zeilen": [
+                [
+                  "Type",
+                  "Casque épique en plaques, exclusif à WoW Forever"
+                ],
+                [
+                  "Source",
+                  "Butin de Vaelorian (Time-Lost Battalion) au Sommet d'Hyjal"
+                ],
+                [
+                  "Bonus",
+                  "+1 mètre d'allonge en mêlée, +1 % de chances de toucher"
+                ],
+                [
+                  "Particularité",
+                  "Le personnage grandit de 10 %"
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Hazte gigante con el Greathelm of the Colossus – según Icy Veins",
+          "text": "Según Icy Veins (no es información de Blizzard), WoW Forever tiene un nuevo yelmo épico de placas: el Greathelm of the Colossus. Lo suelta Vaelorian, un enemigo del Time-Lost Battalion en la Cima Hyjal, y otorga +1 metro de alcance cuerpo a cuerpo y +1 % de probabilidad de golpe. Además hace a tu personaje un 10 % más grande, y según Icy Veins incluso se acumula con el Aguardiente Nevada.",
+          "tipp": "Para los guerreros, el yelmo merece la pena sobre todo por el golpe y el alcance extra; el tamaño es un bonus divertido.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Greathelm of the Colossus (según Icy Veins)",
+              "kopf": [
+                "Propiedad",
+                "Valor"
+              ],
+              "zeilen": [
+                [
+                  "Tipo",
+                  "Yelmo épico de placas, exclusivo de WoW Forever"
+                ],
+                [
+                  "Origen",
+                  "Botín de Vaelorian (Time-Lost Battalion) en la Cima Hyjal"
+                ],
+                [
+                  "Bonificaciones",
+                  "+1 metro de alcance cuerpo a cuerpo, +1 % de golpe"
+                ],
+                [
+                  "Especial",
+                  "El personaje crece un 10 %"
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Станьте великаном с Greathelm of the Colossus – по данным Icy Veins",
+          "text": "По данным Icy Veins (не заявление Blizzard), в WoW Forever появился новый эпический латный шлем – Greathelm of the Colossus. Он падает с Vaelorian, противника из Time-Lost Battalion на Вершине Хиджала, и даёт +1 метр дальности ближнего боя и +1% к вероятности попадания. Кроме того, он увеличивает персонажа на 10% – и, по словам Icy Veins, это даже складывается с Огненной водой Зимней Спячки.",
+          "tipp": "Воинам шлем полезен прежде всего ради меткости и дополнительной дальности – размер лишь забавный бонус.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Greathelm of the Colossus (по данным Icy Veins)",
+              "kopf": [
+                "Свойство",
+                "Значение"
+              ],
+              "zeilen": [
+                [
+                  "Тип",
+                  "Эпический латный шлем, только в WoW Forever"
+                ],
+                [
+                  "Источник",
+                  "Добыча с Vaelorian (Time-Lost Battalion) на Вершине Хиджала"
+                ],
+                [
+                  "Бонусы",
+                  "+1 метр дальности ближнего боя, +1% к меткости"
+                ],
+                [
+                  "Особенность",
+                  "Персонаж становится больше на 10%"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-20-geheime-quest-quel-shalla",
       "datum": "2026-12-20",
       "kat": "Events",
-      "top": true,
       "titel": "Noch ein Geheimnis: Sonya's Darkened Glaive wird zu Quel'Shalla – laut Wowhead",
       "text": "Laut Wowhead (Fund der Spieler-Community, nicht von Blizzard bestätigt) steckt hinter Sonya's Darkened Glaive aus Barrow Deeps eine versteckte Questreihe. Am Ende wird die eher schwache Waffe zu Quel'Shalla, the Perfect Darkness aufgewertet – dafür tötet man mit ihr die Diener von Umbrinoth und besiegt ihn danach. Laut Wowhead könnte Quel'Shalla beim Geheimnis Dawn Waker später Quel'Serrar ersetzen.",
       "tipp": "Droppt Sonya's Darkened Glaive bei euch, verkauft sie nicht vorschnell – sie ist der Start dieser Questreihe.",
@@ -10940,56 +11121,6 @@
               ]
             }
           ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-18-blackmaw-hold-ausnutzer",
-      "datum": "2026-11-18",
-      "kat": "Bugs",
-      "titel": "Blackmaw Hold: Blizzard nimmt Ausnutzern eines Beute-Fehlers das Gold weg und sperrt Accounts",
-      "text": "Am Wochenende vor dem 17. November ließ eine große Gruppe normaler Gegner in Blackmaw Hold fälschlich die volle Dungeon-Beute eines Elitegegners fallen; der Fehler wurde am 16. November per Hotfix behoben. Laut Blizzard haben einige hundert Spieler weltweit gezielt nur diese Gruppe gefarmt – ihre Accounts bekamen zunächst eine Wirtschaftssperre, jetzt wird das so verdiente Gold entfernt und wer es stark ausgenutzt hat, wird zeitweise gesperrt. Wer den Dungeon ganz normal gespielt hat, muss sich laut Blizzard keine Sorgen machen.",
-      "tipp": "Fällt dir im Spiel etwas auf, das offensichtlich ein Fehler ist (z. B. viel zu viel Beute), melde es lieber, statt es gezielt zu farmen.",
-      "video": null,
-      "inhalt": [],
-      "quellen": [
-        {
-          "name": "Blizzard-Forum (EU) – Actions For Blackmaw Hold Abuse, 17. November",
-          "url": "https://www.bluetracker.gg/wow/topic/eu-en/643759-actions-for-blackmaw-hold-abuse-17-november/"
-        },
-        {
-          "name": "Icy Veins – Account Suspensions and Gold Removal for Blackmaw Hold Exploit Abusers",
-          "url": "https://www.icy-veins.com/wow-forever/news/account-suspensions-and-gold-removal-for-blackmaw-hold-exploit-abusers/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Bugs",
-          "titel": "Blackmaw Hold: Blizzard removes gold from loot-bug abusers and suspends accounts",
-          "text": "Over the weekend before November 17, a large group of non-elite enemies in Blackmaw Hold wrongly dropped the full dungeon loot of an elite; the bug was hotfixed on November 16. According to Blizzard, a couple hundred players worldwide farmed only that group on purpose – their accounts first got an economy lock, now the gold earned this way is being removed and heavy abusers receive suspensions. If you just played the dungeon normally, Blizzard says you have nothing to worry about.",
-          "tipp": "If you spot something in-game that is clearly a bug (e.g. far too much loot), report it instead of farming it on purpose.",
-          "inhalt": []
-        },
-        "fr": {
-          "kat": "Bugs",
-          "titel": "Blackmaw Hold : Blizzard retire l'or des abuseurs d'un bug de butin et suspend des comptes",
-          "text": "Le week-end précédant le 17 novembre, un grand groupe d'ennemis non élites de Blackmaw Hold lâchait à tort tout le butin de donjon d'un élite ; le bug a été corrigé le 16 novembre. Selon Blizzard, quelques centaines de joueurs dans le monde ont farmé exprès uniquement ce groupe – leurs comptes ont d'abord été bloqués économiquement, l'or gagné ainsi est maintenant retiré et les gros abuseurs sont suspendus. Si vous avez simplement fait le donjon normalement, Blizzard indique que vous n'avez rien à craindre.",
-          "tipp": "Si vous remarquez en jeu quelque chose qui est clairement un bug (par ex. beaucoup trop de butin), signalez-le plutôt que de le farmer exprès.",
-          "inhalt": []
-        },
-        "es": {
-          "kat": "Errores",
-          "titel": "Blackmaw Hold: Blizzard retira el oro a quienes abusaron de un error de botín y suspende cuentas",
-          "text": "El fin de semana anterior al 17 de noviembre, un gran grupo de enemigos no élite en Blackmaw Hold soltaba por error todo el botín de mazmorra de un élite; el error se corrigió con un hotfix el 16 de noviembre. Según Blizzard, unos cientos de jugadores en todo el mundo farmearon a propósito solo ese grupo: sus cuentas recibieron primero un bloqueo económico, ahora se les retira el oro obtenido así y quienes más abusaron reciben suspensiones. Si jugaste la mazmorra con normalidad, Blizzard dice que no tienes de qué preocuparte.",
-          "tipp": "Si ves en el juego algo que claramente es un error (p. ej. demasiado botín), repórtalo en lugar de farmearlo a propósito.",
-          "inhalt": []
-        },
-        "ru": {
-          "kat": "Ошибки",
-          "titel": "Blackmaw Hold: Blizzard изымает золото у абьюзеров бага с добычей и блокирует аккаунты",
-          "text": "В выходные перед 17 ноября большая группа обычных (не элитных) противников в Blackmaw Hold по ошибке роняла полную добычу элитного противника; 16 ноября баг исправили хотфиксом. По словам Blizzard, несколько сотен игроков по всему миру намеренно фармили только эту группу – их аккаунтам сначала ограничили экономические действия, теперь заработанное так золото изымается, а злостных нарушителей временно блокируют. Тем, кто просто проходил подземелье как обычно, по словам Blizzard, беспокоиться не о чем.",
-          "tipp": "Если заметили в игре явный баг (например, слишком много добычи), лучше сообщите о нём, а не фармите его намеренно.",
-          "inhalt": []
         }
       }
     }
