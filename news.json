@@ -1,12 +1,360 @@
 {
-  "stand": "2026-12-21",
+  "stand": "2026-12-22",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-22-magier-buffs-feuer-arkan",
+      "datum": "2026-12-22",
+      "kat": "Klassen",
+      "top": true,
+      "titel": "Feuer- und Arkanmagier werden stärker: bis zu 19 % mehr Schaden",
+      "text": "Blizzard hat am 21. Dezember Buffs für Feuer- und Arkanmagier angekündigt, die mit der wöchentlichen Wartung der jeweiligen Region live gehen. Sieben Zauber machen 9 bis 19 % mehr Grundschaden, am meisten Arkaner Zorn. Frostmagier bleiben unverändert; laut Blizzard (Kaivax) folgen im Januar weitere Klassenänderungen.",
+      "tipp": "Wer bisher wegen schwachem Schaden auf Frost geblieben ist, kann nach der Wartung Feuer oder Arkan wieder ausprobieren – ab Stufe 40 am bequemsten über die zweite Talentspezialisierung.",
+      "video": {
+        "youtube": "zleDfZ2p86s",
+        "titel": "WoW Forever Mage Buffs (Is Mage Fixed?)"
+      },
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Mehr Grundschaden",
+          "kopf": [
+            "Zauber",
+            "Änderung"
+          ],
+          "zeilen": [
+            [
+              "Pyroschlag (direkter Treffer)",
+              "+11 %"
+            ],
+            [
+              "Feuerschlag",
+              "+9 %"
+            ],
+            [
+              "Feuerball (direkter Treffer)",
+              "+13 %"
+            ],
+            [
+              "Versengen",
+              "+12 %"
+            ],
+            [
+              "Arkane Geschosse",
+              "+13 %"
+            ],
+            [
+              "Arkanschlag",
+              "+14 %"
+            ],
+            [
+              "Arkaner Zorn",
+              "+19 %"
+            ]
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard-Bluepost: Mage Tuning Incoming – December 22 (Wowhead Blue Tracker)",
+          "url": "https://www.wowhead.com/blue-tracker/topic/us/mage-tuning-incoming-december-22-2457893"
+        },
+        {
+          "name": "Wowhead: Mage Buffs Coming Tomorrow with Weekly Reset",
+          "url": "https://www.wowhead.com/forever/news/mage-buffs-coming-tomorrow-with-weekly-reset-384317"
+        },
+        {
+          "name": "Warcraft Tavern: Arcane & Fire Mage Buffs Coming to WoW Forever",
+          "url": "https://www.warcrafttavern.com/forever/news/arcane-fire-mage-buffs-coming-to-wow-forever"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Classes",
+          "titel": "Fire and Arcane Mages get stronger: up to 19% more damage",
+          "text": "On December 21, Blizzard announced buffs for Fire and Arcane Mages that go live with each region's weekly maintenance. Seven spells deal 9 to 19% more base damage, Arcane Wrath the most. Frost Mages stay unchanged; according to Blizzard (Kaivax), more class changes will follow in January.",
+          "tipp": "If you stuck with Frost because of weak damage, try Fire or Arcane again after maintenance – from level 40 the easiest way is your second talent specialization.",
+          "video_titel": "WoW Forever Mage Buffs (Is Mage Fixed?)",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "More base damage",
+              "kopf": [
+                "Spell",
+                "Change"
+              ],
+              "zeilen": [
+                [
+                  "Pyroblast (direct hit)",
+                  "+11 %"
+                ],
+                [
+                  "Fire Blast",
+                  "+9 %"
+                ],
+                [
+                  "Fireball (direct hit)",
+                  "+13 %"
+                ],
+                [
+                  "Scorch",
+                  "+12 %"
+                ],
+                [
+                  "Arcane Missiles",
+                  "+13 %"
+                ],
+                [
+                  "Arcane Blast",
+                  "+14 %"
+                ],
+                [
+                  "Arcane Wrath",
+                  "+19 %"
+                ]
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Classes",
+          "titel": "Les mages Feu et Arcanes deviennent plus forts : jusqu'à 19 % de dégâts en plus",
+          "text": "Le 21 décembre, Blizzard a annoncé des buffs pour les mages Feu et Arcanes, appliqués lors de la maintenance hebdomadaire de chaque région. Sept sorts infligent 9 à 19 % de dégâts de base en plus, surtout Courroux des arcanes. Les mages Givre ne changent pas ; selon Blizzard (Kaivax), d'autres changements de classes suivront en janvier.",
+          "tipp": "Si vous êtes resté en Givre à cause de dégâts trop faibles, réessayez Feu ou Arcanes après la maintenance – dès le niveau 40, le plus simple est la deuxième spécialisation de talents.",
+          "video_titel": "WoW Forever Mage Buffs (Is Mage Fixed?)",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Plus de dégâts de base",
+              "kopf": [
+                "Sort",
+                "Changement"
+              ],
+              "zeilen": [
+                [
+                  "Explosion pyrotechnique (impact direct)",
+                  "+11 %"
+                ],
+                [
+                  "Trait de feu",
+                  "+9 %"
+                ],
+                [
+                  "Boule de feu (impact direct)",
+                  "+13 %"
+                ],
+                [
+                  "Brûlure",
+                  "+12 %"
+                ],
+                [
+                  "Projectiles des arcanes",
+                  "+13 %"
+                ],
+                [
+                  "Déflagration des arcanes",
+                  "+14 %"
+                ],
+                [
+                  "Courroux des arcanes",
+                  "+19 %"
+                ]
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Clases",
+          "titel": "Los magos de Fuego y Arcano se vuelven más fuertes: hasta un 19 % más de daño",
+          "text": "El 21 de diciembre, Blizzard anunció mejoras para los magos de Fuego y Arcano, que se aplican con el mantenimiento semanal de cada región. Siete hechizos hacen entre un 9 y un 19 % más de daño base, sobre todo Cólera Arcana. Los magos de Escarcha no cambian; según Blizzard (Kaivax), en enero llegarán más cambios de clases.",
+          "tipp": "Si te quedaste en Escarcha por el poco daño, prueba Fuego o Arcano de nuevo tras el mantenimiento; desde el nivel 40 lo más cómodo es la segunda especialización de talentos.",
+          "video_titel": "WoW Forever Mage Buffs (Is Mage Fixed?)",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Más daño base",
+              "kopf": [
+                "Hechizo",
+                "Cambio"
+              ],
+              "zeilen": [
+                [
+                  "Piroexplosión (impacto directo)",
+                  "+11 %"
+                ],
+                [
+                  "Explosión ígnea",
+                  "+9 %"
+                ],
+                [
+                  "Bola de Fuego (impacto directo)",
+                  "+13 %"
+                ],
+                [
+                  "Agostar",
+                  "+12 %"
+                ],
+                [
+                  "Misiles Arcanos",
+                  "+13 %"
+                ],
+                [
+                  "Explosión Arcana",
+                  "+14 %"
+                ],
+                [
+                  "Cólera Arcana",
+                  "+19 %"
+                ]
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Классы",
+          "titel": "Маги огня и тайной магии становятся сильнее: до 19 % больше урона",
+          "text": "21 декабря Blizzard анонсировала усиления для магов огня и тайной магии – они вступают в силу с еженедельным обслуживанием в каждом регионе. Семь заклинаний наносят на 9–19 % больше базового урона, больше всего – Чародейский гнев. Маги льда не меняются; по словам Blizzard (Kaivax), в январе будут новые изменения классов.",
+          "tipp": "Если вы остались во льду из-за слабого урона, после обслуживания снова попробуйте огонь или тайную магию – с 40-го уровня удобнее всего через второй набор талантов.",
+          "video_titel": "WoW Forever Mage Buffs (Is Mage Fixed?)",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Больше базового урона",
+              "kopf": [
+                "Заклинание",
+                "Изменение"
+              ],
+              "zeilen": [
+                [
+                  "Огненная глыба (прямой урон)",
+                  "+11 %"
+                ],
+                [
+                  "Огненный взрыв",
+                  "+9 %"
+                ],
+                [
+                  "Огненный шар (прямой урон)",
+                  "+13 %"
+                ],
+                [
+                  "Ожог",
+                  "+12 %"
+                ],
+                [
+                  "Чародейские стрелы",
+                  "+13 %"
+                ],
+                [
+                  "Чародейская вспышка",
+                  "+14 %"
+                ],
+                [
+                  "Чародейский гнев",
+                  "+19 %"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-22-sonya-darkhallow-nerf",
+      "datum": "2026-12-22",
+      "kat": "Raids",
+      "titel": "Barrow Deeps: Achter Boss Sonya Darkhallow wird leichter – laut Wowhead",
+      "text": "Laut Wowhead (in den Blizzard-Hotfixnotizen bisher nicht aufgeführt) macht Shadow Sphere bei Sonya Darkhallow, dem achten Boss in Barrow Deeps, per Hotfix 25 % weniger Schaden. Das betrifft die Phase ab 25 % Leben, in der sie ein Add und nicht angreifbare Klone beschwört, die Shadow Sphere wirken. Das soll vor allem Gruppen mit wenig Schaden helfen.",
+      "tipp": "Schattenwiderstand und Verbrauchsgüter helfen laut Wowhead in der Endphase trotzdem weiter – packt sie lieber ein.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Wowhead: Eighth Boss of Barrow Deeps Nerfed in WoW: Forever",
+          "url": "https://www.wowhead.com/forever/news/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever-384318"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Barrow Deeps: Eighth boss Sonya Darkhallow gets easier – according to Wowhead",
+          "text": "According to Wowhead (not yet listed in Blizzard's hotfix notes), a hotfix makes Shadow Sphere deal 25% less damage on Sonya Darkhallow, the eighth boss in Barrow Deeps. It affects the phase from 25% health, where she summons an add and untargetable clones that cast Shadow Sphere. This should mainly help groups with lower damage.",
+          "tipp": "According to Wowhead, Shadow Resistance and consumables still help in the final phase – better bring them.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Barrow Deeps : le huitième boss Sonya Darkhallow devient plus facile – selon Wowhead",
+          "text": "Selon Wowhead (pas encore listé dans les notes de correctifs de Blizzard), un correctif réduit de 25 % les dégâts de Shadow Sphere chez Sonya Darkhallow, huitième boss de Barrow Deeps. Cela concerne la phase à partir de 25 % de vie, où elle invoque un add et des clones non ciblables qui lancent Shadow Sphere. Cela devrait surtout aider les groupes aux dégâts plus faibles.",
+          "tipp": "Selon Wowhead, la résistance à l'Ombre et les consommables restent utiles en phase finale – emportez-en.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Barrow Deeps: el octavo jefe, Sonya Darkhallow, es más fácil – según Wowhead",
+          "text": "Según Wowhead (aún no aparece en las notas de correcciones de Blizzard), una corrección hace que Shadow Sphere inflija un 25 % menos de daño en Sonya Darkhallow, el octavo jefe de Barrow Deeps. Afecta a la fase desde el 25 % de salud, en la que invoca un esbirro y clones no seleccionables que lanzan Shadow Sphere. Debería ayudar sobre todo a grupos con poco daño.",
+          "tipp": "Según Wowhead, la resistencia a las Sombras y los consumibles siguen ayudando en la fase final; mejor llévalos.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Barrow Deeps: восьмой босс Sonya Darkhallow стала легче – по данным Wowhead",
+          "text": "По данным Wowhead (в списках исправлений Blizzard пока не указано), после исправления Shadow Sphere у Sonya Darkhallow, восьмого босса Barrow Deeps, наносит на 25 % меньше урона. Это касается фазы с 25 % здоровья, когда она призывает помощника и неуязвимых клонов, применяющих Shadow Sphere. Это должно помочь прежде всего группам с невысоким уроном.",
+          "tipp": "По данным Wowhead, сопротивление тёмной магии и расходники всё равно полезны в финальной фазе – лучше взять их с собой.",
+          "inhalt": []
+        }
+      }
+    },
+    {
+      "id": "2026-12-22-shapers-terrace-magier-farm",
+      "datum": "2026-12-22",
+      "kat": "Dungeons",
+      "titel": "Shaper's Terrace: Nächste Gold-Farm für Magier gestopft – laut Wowhead",
+      "text": "Laut Wowhead (gestützt auf Spielerberichte, keine Blizzard-Angabe) wurde eine beliebte Gold-Farm für Magier in Shaper's Terrace per Hotfix erschwert – ähnlich wie zuvor im Krol'dok Stronghold. Die Lasher haben jetzt einen Fernkampfangriff (Poison Bolt). Spieler berichten von weiteren Gegnern mit Fernkampf-Fähigkeiten, das ist aber noch nicht bestätigt.",
+      "tipp": "Wer als Magier mit Massen-Pulls Gold farmt, sollte die Taktik in Shaper's Terrace erst vorsichtig testen, bevor er große Gruppen zieht.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Wowhead: Another Mage Gold Farm Removed – Shaper's Terrace Hotfixed",
+          "url": "https://www.wowhead.com/forever/news/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever-384321"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Dungeons",
+          "titel": "Shaper's Terrace: Another Mage gold farm shut down – according to Wowhead",
+          "text": "According to Wowhead (based on player reports, not a Blizzard statement), a popular Mage gold farm in Shaper's Terrace was made harder by a hotfix – similar to the earlier one in Krol'dok Stronghold. The Lashers now have a ranged attack (Poison Bolt). Players report more enemies with ranged abilities, but that is not confirmed yet.",
+          "tipp": "If you farm gold as a Mage with mass pulls, test your strategy in Shaper's Terrace carefully before pulling big groups.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Donjons",
+          "titel": "Shaper's Terrace : encore une ferme à or de mage supprimée – selon Wowhead",
+          "text": "Selon Wowhead (d'après des témoignages de joueurs, pas une annonce de Blizzard), une ferme à or populaire des mages à Shaper's Terrace a été compliquée par un correctif – comme auparavant à Krol'dok Stronghold. Les Lashers ont désormais une attaque à distance (Poison Bolt). Des joueurs signalent d'autres ennemis avec des capacités à distance, mais ce n'est pas encore confirmé.",
+          "tipp": "Si vous farmez de l'or en mage avec de gros pulls, testez prudemment votre méthode à Shaper's Terrace avant d'attirer de grands groupes.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Mazmorras",
+          "titel": "Shaper's Terrace: otra granja de oro de magos eliminada – según Wowhead",
+          "text": "Según Wowhead (basado en informes de jugadores, no en un anuncio de Blizzard), una popular granja de oro de magos en Shaper's Terrace se ha dificultado con una corrección, igual que antes en Krol'dok Stronghold. Los Lashers ahora tienen un ataque a distancia (Poison Bolt). Hay jugadores que informan de más enemigos con habilidades a distancia, pero aún no está confirmado.",
+          "tipp": "Si farmeas oro como mago con pulls masivos, prueba tu método en Shaper's Terrace con cuidado antes de atraer grupos grandes.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "Подземелья",
+          "titel": "Shaper's Terrace: закрыт ещё один фарм золота для магов – по данным Wowhead",
+          "text": "По данным Wowhead (на основе сообщений игроков, не заявление Blizzard), популярный фарм золота для магов в Shaper's Terrace усложнён исправлением – как ранее в Krol'dok Stronghold. У Lashers теперь есть дальняя атака (Poison Bolt). Игроки сообщают и о других противниках с дальними способностями, но это пока не подтверждено.",
+          "tipp": "Если вы фармите золото магом большими пуллами, сначала осторожно проверьте тактику в Shaper's Terrace, прежде чем тянуть большие группы.",
+          "inhalt": []
+        }
+      }
+    },
     {
       "id": "2026-12-21-greathelm-of-the-colossus",
       "datum": "2026-12-21",
       "kat": "Raids",
-      "top": true,
       "titel": "Riesig werden mit dem Greathelm of the Colossus – laut Icy Veins",
       "text": "Laut Icy Veins (keine Blizzard-Angabe) gibt es in WoW Forever einen neuen epischen Plattenhelm: den Greathelm of the Colossus. Er fällt von Vaelorian, einem Gegner des Time-Lost Battalion im Hyjalgipfel, und bringt +1 Meter Nahkampfreichweite sowie +1 % Trefferchance. Außerdem macht er den Charakter 10 % größer – und das lässt sich laut Icy Veins sogar mit Winterfall-Feuerwasser kombinieren.",
       "tipp": "Für Krieger lohnt sich der Helm vor allem wegen der Trefferchance und der größeren Reichweite – die Größe ist ein lustiger Bonus obendrauf.",
@@ -10272,852 +10620,6 @@
                   "Задания",
                   "Внутренние земли: Witch Doctor Ti'ik оставляет несколько голов для групп. Танарис: Gor'marok возрождается быстрее для «The Dunemaul Compound». Также исправлены ошибки в «Perfect Yeti Hide» (Фералас) и «Dunston Checks Out» (Riverglades)."
                 ]
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-20-hotfixes-19-november",
-      "datum": "2026-11-20",
-      "kat": "Patch",
-      "titel": "Hotfixes vom 19. November: Seed Hybridizer ist zurück, Tauren-Kultivierung verbessert",
-      "text": "Blizzard hat am 19. November neue Hotfixes veröffentlicht. Der Seed Hybridizer im Lagerplatz ist wieder aktiv, das Kreuzen von Samen kann jetzt aber auch fehlschlagen. Außerdem funktioniert die Tauren-Kultivierung zuverlässiger, Vergeltungs-Paladine bekommen mit Zweihandwaffen den vollen Heiligschaden-Bonus, und mehrere Dungeon-, Quest- und Gegenstandsfehler wurden behoben.",
-      "tipp": "Wenn ihr Samen kreuzt, setzt nicht gleich eure wertvollsten ein – das Kombinieren kann jetzt schiefgehen.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Lagerplatz, Kräuterkunde & Völker",
-          "punkte": [
-            "Der Seed Hybridizer ist wieder aktiviert. Die Werte beim Kreuzen wurden angepasst, und das Kombinieren von Samen kann jetzt auch fehlschlagen.",
-            "Scarce Herb Seeds lassen sich nicht mehr im Seed Hybridizer verwenden.",
-            "Tauren: Kultivierung klappt zuverlässiger bei Kräutern, für die ihr genug Kräuterkunde habt, und funktioniert jetzt auch mit Lila Lotus.",
-            "Himmelsgeborene: Der Rabatt von 10 % bei „Wohlwollend“ auf das Reiten (Lehrling und Geselle) bei Genn Fairweather auf der Zephras-Insel wird jetzt richtig gewährt."
-          ]
-        },
-        {
-          "typ": "tabelle",
-          "titel": "Klassen, Dungeons, Gegenstände & Quests",
-          "kopf": [
-            "Bereich",
-            "Änderung"
-          ],
-          "zeilen": [
-            [
-              "Paladin (Vergeltung)",
-              "Zweihandwaffenspezialisierung erhöht jetzt korrekt jeglichen Heiligschaden, solange eine Zweihandwaffe ausgerüstet ist."
-            ],
-            [
-              "City of Dalaran",
-              "Shade of the Archmage verschwindet nicht mehr sofort, wenn der Kampf beginnt."
-            ],
-            [
-              "The Shaper's Terrace",
-              "Poison Shock von Vitrix macht weniger Schaden."
-            ],
-            [
-              "Gegner",
-              "Flussauen: Mosh'gra kann jetzt seltene Beute fallen lassen. Schimmernde Ebene: Eine unter der Welt feststeckende Silithiden-Drohne wurde befreit."
-            ],
-            [
-              "Gegenstände",
-              "Motes of Unstable Magic sind jetzt seelengebunden. Squall-breaker's Potion lässt sich löschen."
-            ],
-            [
-              "Quests",
-              "Fehler in „Stormpike's Deciphering“ (Alteracgebirge), „Hunting for Ectoplasm“ und nach „Rift Away“ in Beutebucht behoben."
-            ]
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard News – WoW: Forever Hotfixes, 19. November 2026",
-          "url": "https://news.blizzard.com/en-gb/article/24315281/wow-forever-hotfixes-november-19-2026"
-        },
-        {
-          "name": "Wowhead Blue Tracker – WoW: Forever Hotfixes, 19. November 2026",
-          "url": "https://www.wowhead.com/forever/blue-tracker/news/us/wow-forever-hotfixes-november-19-2026-world-of-warcraft-blizzard-news-24315281"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "Hotfixes from November 19: Seed Hybridizer is back, Tauren Cultivation improved",
-          "text": "Blizzard released new hotfixes on November 19. The Seed Hybridizer at your camp is active again, but combining seeds can now fail. Tauren Cultivation also works more reliably, Retribution Paladins get the full Holy damage bonus with two-handers, and several dungeon, quest and item bugs were fixed.",
-          "tipp": "When hybridizing seeds, don't start with your most valuable ones – combining can fail now.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Camping, Herbalism & Races",
-              "punkte": [
-                "The Seed Hybridizer is enabled again. Hybridization values were adjusted, and combining seeds can now fail.",
-                "Scarce Herb Seeds can no longer be used in the Seed Hybridizer.",
-                "Tauren: Cultivation now succeeds more reliably on herbs you have the Herbalism skill for, and it now works with Purple Lotus.",
-                "Skyborne: the 10% Honored discount on Apprentice and Journeyman Riding from Genn Fairweather on Zephras Isle is now applied correctly."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Classes, Dungeons, Items & Quests",
-              "kopf": [
-                "Area",
-                "Change"
-              ],
-              "zeilen": [
-                [
-                  "Paladin (Retribution)",
-                  "Two-Handed Weapon Specialization now correctly increases all Holy damage while a two-handed weapon is equipped."
-                ],
-                [
-                  "City of Dalaran",
-                  "Shade of the Archmage no longer despawns right when combat starts."
-                ],
-                [
-                  "The Shaper's Terrace",
-                  "Vitrix's Poison Shock deals less damage."
-                ],
-                [
-                  "Enemies",
-                  "Riverglades: Mosh'gra can now drop rare loot. Shimmering Flats: a Silithid drone stuck under the world was fixed."
-                ],
-                [
-                  "Items",
-                  "Motes of Unstable Magic are now Soulbound. Squall-breaker's Potion can be deleted."
-                ],
-                [
-                  "Quests",
-                  "Fixed issues with \"Stormpike's Deciphering\" (Alterac Mountains), \"Hunting for Ectoplasm\" and after \"Rift Away\" in Booty Bay."
-                ]
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Correctifs du 19 novembre : le Seed Hybridizer revient, la Cultivation des Taurens améliorée",
-          "text": "Blizzard a publié de nouveaux correctifs le 19 novembre. Le Seed Hybridizer du campement est de nouveau actif, mais combiner des graines peut désormais échouer. La Cultivation des Taurens est aussi plus fiable, les Paladins Vindicte profitent pleinement du bonus aux dégâts du Sacré avec une arme à deux mains, et plusieurs bugs de donjons, de quêtes et d'objets ont été corrigés.",
-          "tipp": "Pour croiser des graines, ne commencez pas par vos plus précieuses : la combinaison peut maintenant échouer.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Campement, herboristerie & races",
-              "punkte": [
-                "Le Seed Hybridizer est de nouveau activé. Ses valeurs ont été ajustées et la combinaison de graines peut désormais échouer.",
-                "Les Scarce Herb Seeds ne peuvent plus être utilisées dans le Seed Hybridizer.",
-                "Taurens : Cultivation réussit plus souvent sur les herbes pour lesquelles vous avez le niveau d'herboristerie et fonctionne désormais avec le Lotus pourpre.",
-                "Skyborne : la réduction de 10 % au rang Honoré sur l'équitation apprenti et compagnon chez Genn Fairweather, sur l'île de Zephras, s'applique correctement."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Classes, donjons, objets & quêtes",
-              "kopf": [
-                "Domaine",
-                "Changement"
-              ],
-              "zeilen": [
-                [
-                  "Paladin (Vindicte)",
-                  "Spécialisation Arme à deux mains augmente désormais correctement tous les dégâts du Sacré tant qu'une arme à deux mains est équipée."
-                ],
-                [
-                  "City of Dalaran",
-                  "Shade of the Archmage ne disparaît plus dès le début du combat."
-                ],
-                [
-                  "The Shaper's Terrace",
-                  "Le Poison Shock de Vitrix inflige moins de dégâts."
-                ],
-                [
-                  "Ennemis",
-                  "Riverglades : Mosh'gra peut maintenant laisser du butin rare. Étendues Chatoyantes : un drone silithide coincé sous le monde a été corrigé."
-                ],
-                [
-                  "Objets",
-                  "Les Motes of Unstable Magic sont désormais liées. La Squall-breaker's Potion peut être détruite."
-                ],
-                [
-                  "Quêtes",
-                  "Bugs corrigés pour « Stormpike's Deciphering » (montagnes d'Alterac), « Hunting for Ectoplasm » et après « Rift Away » à Baie-du-Butin."
-                ]
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Correcciones del 19 de noviembre: vuelve el Seed Hybridizer y mejora la Cultivation de los taurens",
-          "text": "Blizzard publicó nuevas correcciones el 19 de noviembre. El Seed Hybridizer del campamento vuelve a funcionar, aunque ahora combinar semillas puede fallar. Además, la Cultivation de los taurens es más fiable, los paladines de Reprensión reciben el bonus completo de daño Sagrado con armas de dos manos y se arreglaron varios errores de mazmorras, misiones y objetos.",
-          "tipp": "Si cruzas semillas, no empieces por las más valiosas: ahora la combinación puede fallar.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Campamento, herboristería y razas",
-              "punkte": [
-                "El Seed Hybridizer vuelve a estar activo. Se han ajustado sus valores y ahora combinar semillas puede fallar.",
-                "Las Scarce Herb Seeds ya no se pueden usar en el Seed Hybridizer.",
-                "Taurens: Cultivation funciona de forma más fiable con hierbas para las que tienes nivel de herboristería y ahora también con Loto púrpura.",
-                "Skyborne: el descuento del 10 % con reputación Honorable en equitación de aprendiz y oficial con Genn Fairweather en la isla de Zephras ya se aplica bien."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Clases, mazmorras, objetos y misiones",
-              "kopf": [
-                "Ámbito",
-                "Cambio"
-              ],
-              "zeilen": [
-                [
-                  "Paladín (Reprensión)",
-                  "Especialización en armas de dos manos ahora aumenta correctamente todo el daño Sagrado mientras llevas un arma de dos manos."
-                ],
-                [
-                  "City of Dalaran",
-                  "Shade of the Archmage ya no desaparece nada más empezar el combate."
-                ],
-                [
-                  "The Shaper's Terrace",
-                  "El Poison Shock de Vitrix inflige menos daño."
-                ],
-                [
-                  "Enemigos",
-                  "Riverglades: Mosh'gra ya puede soltar botín raro. Desierto de Sal: se arregló un dron silítido atascado bajo el mundo."
-                ],
-                [
-                  "Objetos",
-                  "Las Motes of Unstable Magic ahora son ligadas. La Squall-breaker's Potion se puede destruir."
-                ],
-                [
-                  "Misiones",
-                  "Errores corregidos en «Stormpike's Deciphering» (Montañas de Alterac), «Hunting for Ectoplasm» y tras «Rift Away» en Bahía del Botín."
-                ]
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Хотфиксы от 19 ноября: Seed Hybridizer вернулся, Cultivation у тауренов улучшена",
-          "text": "Blizzard выпустила новые хотфиксы 19 ноября. Seed Hybridizer в лагере снова работает, но скрещивание семян теперь может не удаться. Кроме того, Cultivation у тауренов срабатывает надёжнее, паладины «Воздаяния» получают полный бонус к урону от сил Света с двуручным оружием, а также исправлено несколько ошибок в подземельях, заданиях и предметах.",
-          "tipp": "Скрещивая семена, не начинайте с самых ценных – теперь комбинация может провалиться.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Лагерь, травничество и расы",
-              "punkte": [
-                "Seed Hybridizer снова включён. Его значения изменены, и скрещивание семян теперь может закончиться неудачей.",
-                "Scarce Herb Seeds больше нельзя использовать в Seed Hybridizer.",
-                "Таурены: Cultivation надёжнее срабатывает на травах, для которых хватает навыка травничества, и теперь работает с Лиловым лотосом.",
-                "Skyborne: скидка 10 % при «Уважении» на обучение верховой езде (ученик и подмастерье) у Genn Fairweather на острове Зефрас теперь применяется правильно."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Классы, подземелья, предметы и задания",
-              "kopf": [
-                "Раздел",
-                "Изменение"
-              ],
-              "zeilen": [
-                [
-                  "Паладин (Воздаяние)",
-                  "Специализация на двуручном оружии теперь правильно усиливает весь урон от сил Света, пока экипировано двуручное оружие."
-                ],
-                [
-                  "City of Dalaran",
-                  "Shade of the Archmage больше не исчезает сразу после начала боя."
-                ],
-                [
-                  "The Shaper's Terrace",
-                  "Poison Shock у Vitrix наносит меньше урона."
-                ],
-                [
-                  "Противники",
-                  "Riverglades: Mosh'gra теперь может оставлять редкую добычу. Мерцающая равнина: исправлен силитидский трутень, застрявший под миром."
-                ],
-                [
-                  "Предметы",
-                  "Motes of Unstable Magic теперь становятся персональными при получении. Squall-breaker's Potion можно удалить."
-                ],
-                [
-                  "Задания",
-                  "Исправлены ошибки в «Stormpike's Deciphering» (Альтеракские горы), «Hunting for Ectoplasm» и после «Rift Away» в Пиратской Бухте."
-                ]
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-19-15-millionen-charaktere",
-      "datum": "2026-11-19",
-      "kat": "System",
-      "titel": "Über 15 Millionen Charaktere: Blizzard nennt Zahlen zu den ersten zwei Wochen",
-      "text": "Blizzard hat am 18. November auf X eine Bilanz der ersten zwei Wochen von WoW Forever veröffentlicht: Über 15 Millionen Charaktere wurden erstellt und fast 1,5 Milliarden Quests abgeschlossen. Der tödlichste Boss ist bisher Erzmagier Arugal in Burg Schattenfang. Laut Executive Producer Holly Longdale spielen jede Woche mehr Menschen Forever als WoW in den letzten 15 Jahren – genaue Spielerzahlen nennt Blizzard aber nicht.",
-      "tipp": "Arugal in Burg Schattenfang ist der gefährlichste Boss bisher – geh mit voller Gruppe hin und unterbrich seine Zauber, statt allein zu kämpfen.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Die Zahlen der ersten zwei Wochen",
-          "kopf": [
-            "Wert",
-            "Zahl"
-          ],
-          "zeilen": [
-            [
-              "Erstellte Charaktere",
-              "15.160.147"
-            ],
-            [
-              "Abgeschlossene Quests",
-              "1.480.343.357"
-            ],
-            [
-              "Besiegte Gegner",
-              "9.786.925.806"
-            ],
-            [
-              "Gegründete Gilden",
-              "140.764"
-            ],
-            [
-              "Gebildete Gruppen",
-              "71.309.889"
-            ],
-            [
-              "Benutzte Lager-Gegenstände",
-              "28.696.386"
-            ],
-            [
-              "PvP-Siege",
-              "28.938.569"
-            ],
-            [
-              "Spielertode",
-              "196.851.761"
-            ]
-          ]
-        },
-        {
-          "typ": "text",
-          "titel": "Was die Zahlen bedeuten",
-          "text": "Erstellte Charaktere sind nicht gleich Spieler: Viele haben mehrere Charaktere oder nur Namen reserviert. Die Zahlen zeigen aber, dass Forever weiterhin sehr gut läuft. Die ersten Raids starten wie angekündigt am 9. Dezember."
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Wowhead: WoW Forever Continuing to Break Records",
-          "url": "https://www.wowhead.com/forever/news/wow-forever-continuing-to-break-records-with-over-15-million-characters-created-383912"
-        },
-        {
-          "name": "PC Games: WoW Forever bricht alle Rekorde",
-          "url": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-breaks-all-records-Numbers-like-these-havent-been-seen-in-15-years-1560423/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Over 15 million characters: Blizzard shares stats from the first two weeks",
-          "text": "On November 18, Blizzard posted a recap of WoW Forever's first two weeks on X: more than 15 million characters have been created and almost 1.5 billion quests completed. The deadliest boss so far is Archmage Arugal in Shadowfang Keep. According to executive producer Holly Longdale, more people play Forever each week than played WoW at any point in the last 15 years – but Blizzard hasn't shared exact player numbers.",
-          "tipp": "Arugal in Shadowfang Keep is the deadliest boss so far – bring a full group and interrupt his spells instead of fighting him alone.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "The numbers from the first two weeks",
-              "kopf": [
-                "Stat",
-                "Number"
-              ],
-              "zeilen": [
-                [
-                  "Characters created",
-                  "15,160,147"
-                ],
-                [
-                  "Quests completed",
-                  "1,480,343,357"
-                ],
-                [
-                  "Enemies defeated",
-                  "9,786,925,806"
-                ],
-                [
-                  "Guilds created",
-                  "140,764"
-                ],
-                [
-                  "Parties formed",
-                  "71,309,889"
-                ],
-                [
-                  "Camping items used",
-                  "28,696,386"
-                ],
-                [
-                  "PvP kills",
-                  "28,938,569"
-                ],
-                [
-                  "Player deaths",
-                  "196,851,761"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "What the numbers mean",
-              "text": "Characters created are not the same as players: many people have several characters or just reserved names. Still, the numbers show Forever keeps going strong. The first raids open as announced on December 9."
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Plus de 15 millions de personnages : Blizzard dévoile les chiffres des deux premières semaines",
-          "text": "Le 18 novembre, Blizzard a publié sur X un bilan des deux premières semaines de WoW Forever : plus de 15 millions de personnages créés et près de 1,5 milliard de quêtes terminées. Le boss le plus meurtrier pour l'instant est l'archimage Arugal au donjon d'Ombrecroc. Selon la productrice exécutive Holly Longdale, plus de joueurs jouent chaque semaine à Forever qu'à WoW à n'importe quel moment des 15 dernières années – mais Blizzard ne donne pas de chiffres précis.",
-          "tipp": "Arugal au donjon d'Ombrecroc est le boss le plus dangereux pour l'instant – venez en groupe complet et interrompez ses sorts au lieu de l'affronter seul.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Les chiffres des deux premières semaines",
-              "kopf": [
-                "Statistique",
-                "Nombre"
-              ],
-              "zeilen": [
-                [
-                  "Personnages créés",
-                  "15 160 147"
-                ],
-                [
-                  "Quêtes terminées",
-                  "1 480 343 357"
-                ],
-                [
-                  "Ennemis vaincus",
-                  "9 786 925 806"
-                ],
-                [
-                  "Guildes créées",
-                  "140 764"
-                ],
-                [
-                  "Groupes formés",
-                  "71 309 889"
-                ],
-                [
-                  "Objets de campement utilisés",
-                  "28 696 386"
-                ],
-                [
-                  "Victimes en JcJ",
-                  "28 938 569"
-                ],
-                [
-                  "Morts de joueurs",
-                  "196 851 761"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Ce que signifient ces chiffres",
-              "text": "Personnages créés ne veut pas dire joueurs : beaucoup ont plusieurs personnages ou ont juste réservé des noms. Les chiffres montrent quand même que Forever marche toujours très bien. Les premiers raids ouvrent comme prévu le 9 décembre."
-            }
-          ]
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Más de 15 millones de personajes: Blizzard comparte cifras de las dos primeras semanas",
-          "text": "El 18 de noviembre, Blizzard publicó en X un resumen de las dos primeras semanas de WoW Forever: se han creado más de 15 millones de personajes y se han completado casi 1500 millones de misiones. El jefe más mortal hasta ahora es el archimago Arugal en el Castillo de Colmillo Oscuro. Según la productora ejecutiva Holly Longdale, cada semana juegan a Forever más personas que a WoW en cualquier momento de los últimos 15 años, aunque Blizzard no da cifras exactas de jugadores.",
-          "tipp": "Arugal en el Castillo de Colmillo Oscuro es el jefe más peligroso hasta ahora: ve con un grupo completo e interrumpe sus hechizos en vez de luchar solo.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Las cifras de las dos primeras semanas",
-              "kopf": [
-                "Estadística",
-                "Cifra"
-              ],
-              "zeilen": [
-                [
-                  "Personajes creados",
-                  "15.160.147"
-                ],
-                [
-                  "Misiones completadas",
-                  "1.480.343.357"
-                ],
-                [
-                  "Enemigos derrotados",
-                  "9.786.925.806"
-                ],
-                [
-                  "Hermandades creadas",
-                  "140.764"
-                ],
-                [
-                  "Grupos formados",
-                  "71.309.889"
-                ],
-                [
-                  "Objetos de campamento usados",
-                  "28.696.386"
-                ],
-                [
-                  "Muertes JcJ",
-                  "28.938.569"
-                ],
-                [
-                  "Muertes de jugadores",
-                  "196.851.761"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Qué significan las cifras",
-              "text": "Personajes creados no es lo mismo que jugadores: muchos tienen varios personajes o solo han reservado nombres. Aun así, las cifras muestran que Forever sigue funcionando muy bien. Las primeras bandas abren, como se anunció, el 9 de diciembre."
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Более 15 миллионов персонажей: Blizzard поделилась статистикой первых двух недель",
-          "text": "18 ноября Blizzard опубликовала в X итоги первых двух недель WoW Forever: создано более 15 миллионов персонажей и выполнено почти 1,5 миллиарда заданий. Самым смертоносным боссом пока остаётся верховный маг Аругал в Крепости Темного Клыка. По словам исполнительного продюсера Холли Лонгдейл, каждую неделю в Forever играет больше людей, чем в WoW когда-либо за последние 15 лет, – но точное число игроков Blizzard не называет.",
-          "tipp": "Аругал в Крепости Темного Клыка – самый опасный босс на данный момент: идите полной группой и прерывайте его заклинания, а не сражайтесь в одиночку.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Цифры первых двух недель",
-              "kopf": [
-                "Показатель",
-                "Число"
-              ],
-              "zeilen": [
-                [
-                  "Создано персонажей",
-                  "15 160 147"
-                ],
-                [
-                  "Выполнено заданий",
-                  "1 480 343 357"
-                ],
-                [
-                  "Убито противников",
-                  "9 786 925 806"
-                ],
-                [
-                  "Создано гильдий",
-                  "140 764"
-                ],
-                [
-                  "Собрано групп",
-                  "71 309 889"
-                ],
-                [
-                  "Использовано предметов для лагеря",
-                  "28 696 386"
-                ],
-                [
-                  "Убийств в PvP",
-                  "28 938 569"
-                ],
-                [
-                  "Смертей игроков",
-                  "196 851 761"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Что значат эти цифры",
-              "text": "Созданные персонажи – это не то же самое, что игроки: у многих несколько персонажей или просто зарезервированные имена. Тем не менее цифры показывают, что Forever по-прежнему очень популярна. Первые рейды откроются, как и было объявлено, 9 декабря."
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-18-hotfixes-17-november",
-      "datum": "2026-11-18",
-      "kat": "Patch",
-      "titel": "Hotfixes vom 17. November: Obere Schwarzfelsspitze wird härter, Paladin-Tanks setzen auf Zaubermacht",
-      "text": "Blizzard hat am 17. November weitere Hotfixes veröffentlicht. Die Gegner in der Oberen Schwarzfelsspitze hatten laut Blizzard deutlich zu wenig Leben und Schaden und wurden auf das geplante Niveau angehoben. Außerdem gibt das Tank-Dungeonset Soulforge Armor für Paladine jetzt Zaubermacht statt Stärke, dazu kommen viele Fixes für Berufe, Quests, PvP und den Lagerplatz.",
-      "tipp": "Plant ihr die Obere Schwarzfelsspitze, nehmt lieber eine volle, gut ausgerüstete Gruppe mit – sie ist jetzt spürbar schwerer als in den ersten Tagen.",
-      "video": {
-        "youtube": "Pkr-a_WZsdc",
-        "titel": "Spell Power Added to Soulforge Paladin Armor - Item Hotfixes in WoW: Forever"
-      },
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Klassen & Gegenstände",
-          "kopf": [
-            "Bereich",
-            "Änderung"
-          ],
-          "zeilen": [
-            [
-              "Paladin",
-              "Soulforge Armor (aufgewertetes Tank-Dungeonset) hat jetzt Zaubermacht statt Stärke – laut Blizzard sollen Paladin-Tanks Zaubermacht als wichtigsten Schadenswert nutzen."
-            ],
-            [
-              "Schamane",
-              "Schlaghagel verliert keine Stapel mehr, wenn Angriffe des Totems des Windzorns treffen."
-            ],
-            [
-              "Buffs",
-              "Macht von Sturmwind und Segen des Kriegshäuptlings enden beim Tod richtig und wirken nicht mehr auf Nicht-Spieler."
-            ],
-            [
-              "Priester",
-              "Schattenpriester können jetzt die Fackel Night Watchman's Torch tragen."
-            ],
-            [
-              "Stäbe",
-              "Whiteout Staff und Crackling Staff haben jetzt dieselben Werte: 25 Ausdauer, 25 Intelligenz und 74 Zaubermacht."
-            ]
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Dungeons, PvP, Berufe & mehr",
-          "punkte": [
-            "Obere Schwarzfelsspitze: Leben und Schaden der Gegner auf das geplante Niveau angehoben.",
-            "Kriegshymnenschlucht: In den Startbereichen kann man nicht mehr aufsitzen. Die Quests der Schlacht um das Alteractal setzen jetzt Stufe 58 voraus.",
-            "Schmiedekunst: Wer das Rezept Orcish War Leggings aus „The Old Ways“ nie bekommen oder verloren hat, erhält Ersatz bei Sumi.",
-            "Kräuterkunde: Cultivation funktioniert wieder bei Maguskönigskraut. Kürschnerei: Einige eigentlich nicht häutbare Wesen lassen sich nicht mehr häuten.",
-            "Lagerplatz: Auf dem Cozy Sleeping Bag kann man nicht mehr beritten schlafen; er lässt sich an mehr Stellen aufstellen und zeigt die Erholungs-Zone an.",
-            "Shen'dralas: Pylon-Reparaturen und das Kristallherz zählen für die ganze Gruppe, Spectral Iron Ore ist aufspürbar und erscheint öfter.",
-            "Ignorieren-Listen bleiben nach dem Ausloggen erhalten."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard News – WoW: Forever Hotfixes, 17. November 2026",
-          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-17-2026"
-        },
-        {
-          "name": "Blizzard-Forum (US) – Kaivax: Hotfixes 17. November",
-          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-17-2026/2403040/12"
-        },
-        {
-          "name": "Icy Veins – UBRS Buffs, Profession and Camping Improvements",
-          "url": "https://www.icy-veins.com/wow-forever/news/ubrs-buffs-profession-and-camping-improvements-quest-fixes-wow-forever-hotfixes-november-17th/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "Hotfixes from November 17: Upper Blackrock Spire gets harder, Paladin tanks lean on Spell Power",
-          "text": "Blizzard released more hotfixes on November 17. According to Blizzard, enemies in Upper Blackrock Spire had far too little health and damage and have been raised to the intended level. The Paladin tank dungeon set Soulforge Armor now gives Spell Power instead of Strength, plus many fixes for professions, quests, PvP and camping.",
-          "tipp": "If you're planning Upper Blackrock Spire, bring a full, well-geared group – it's noticeably harder than in the first days.",
-          "video_titel": "Spell Power Added to Soulforge Paladin Armor - Item Hotfixes in WoW: Forever",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Classes & items",
-              "kopf": [
-                "Area",
-                "Change"
-              ],
-              "zeilen": [
-                [
-                  "Paladin",
-                  "Soulforge Armor (upgraded tank dungeon set) now has Spell Power instead of Strength – according to Blizzard, Paladin tanks are meant to use Spell Power as their main damage stat."
-                ],
-                [
-                  "Shaman",
-                  "Flurry no longer loses stacks when Windfury Totem attacks hit."
-                ],
-                [
-                  "Buffs",
-                  "Might of Stormwind and Warchief's Blessing now end properly on death and no longer apply to non-players."
-                ],
-                [
-                  "Priest",
-                  "Shadow Priests can now equip the Night Watchman's Torch."
-                ],
-                [
-                  "Staves",
-                  "Whiteout Staff and Crackling Staff now have the same stats: 25 Stamina, 25 Intellect and 74 Spell Power."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Dungeons, PvP, professions & more",
-              "punkte": [
-                "Upper Blackrock Spire: enemy health and damage raised to the intended level.",
-                "Warsong Gulch: you can no longer mount in the starting rooms. Battle for Alterac Valley quests now require level 58.",
-                "Blacksmithing: if you never got or lost the Orcish War Leggings recipe from \"The Old Ways\", Sumi gives you a replacement.",
-                "Herbalism: Cultivation works on Mageroyal again. Skinning: a few creatures that shouldn't be skinnable can no longer be skinned.",
-                "Camping: you can no longer sleep on the Cozy Sleeping Bag while mounted; it can be placed in more spots and shows the resting area.",
-                "Shen'dralas: pylon repairs and the crystal heart count for the whole party, Spectral Iron Ore can be tracked and spawns more often.",
-                "Ignore lists now persist after logging out."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Correctifs du 17 novembre : le Pic Rochenoire supérieur devient plus dur, les paladins tanks misent sur la puissance des sorts",
-          "text": "Blizzard a publié de nouveaux correctifs le 17 novembre. Selon Blizzard, les ennemis du Pic Rochenoire supérieur avaient beaucoup trop peu de vie et de dégâts ; ils ont été remontés au niveau prévu. L'ensemble de donjon tank Soulforge Armor des paladins donne désormais de la puissance des sorts au lieu de la force, avec en plus de nombreux correctifs pour les métiers, les quêtes, le JcJ et le camp.",
-          "tipp": "Si vous prévoyez le Pic Rochenoire supérieur, partez avec un groupe complet et bien équipé – il est nettement plus dur que les premiers jours.",
-          "video_titel": "Spell Power Added to Soulforge Paladin Armor - Item Hotfixes in WoW: Forever",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Classes et objets",
-              "kopf": [
-                "Domaine",
-                "Changement"
-              ],
-              "zeilen": [
-                [
-                  "Paladin",
-                  "Soulforge Armor (ensemble de donjon tank amélioré) donne maintenant de la puissance des sorts au lieu de la force – selon Blizzard, les paladins tanks doivent utiliser la puissance des sorts comme principale statistique de dégâts."
-                ],
-                [
-                  "Chaman",
-                  "Rafale ne perd plus de charges quand les attaques du Totem Furie-des-vents touchent."
-                ],
-                [
-                  "Buffs",
-                  "Puissance de Hurlevent et Bénédiction du chef de guerre se dissipent correctement à la mort et ne s'appliquent plus aux non-joueurs."
-                ],
-                [
-                  "Prêtre",
-                  "Les prêtres Ombre peuvent maintenant équiper la Night Watchman's Torch."
-                ],
-                [
-                  "Bâtons",
-                  "Whiteout Staff et Crackling Staff ont désormais les mêmes stats : 25 Endurance, 25 Intelligence et 74 puissance des sorts."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Donjons, JcJ, métiers et plus",
-              "punkte": [
-                "Pic Rochenoire supérieur : vie et dégâts des ennemis remontés au niveau prévu.",
-                "Goulet des Chanteguerres : impossible de monter sur sa monture dans les salles de départ. Les quêtes de la bataille de la vallée d'Alterac exigent désormais le niveau 58.",
-                "Forge : si vous n'avez jamais reçu ou avez perdu la recette Orcish War Leggings de « The Old Ways », Sumi vous en donne une nouvelle.",
-                "Herboristerie : Cultivation fonctionne à nouveau sur la Mage royal. Dépeçage : quelques créatures qui ne devraient pas l'être ne peuvent plus être dépecées.",
-                "Camp : impossible de dormir sur le Cozy Sleeping Bag en étant monté ; il peut être posé à plus d'endroits et affiche la zone de repos.",
-                "Shen'dralas : les réparations de pylônes et le cœur de cristal comptent pour tout le groupe, le Spectral Iron Ore peut être pisté et apparaît plus souvent.",
-                "Les listes d'ignorés sont conservées après la déconnexion."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Hotfixes del 17 de noviembre: Cumbre de Roca Negra Superior más difícil, los paladines tanque apuestan por el poder con hechizos",
-          "text": "Blizzard publicó más hotfixes el 17 de noviembre. Según Blizzard, los enemigos de Cumbre de Roca Negra Superior tenían demasiada poca salud y daño, y se han subido al nivel previsto. El conjunto de mazmorra de tanque Soulforge Armor del paladín ahora da poder con hechizos en lugar de fuerza, además de muchas correcciones para profesiones, misiones, JcJ y el campamento.",
-          "tipp": "Si vas a Cumbre de Roca Negra Superior, lleva un grupo completo y bien equipado: ahora es bastante más difícil que los primeros días.",
-          "video_titel": "Spell Power Added to Soulforge Paladin Armor - Item Hotfixes in WoW: Forever",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Clases y objetos",
-              "kopf": [
-                "Área",
-                "Cambio"
-              ],
-              "zeilen": [
-                [
-                  "Paladín",
-                  "Soulforge Armor (conjunto de mazmorra de tanque mejorado) ahora tiene poder con hechizos en lugar de fuerza; según Blizzard, los paladines tanque deben usar el poder con hechizos como estadística principal de daño."
-                ],
-                [
-                  "Chamán",
-                  "Ráfaga (Flurry) ya no pierde acumulaciones cuando aciertan los ataques del Tótem Viento Furioso."
-                ],
-                [
-                  "Bufos",
-                  "Poderío de Ventormenta y Bendición del Jefe de Guerra terminan correctamente al morir y ya no afectan a quienes no son jugadores."
-                ],
-                [
-                  "Sacerdote",
-                  "Los sacerdotes de Sombra ya pueden equipar la Night Watchman's Torch."
-                ],
-                [
-                  "Bastones",
-                  "Whiteout Staff y Crackling Staff ahora tienen las mismas estadísticas: 25 de aguante, 25 de intelecto y 74 de poder con hechizos."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Mazmorras, JcJ, profesiones y más",
-              "punkte": [
-                "Cumbre de Roca Negra Superior: salud y daño de los enemigos subidos al nivel previsto.",
-                "Garganta Grito de Guerra: ya no se puede montar en las salas iniciales. Las misiones de la Batalla del Valle de Alterac ahora requieren nivel 58.",
-                "Herrería: si nunca recibiste o perdiste la receta Orcish War Leggings de «The Old Ways», Sumi te da una nueva.",
-                "Herboristería: Cultivation vuelve a funcionar con Marregal. Desuello: algunas criaturas que no deberían poder desollarse ya no se pueden desollar.",
-                "Campamento: ya no se puede dormir montado en el Cozy Sleeping Bag; se puede colocar en más sitios y muestra la zona de descanso.",
-                "Shen'dralas: las reparaciones de pilones y el corazón de cristal cuentan para todo el grupo; el Spectral Iron Ore se puede rastrear y aparece más a menudo.",
-                "Las listas de ignorados se conservan al cerrar sesión."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Хотфиксы от 17 ноября: Верхняя часть пика Черной горы стала сложнее, паладины-танки делают ставку на силу заклинаний",
-          "text": "17 ноября Blizzard выпустила новые хотфиксы. По словам Blizzard, у противников в Верхней части пика Черной горы было слишком мало здоровья и урона – теперь они подняты до запланированного уровня. Танковый подземельный комплект паладина Soulforge Armor теперь даёт силу заклинаний вместо силы, а также вышло много исправлений для профессий, заданий, PvP и лагеря.",
-          "tipp": "Если собираетесь в Верхнюю часть пика Черной горы, берите полную и хорошо одетую группу – теперь там заметно сложнее, чем в первые дни.",
-          "video_titel": "Spell Power Added to Soulforge Paladin Armor - Item Hotfixes in WoW: Forever",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Классы и предметы",
-              "kopf": [
-                "Область",
-                "Изменение"
-              ],
-              "zeilen": [
-                [
-                  "Паладин",
-                  "Soulforge Armor (улучшенный танковый комплект из подземелий) теперь даёт силу заклинаний вместо силы – по словам Blizzard, паладины-танки должны использовать силу заклинаний как основную характеристику урона."
-                ],
-                [
-                  "Шаман",
-                  "Шквал больше не теряет заряды, когда попадают атаки тотема неистовства ветра."
-                ],
-                [
-                  "Баффы",
-                  "Мощь Штормграда и Благословение вождя корректно спадают при смерти и больше не действуют на неигровых персонажей."
-                ],
-                [
-                  "Жрец",
-                  "Жрецы тьмы теперь могут экипировать Night Watchman's Torch."
-                ],
-                [
-                  "Посохи",
-                  "Whiteout Staff и Crackling Staff теперь имеют одинаковые характеристики: 25 выносливости, 25 интеллекта и 74 силы заклинаний."
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Подземелья, PvP, профессии и прочее",
-              "punkte": [
-                "Верхняя часть пика Черной горы: здоровье и урон противников подняты до запланированного уровня.",
-                "Ущелье Песни Войны: в стартовых комнатах больше нельзя сесть на средство передвижения. Задания битвы за Альтеракскую долину теперь требуют 58-го уровня.",
-                "Кузнечное дело: если вы так и не получили или потеряли рецепт Orcish War Leggings из «The Old Ways», Суми выдаст замену.",
-                "Травничество: Cultivation снова работает на магорозе. Снятие шкур: с некоторых существ, с которых не должно сниматься, шкуры больше не снимаются.",
-                "Лагерь: на Cozy Sleeping Bag больше нельзя спать верхом; его можно ставить в большем числе мест, и он показывает зону отдыха.",
-                "Шен'драла: починка пилонов и кристальное сердце засчитываются всей группе, Spectral Iron Ore можно отслеживать, и он появляется чаще.",
-                "Списки игнорируемых сохраняются после выхода из игры."
               ]
             }
           ]
