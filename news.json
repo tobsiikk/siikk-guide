@@ -1,12 +1,108 @@
 {
-  "stand": "2026-12-24",
+  "stand": "2026-12-25",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-25-begleiter-angriffskraft-kreaturtyp",
+      "datum": "2026-12-25",
+      "kat": "Klassen",
+      "top": true,
+      "titel": "Begleiter von Jägern und Hexenmeistern erben jetzt Boni gegen Kreaturtypen – laut Fanseiten",
+      "text": "Laut der Fanseite ForeverChanges, die Spieldaten ausliest (nicht von Blizzard bestätigt, keine Hotfixnotiz), gab es am 23. Dezember einen stillen Hotfix: Jäger-Begleiter und der Falke aus dem Talent Summon Hawk übernehmen jetzt eure Angriffskraft gegen bestimmte Kreaturtypen, etwa den Bonus von Beastslayer gegen Wildtiere. Auch Dämonen von Hexenmeistern erhalten nun eure Angriffskraft und Zauberschaden gegen bestimmte Kreaturtypen, zum Beispiel den Bonus von Argent Avenger gegen Untote.",
+      "tipp": "Wer als Jäger oder Hexenmeister Ausrüstung mit Bonus gegen Untote oder Wildtiere hat, profitiert jetzt doppelt – vorerst aber mit Vorbehalt, bis Blizzard es bestätigt.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "ForeverChanges: WoW Forever patch notes (December 23)",
+          "url": "https://foreverchanges.pro/patch-notes"
+        },
+        {
+          "name": "wowsims/forever: Pets do not inherit the owner's bonuses against creature types (hotfix push 115243)",
+          "url": "https://github.com/wowsims/forever/issues/1802"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Classes",
+          "titel": "Hunter and Warlock pets now inherit bonuses against creature types – according to fan sites",
+          "text": "According to the fan site ForeverChanges, which reads game data (not confirmed by Blizzard, no hotfix note), a silent hotfix went out on December 23: Hunter pets and the hawk from the Summon Hawk talent now share your attack power against certain creature types, such as Beastslayer's bonus against Beasts. Warlock demons now also receive your attack power and spell damage against certain creature types, for example Argent Avenger's bonus against Undead.",
+          "tipp": "If you play a Hunter or Warlock with gear that gives a bonus against Undead or Beasts, you now benefit twice – but treat it with caution until Blizzard confirms it.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Classes",
+          "titel": "Les familiers des chasseurs et démonistes héritent désormais des bonus contre les types de créatures – selon des sites de fans",
+          "text": "Selon le site de fans ForeverChanges, qui lit les données du jeu (non confirmé par Blizzard, aucune note de correctif), un correctif discret a été déployé le 23 décembre : les familiers de chasseur et le faucon du talent Summon Hawk profitent maintenant de votre puissance d'attaque contre certains types de créatures, comme le bonus de Beastslayer contre les bêtes. Les démons des démonistes reçoivent aussi votre puissance d'attaque et vos dégâts des sorts contre certains types de créatures, par exemple le bonus d'Argent Avenger contre les morts-vivants.",
+          "tipp": "Si vous jouez chasseur ou démoniste avec de l'équipement donnant un bonus contre les morts-vivants ou les bêtes, vous en profitez désormais deux fois – mais avec prudence tant que Blizzard ne l'a pas confirmé.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Clases",
+          "titel": "Las mascotas de cazadores y brujos ahora heredan las bonificaciones contra tipos de criatura – según webs de fans",
+          "text": "Según la web de fans ForeverChanges, que lee los datos del juego (no confirmado por Blizzard, sin nota de hotfix), el 23 de diciembre llegó un hotfix silencioso: las mascotas de cazador y el halcón del talento Summon Hawk ahora comparten tu poder de ataque contra ciertos tipos de criatura, como la bonificación de Beastslayer contra bestias. Los demonios de los brujos también reciben ahora tu poder de ataque y tu daño con hechizos contra ciertos tipos de criatura, por ejemplo la bonificación de Argent Avenger contra no-muertos.",
+          "tipp": "Si juegas cazador o brujo con equipo que da bonificación contra no-muertos o bestias, ahora te beneficias el doble – pero con cautela hasta que Blizzard lo confirme.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "Классы",
+          "titel": "Питомцы охотников и чернокнижников теперь получают бонусы против типов существ – по данным фан-сайтов",
+          "text": "По данным фан-сайта ForeverChanges, который считывает игровые данные (не подтверждено Blizzard, в списке хотфиксов нет), 23 декабря вышел тихий хотфикс: питомцы охотников и ястреб из таланта Summon Hawk теперь получают вашу силу атаки против определённых типов существ, например бонус Beastslayer против зверей. Демоны чернокнижников теперь тоже получают вашу силу атаки и силу заклинаний против определённых типов существ, например бонус Argent Avenger против нежити.",
+          "tipp": "Если вы играете охотником или чернокнижником и у вас есть экипировка с бонусом против нежити или зверей, теперь она работает вдвойне – но пока с оговоркой, до подтверждения от Blizzard.",
+          "inhalt": []
+        }
+      }
+    },
+    {
+      "id": "2026-12-25-shapers-terrace-kristalle-transmutieren",
+      "datum": "2026-12-25",
+      "kat": "Dungeons",
+      "titel": "Gold mit Kristallen: In Shaper's Terrace billige Kristalle in wertvolle umwandeln – laut Warcraft Tavern",
+      "text": "Laut Warcraft Tavern (Spielertipp, keine Blizzard-Angabe) gibt der Dungeon Shaper's Terrace den farbigen Kraftkristallen aus dem Krater von Un'Goro einen neuen Nutzen: Am Achromatic Crystal lassen sich günstige Kristalle in andere Farben umwandeln, die im Auktionshaus mehr Gold bringen. Dafür kämpft man sich an Sumpfelementaren und Teerschlammen vorbei; Schattenpriester schaffen das laut der Seite allein. Der Gewinn soll derzeit etwa beim Doppelten des Einsatzes liegen, hängt aber stark von der Wirtschaft eures Servers ab.",
+      "tipp": "Vor dem Umwandeln kurz die Auktionshauspreise der Kristallfarben auf eurem Server vergleichen – sonst lohnt sich der Weg nicht.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Warcraft Tavern: Transmute Crystals for Gold in Shaper's Terrace in WoW Forever",
+          "url": "https://www.warcrafttavern.com/forever/news/transmute-crystals-for-gold-in-shapers-terrace-in-wow-forever/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Dungeons",
+          "titel": "Gold from crystals: turn cheap crystals into valuable ones in Shaper's Terrace – according to Warcraft Tavern",
+          "text": "According to Warcraft Tavern (a player tip, not a Blizzard statement), the Shaper's Terrace dungeon gives the colored power crystals from Un'Goro Crater a new use: at the Achromatic Crystal you can transmute cheap crystals into other colors that sell for more gold on the Auction House. To get there you fight past bog elementals and tar oozes; according to the site, Shadow Priests can do it solo. The profit is said to be roughly double your investment right now, but it depends heavily on your server's economy.",
+          "tipp": "Before transmuting, quickly compare the Auction House prices of the crystal colors on your server – otherwise the trip isn't worth it.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Donjons",
+          "titel": "De l'or avec des cristaux : transformer des cristaux bon marché en cristaux précieux à Shaper's Terrace – selon Warcraft Tavern",
+          "text": "Selon Warcraft Tavern (astuce de joueurs, pas une information de Blizzard), le donjon Shaper's Terrace donne une nouvelle utilité aux cristaux de puissance colorés du cratère d'Un'Goro : à l'Achromatic Crystal, on peut transmuter des cristaux bon marché en d'autres couleurs qui se vendent plus cher à l'hôtel des ventes. Pour y arriver, il faut passer des élémentaires des marais et des limons de goudron ; selon le site, les prêtres Ombre y arrivent seuls. Le gain serait actuellement d'environ le double de la mise, mais dépend fortement de l'économie de votre serveur.",
+          "tipp": "Avant de transmuter, comparez rapidement les prix des couleurs de cristaux à l'hôtel des ventes de votre serveur – sinon le trajet ne vaut pas le coup.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Mazmorras",
+          "titel": "Oro con cristales: convierte cristales baratos en valiosos en Shaper's Terrace – según Warcraft Tavern",
+          "text": "Según Warcraft Tavern (un consejo de jugadores, no un dato de Blizzard), la mazmorra Shaper's Terrace da un nuevo uso a los cristales de poder de colores del Cráter de Un'Goro: en el Achromatic Crystal se pueden transmutar cristales baratos en otros colores que se venden por más oro en la casa de subastas. Para llegar hay que abrirse paso entre elementales de pantano y babosas de alquitrán; según la web, los sacerdotes de Sombra pueden hacerlo en solitario. La ganancia sería ahora de aproximadamente el doble de la inversión, aunque depende mucho de la economía de tu reino.",
+          "tipp": "Antes de transmutar, compara rápido los precios de los colores de cristal en la casa de subastas de tu reino – si no, no compensa el viaje.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "Подземелья",
+          "titel": "Золото из кристаллов: дешёвые кристаллы превращаются в ценные в Shaper's Terrace – по данным Warcraft Tavern",
+          "text": "По данным Warcraft Tavern (совет игроков, не информация от Blizzard), подземелье Shaper's Terrace даёт новое применение цветным кристаллам силы из кратера Ун'Горо: у Achromatic Crystal можно трансмутировать дешёвые кристаллы в другие цвета, которые дороже продаются на аукционе. Чтобы туда добраться, нужно пробиться через болотных элементалей и смоляных слизней; по словам сайта, жрецы Тьмы справляются в одиночку. Прибыль сейчас якобы примерно вдвое превышает вложения, но сильно зависит от экономики вашего сервера.",
+          "tipp": "Перед трансмутацией быстро сравните цены на кристаллы разных цветов на аукционе вашего сервера – иначе поход не окупится.",
+          "inhalt": []
+        }
+      }
+    },
     {
       "id": "2026-12-24-dragonbreath-chili-oele-zaubermacht",
       "datum": "2026-12-24",
       "kat": "Patch",
-      "top": true,
       "titel": "Dragonbreath Chili und Öle profitieren nicht mehr von Zaubermacht – laut Wowhead",
       "text": "Laut Wowhead (in den Blizzard-Hotfixnotizen bisher nicht aufgeführt) wurde mit den neuesten Hotfixes bei mehreren Verbrauchsgütern der Zaubermacht-Bonus entfernt: Der Schaden von Dragonbreath Chili, Shadow Oil, Frost Oil und Arcane Infused Gem steigt nicht mehr mit eurer Zaubermacht. Auch einige Effekte von Gegenständen und Sets sind betroffen. Laut Wowhead zielt das vor allem auf Nahkämpfer, die Zaubermacht nutzen, etwa Verstärker-Schamanen sowie Schutz- und Vergeltungspaladine.",
       "tipp": "Spielt ihr Verstärker oder Paladin und habt Chili oder Öle auf Vorrat, rechnet mit weniger Bonusschaden – vor dem nächsten Großeinkauf lieber kurz abwarten.",
@@ -10079,426 +10175,6 @@
                 "По словам игроков, групповая очередь работала нормально.",
                 "Некоторые игроки также сообщают о пропавшей чести или замороженных очках ранга – вернут ли потерянную честь, Blizzard не сообщила.",
                 "Причина и исправление – по данным PC Games Hardware (со ссылкой на форум Blizzard); официального списка всех изменений от 25 ноября поначалу не было."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-25-schliesskassetten-vorschau",
-      "datum": "2026-11-25",
-      "kat": "System",
-      "titel": "Schließkassetten: Reinschauen ist vorerst abgeschaltet – Blizzard will es zurückbringen",
-      "text": "Mit einem Hotfix am Wochenende hat Blizzard geändert, dass sich Schließkassetten nicht mehr nur ansehen lassen – der Inhalt landet sofort in den Taschen. Blizzard nennt das eine vorübergehende Maßnahme und arbeitet an einem richtigen Fix, der Reinschauen und teilweises Plündern wieder erlaubt; einen Termin gibt es noch nicht. Laut Wowhead (nicht von Blizzard bestätigt) richtet sich die Änderung sehr wahrscheinlich gegen einen Exploit, mit dem Schurken den Inhalt von Kassetten neu auswürfeln konnten.",
-      "tipp": "Öffne Schließkassetten nur mit genug freiem Taschenplatz – der Inhalt wandert derzeit direkt in deine Taschen.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Das ändert sich",
-          "punkte": [
-            "Schließkassetten lassen sich nicht mehr nur ansehen: Beim Öffnen kommt der Inhalt direkt in die Taschen.",
-            "Nebenwirkung laut Wowhead: „Junkboxes“ kann man nicht mehr teilweise plündern und dann abgeben.",
-            "Blizzard: Es ist nur vorübergehend, ein richtiger Fix soll Reinschauen und teilweises Plündern zurückbringen – ohne Termin.",
-            "Den Grund hat Blizzard nicht genannt; laut Wowhead ging es um einen Exploit zum Neuauswürfeln des Inhalts."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Wowhead – Blizzard Announces Lockbox Change is Temporary in WoW: Forever",
-          "url": "https://www.wowhead.com/forever/news/blizzard-announces-lockbox-change-is-temporary-and-peeking-inside-lockboxes-will-383963"
-        },
-        {
-          "name": "Icy Veins – Your WoW Forever Lockboxes Will Get Peeking and Partial Looting Back",
-          "url": "https://www.icy-veins.com/wow-forever/news/your-wow-forever-lockboxes-will-get-peeking-and-partial-looting-back-blizzard-says/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "Lockboxes: peeking is disabled for now – Blizzard plans to bring it back",
-          "text": "With a hotfix over the weekend, Blizzard changed lockboxes so you can no longer just look inside – the contents go straight into your bags. Blizzard calls this a temporary measure and is working on a proper fix that restores peeking and partial looting; there's no date yet. According to Wowhead (not confirmed by Blizzard), the change is very likely aimed at an exploit that let rogues reroll lockbox contents.",
-          "tipp": "Only open lockboxes with enough free bag space – the contents currently go straight into your bags.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "What changes",
-              "punkte": [
-                "Lockboxes can no longer just be peeked into: opening one puts the contents directly into your bags.",
-                "Side effect according to Wowhead: \"Junkboxes\" can no longer be partially looted and then turned in.",
-                "Blizzard: this is only temporary, a proper fix should bring back peeking and partial looting – no date given.",
-                "Blizzard didn't give a reason; according to Wowhead it was about an exploit for rerolling the contents."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "Coffrets : impossible d'y jeter un œil pour l'instant – Blizzard veut rétablir la fonction",
-          "text": "Avec un correctif ce week-end, Blizzard a fait en sorte qu'on ne puisse plus simplement regarder dans les coffrets – le contenu va directement dans les sacs. Blizzard parle d'une mesure temporaire et prépare un vrai correctif qui rétablira la consultation et le butin partiel ; pas encore de date. Selon Wowhead (non confirmé par Blizzard), le changement vise très probablement un exploit permettant aux voleurs de relancer le contenu des coffrets.",
-          "tipp": "N'ouvre tes coffrets qu'avec assez de place dans tes sacs – le contenu y va directement en ce moment.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Ce qui change",
-              "punkte": [
-                "On ne peut plus simplement regarder dans les coffrets : à l'ouverture, le contenu va directement dans les sacs.",
-                "Effet secondaire selon Wowhead : on ne peut plus piller partiellement les « Junkboxes » puis les rendre.",
-                "Blizzard : c'est seulement temporaire, un vrai correctif doit rétablir la consultation et le butin partiel – sans date.",
-                "Blizzard n'a pas donné de raison ; selon Wowhead, il s'agissait d'un exploit pour relancer le contenu."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "Cajas fuertes: de momento no se puede mirar dentro – Blizzard quiere recuperarlo",
-          "text": "Con un hotfix durante el fin de semana, Blizzard cambió las cajas fuertes para que ya no se pueda solo mirar dentro – el contenido va directamente a las bolsas. Blizzard lo llama una medida temporal y trabaja en un arreglo de verdad que permita volver a mirar y saquear parcialmente; aún no hay fecha. Según Wowhead (no confirmado por Blizzard), el cambio va muy probablemente dirigido contra un exploit con el que los pícaros podían volver a sortear el contenido.",
-          "tipp": "Abre las cajas fuertes solo con espacio libre en las bolsas – ahora mismo el contenido va directamente a ellas.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Qué cambia",
-              "punkte": [
-                "Ya no se puede solo mirar dentro de las cajas fuertes: al abrirlas, el contenido va directamente a las bolsas.",
-                "Efecto secundario según Wowhead: las \"Junkboxes\" ya no se pueden saquear parcialmente y luego entregar.",
-                "Blizzard: es solo temporal, un arreglo de verdad devolverá la opción de mirar y saquear parcialmente – sin fecha.",
-                "Blizzard no dio el motivo; según Wowhead se trataba de un exploit para volver a sortear el contenido."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "Сейфы: заглянуть внутрь пока нельзя – Blizzard обещает вернуть эту возможность",
-          "text": "Хотфиксом на выходных Blizzard изменила сейфы: просто посмотреть содержимое больше нельзя – оно сразу попадает в сумки. Blizzard называет это временной мерой и готовит полноценное исправление, которое вернёт просмотр и частичный сбор добычи; сроков пока нет. По данным Wowhead (не подтверждено Blizzard), изменение, скорее всего, направлено против эксплойта, позволявшего разбойникам перебрасывать содержимое сейфов.",
-          "tipp": "Открывай сейфы только при наличии свободного места в сумках – сейчас содержимое сразу попадает туда.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Что меняется",
-              "punkte": [
-                "Просто заглянуть в сейф больше нельзя: при открытии содержимое сразу попадает в сумки.",
-                "Побочный эффект по данным Wowhead: «Junkboxes» больше нельзя частично облутать и затем сдать.",
-                "Blizzard: это временно, полноценное исправление вернёт просмотр и частичный сбор добычи – без сроков.",
-                "Причину Blizzard не назвала; по данным Wowhead, речь шла об эксплойте для переброса содержимого."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-24-hotfixes-23-november",
-      "datum": "2026-11-24",
-      "kat": "Patch",
-      "titel": "Hotfixes vom 23. November: Weltbuffs bleiben beim Gebietswechsel, Tödlicher Stoß nur noch mit Talent",
-      "text": "Blizzard hat neue Hotfixes für WoW Forever vom 23. November veröffentlicht. Weltbuffs verschwinden beim Gebietswechsel nicht mehr, und die Buffs vom Dunkelmond-Jahrmarkt sowie Fengus' Ferocity gaben doppelt so viel wie geplant. Dazu kommen Klassenkorrekturen für Druiden, Priester, Hexenmeister und Krieger sowie viele Fehlerbehebungen bei Kochkunst und Quests.",
-      "tipp": "Weltbuffs halten jetzt auch beim Gebietswechsel – hol sie dir und quest in Ruhe weiter, sie fallen erst beim Betreten eines Raids ab.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Wichtigste Änderungen",
-          "punkte": [
-            "Weltbuffs: Sie verschwinden beim Gebietswechsel nicht mehr – nur noch beim Betreten eines Raids.",
-            "Fengus' Ferocity und die Buffs vom Dunkelmond-Jahrmarkt gaben doppelt so viel wie geplant. Das ist jetzt korrigiert.",
-            "Einige Zauber und Fähigkeiten lösten öfter Waffeneffekte aus als vorgesehen. Behoben.",
-            "Uldaman: Der Obsidian Sentinel lässt wieder Beute fallen."
-          ]
-        },
-        {
-          "typ": "tabelle",
-          "titel": "Klassen, Berufe & Quests",
-          "kopf": [
-            "Bereich",
-            "Änderung"
-          ],
-          "zeilen": [
-            [
-              "Druide",
-              "Der 4-Teile-Bonus von Feralheart gibt jetzt richtig 4 Energie pro Sekunde für 5 Sekunden."
-            ],
-            [
-              "Priester",
-              "Gedankensicht löst keine Effekte mehr aus. Schatten: Dunkle Inspiration* gibt über Gedankenschinden den richtigen Willenskraft-Bonus, Züchtigung geht jetzt auch in Schattengestalt."
-            ],
-            [
-              "Hexenmeister (Zerstörung)",
-              "Intensität wirkt jetzt auch auf Verbrennen (Incinerate)."
-            ],
-            [
-              "Krieger",
-              "Tödlicher Stoß ließ sich ohne Talentpunkt aus dem Zauberbuch nutzen. Er bleibt im Zauberbuch, geht aber nur noch mit dem Talent."
-            ],
-            [
-              "Kochkunst",
-              "Muschel-Gerichte (z. B. Boiled Clams, Clam Chowder, Giant Clam Scorcho) geben jetzt den richtigen „Satt“-Bonus und stehen unter Ausdauer-Essen. Murloc Fin Soup wurde eine Stufe stärker."
-            ],
-            [
-              "Ingenieurskunst & Lederverarbeitung",
-              "Die Renewal-Gift-Gegenstände zeigen wieder ihr Symbol, „The Mortar: Reloaded“ lernt man zusammen mit „Goblin Mortar“, Pattern: Centaur Hoofwarmers ist wieder erlernbar."
-            ],
-            [
-              "Quests & Gegenstände",
-              "Sumpfland: „For Further Study“ hat Belohnungen, „Uncovering the Past“ und „Gleaning Our Future“ geben Ruf bei Eisenschmiede. Flussauen*: Begleitquest „Dunston Checks Out“ repariert. Filcher's Cowl hat keine Stufenanforderung mehr."
-            ],
-            [
-              "Völker",
-              "Die Irrwisch-Gestalt ließ sich auf lebende Spieler wirken. Behoben."
-            ]
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard News – WoW: Forever Hotfixes, 23. November 2026",
-          "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281"
-        },
-        {
-          "name": "Wowhead – Class and Profession Bug Fixes: WoW Forever Hotfixes for November 23, 2026",
-          "url": "https://www.wowhead.com/forever/news/class-and-profession-bug-fixes-wow-forever-hotfixes-for-november-23-2026-383972"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "Hotfixes from November 23: world buffs survive zone changes, Mortal Strike now needs the talent",
-          "text": "Blizzard has released new WoW Forever hotfixes dated November 23. World buffs no longer drop when you change zones, and Darkmoon Faire buffs and Fengus' Ferocity were giving twice the intended power. There are also class fixes for Druids, Priests, Warlocks and Warriors as well as many cooking and quest fixes.",
-          "tipp": "World buffs now last through zone changes – pick them up and quest on for a while, they only drop when you enter a raid.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Key changes",
-              "punkte": [
-                "World buffs: they no longer drop when you change zones – only when you enter a raid.",
-                "Fengus' Ferocity and the Darkmoon Faire buffs were giving twice the intended power. This has been corrected.",
-                "Some spells and abilities triggered weapon procs more often than intended. Fixed.",
-                "Uldaman: the Obsidian Sentinel drops loot again."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Classes, professions & quests",
-              "kopf": [
-                "Area",
-                "Change"
-              ],
-              "zeilen": [
-                [
-                  "Druid",
-                  "The Feralheart 4-piece bonus now correctly grants 4 Energy per second for 5 seconds."
-                ],
-                [
-                  "Priest",
-                  "Mind Vision no longer triggers effects. Shadow: Dark Inspiration* now grants the correct Spirit bonus via Mind Flay, and Chastise can now be used in Shadowform."
-                ],
-                [
-                  "Warlock (Destruction)",
-                  "Intensity now also works on Incinerate."
-                ],
-                [
-                  "Warrior",
-                  "Mortal Strike could be used from the spellbook without the talent point. It stays in the spellbook but now only works with the talent."
-                ],
-                [
-                  "Cooking",
-                  "Clam dishes (e.g. Boiled Clams, Clam Chowder, Giant Clam Scorcho) now give the correct Well Fed bonus and are listed under Stamina food. Murloc Fin Soup was moved up one food tier."
-                ],
-                [
-                  "Engineering & Leatherworking",
-                  "The Renewal Gift items show their icon again, \"The Mortar: Reloaded\" is learned together with \"Goblin Mortar\", and Pattern: Centaur Hoofwarmers can be learned again."
-                ],
-                [
-                  "Quests & items",
-                  "Wetlands: \"For Further Study\" has rewards, \"Uncovering the Past\" and \"Gleaning Our Future\" give Ironforge reputation. Riverglades*: escort quest \"Dunston Checks Out\" fixed. Filcher's Cowl no longer has a level requirement."
-                ],
-                [
-                  "Races",
-                  "Wisp Form could be applied to living players. Fixed."
-                ]
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Correctifs du 23 novembre : les buffs mondiaux résistent aux changements de zone, Frappe mortelle exige le talent",
-          "text": "Blizzard a publié de nouveaux correctifs pour WoW Forever datés du 23 novembre. Les buffs mondiaux ne disparaissent plus quand on change de zone, et les buffs de la foire de Sombrelune ainsi que Fengus' Ferocity donnaient deux fois trop de puissance. Il y a aussi des corrections pour les druides, prêtres, démonistes et guerriers, ainsi que de nombreux correctifs de cuisine et de quêtes.",
-          "tipp": "Les buffs mondiaux tiennent désormais aux changements de zone – récupérez-les et continuez à quêter, ils ne tombent qu'en entrant dans un raid.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Principaux changements",
-              "punkte": [
-                "Buffs mondiaux : ils ne disparaissent plus lors d'un changement de zone – seulement en entrant dans un raid.",
-                "Fengus' Ferocity et les buffs de la foire de Sombrelune donnaient deux fois trop de puissance. C'est corrigé.",
-                "Certains sorts et techniques déclenchaient plus souvent que prévu les effets d'arme. Corrigé.",
-                "Uldaman : l'Obsidian Sentinel donne de nouveau du butin."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Classes, métiers et quêtes",
-              "kopf": [
-                "Domaine",
-                "Changement"
-              ],
-              "zeilen": [
-                [
-                  "Druide",
-                  "Le bonus 4 pièces Feralheart donne désormais correctement 4 points d'énergie par seconde pendant 5 secondes."
-                ],
-                [
-                  "Prêtre",
-                  "Vision télépathique ne déclenche plus d'effets. Ombre : Dark Inspiration* donne le bon bonus d'Esprit via Fouet mental, et Châtier est utilisable en Forme d'ombre."
-                ],
-                [
-                  "Démoniste (Destruction)",
-                  "Intensité fonctionne aussi sur Incinérer."
-                ],
-                [
-                  "Guerrier",
-                  "Frappe mortelle pouvait être utilisée depuis le grimoire sans le point de talent. Elle reste dans le grimoire mais ne fonctionne plus qu'avec le talent."
-                ],
-                [
-                  "Cuisine",
-                  "Les plats de palourdes (p. ex. Boiled Clams, Clam Chowder, Giant Clam Scorcho) donnent maintenant le bon bonus « Bien nourri » et sont classés en nourriture d'Endurance. Murloc Fin Soup passe au palier de nourriture supérieur."
-                ],
-                [
-                  "Ingénierie et travail du cuir",
-                  "Les objets Renewal Gift affichent de nouveau leur icône, « The Mortar: Reloaded » s'apprend avec « Goblin Mortar », et Pattern: Centaur Hoofwarmers peut de nouveau être appris."
-                ],
-                [
-                  "Quêtes et objets",
-                  "Les Paluns : « For Further Study » a des récompenses, « Uncovering the Past » et « Gleaning Our Future » donnent de la réputation auprès de Forgefer. Riverglades* : la quête d'escorte « Dunston Checks Out » est réparée. Filcher's Cowl n'a plus de niveau requis."
-                ],
-                [
-                  "Races",
-                  "La forme de feu follet pouvait être appliquée à des joueurs vivants. Corrigé."
-                ]
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Correcciones del 23 de noviembre: los bufos de mundo aguantan el cambio de zona, Golpe mortal requiere el talento",
-          "text": "Blizzard ha publicado nuevas correcciones de WoW Forever con fecha del 23 de noviembre. Los bufos de mundo ya no se pierden al cambiar de zona, y los bufos de la Feria de la Luna Negra y Fengus' Ferocity daban el doble de poder del previsto. También hay arreglos para druidas, sacerdotes, brujos y guerreros, además de muchas correcciones de cocina y misiones.",
-          "tipp": "Los bufos de mundo ya sobreviven al cambio de zona: consíguelos y sigue haciendo misiones un rato, solo se pierden al entrar en una banda.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Cambios principales",
-              "punkte": [
-                "Bufos de mundo: ya no desaparecen al cambiar de zona, solo al entrar en una banda.",
-                "Fengus' Ferocity y los bufos de la Feria de la Luna Negra daban el doble de poder del previsto. Ya está corregido.",
-                "Algunos hechizos y habilidades activaban efectos de arma más a menudo de lo previsto. Corregido.",
-                "Uldaman: el Obsidian Sentinel vuelve a soltar botín."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Clases, profesiones y misiones",
-              "kopf": [
-                "Área",
-                "Cambio"
-              ],
-              "zeilen": [
-                [
-                  "Druida",
-                  "La bonificación de 4 piezas de Feralheart ahora otorga correctamente 4 de energía por segundo durante 5 segundos."
-                ],
-                [
-                  "Sacerdote",
-                  "Visión mental ya no activa efectos. Sombra: Dark Inspiration* da la bonificación de Espíritu correcta mediante Tortura mental, y Castigar se puede usar en Forma de las Sombras."
-                ],
-                [
-                  "Brujo (Destrucción)",
-                  "Intensidad ahora también funciona con Incinerar."
-                ],
-                [
-                  "Guerrero",
-                  "Golpe mortal se podía usar desde el libro de hechizos sin el punto de talento. Sigue en el libro, pero solo funciona con el talento."
-                ],
-                [
-                  "Cocina",
-                  "Los platos de almejas (p. ej. Boiled Clams, Clam Chowder, Giant Clam Scorcho) ahora dan la bonificación de «Bien alimentado» correcta y aparecen como comida de aguante. Murloc Fin Soup sube un nivel de comida."
-                ],
-                [
-                  "Ingeniería y peletería",
-                  "Los objetos Renewal Gift vuelven a mostrar su icono, «The Mortar: Reloaded» se aprende junto con «Goblin Mortar» y Pattern: Centaur Hoofwarmers se puede volver a aprender."
-                ],
-                [
-                  "Misiones y objetos",
-                  "Los Humedales: «For Further Study» tiene recompensas, «Uncovering the Past» y «Gleaning Our Future» dan reputación con Forjaz. Riverglades*: arreglada la misión de escolta «Dunston Checks Out». Filcher's Cowl ya no tiene requisito de nivel."
-                ],
-                [
-                  "Razas",
-                  "La Forma de fuego fatuo se podía aplicar a jugadores vivos. Corregido."
-                ]
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Хотфиксы от 23 ноября: мировые баффы переживают смену зоны, «Смертельный удар» требует таланта",
-          "text": "Blizzard выпустила новые хотфиксы WoW Forever от 23 ноября. Мировые баффы больше не пропадают при смене зоны, а баффы Ярмарки Новолуния и Fengus' Ferocity давали вдвое больше силы, чем задумано. Также есть исправления для друидов, жрецов, чернокнижников и воинов, а ещё множество правок кулинарии и заданий.",
-          "tipp": "Мировые баффы теперь сохраняются при смене зоны – возьмите их и спокойно квестуйте дальше, пропадают они только при входе в рейд.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Главные изменения",
-              "punkte": [
-                "Мировые баффы: больше не пропадают при смене зоны – только при входе в рейд.",
-                "Fengus' Ferocity и баффы Ярмарки Новолуния давали вдвое больше силы, чем задумано. Исправлено.",
-                "Некоторые заклинания и способности срабатывали эффекты оружия чаще, чем нужно. Исправлено.",
-                "Ульдаман: Obsidian Sentinel снова оставляет добычу."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Классы, профессии и задания",
-              "kopf": [
-                "Раздел",
-                "Изменение"
-              ],
-              "zeilen": [
-                [
-                  "Друид",
-                  "Бонус 4 предметов Feralheart теперь правильно даёт 4 ед. энергии в секунду в течение 5 секунд."
-                ],
-                [
-                  "Жрец",
-                  "«Внутреннее зрение» больше не вызывает эффектов. Тьма: Dark Inspiration* даёт правильный бонус к духу через «Пытку разума», а «Покарание» можно использовать в облике Тьмы."
-                ],
-                [
-                  "Чернокнижник (Разрушение)",
-                  "«Интенсивность» теперь работает и на «Испепеление»."
-                ],
-                [
-                  "Воин",
-                  "«Смертельный удар» можно было применять из книги заклинаний без очка таланта. Он остаётся в книге, но работает только с талантом."
-                ],
-                [
-                  "Кулинария",
-                  "Блюда из моллюсков (например, Boiled Clams, Clam Chowder, Giant Clam Scorcho) теперь дают правильный эффект «Сытость» и относятся к еде на выносливость. Murloc Fin Soup поднят на следующий уровень еды."
-                ],
-                [
-                  "Инженерное дело и кожевничество",
-                  "Предметы Renewal Gift снова показывают свою иконку, «The Mortar: Reloaded» изучается вместе с «Goblin Mortar», а Pattern: Centaur Hoofwarmers снова можно выучить."
-                ],
-                [
-                  "Задания и предметы",
-                  "Болотина: у «For Further Study» есть награды, «Uncovering the Past» и «Gleaning Our Future» дают репутацию у Стальгорна. Riverglades*: исправлено задание сопровождения «Dunston Checks Out». У Filcher's Cowl больше нет требования к уровню."
-                ],
-                [
-                  "Расы",
-                  "Облик огонька можно было наложить на живых игроков. Исправлено."
-                ]
               ]
             }
           ]
