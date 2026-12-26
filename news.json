@@ -1,12 +1,113 @@
 {
-  "stand": "2026-12-25",
+  "stand": "2026-12-26",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-26-zulfarrak-gold-farm",
+      "datum": "2026-12-26",
+      "kat": "Dungeons",
+      "top": true,
+      "titel": "Nach dem nächsten Gold-Nerf: Spieler farmen jetzt Zul'Farrak – laut Icy Veins",
+      "text": "Laut Icy Veins (Spielerberichte, keine Blizzard-Angabe) weichen viele Spieler nach einer weiteren Runde Hotfixes auf Zul'Farrak in Tanaris aus. Grund: Schurken tun sich laut der Seite nach einer Änderung an Cho'Rush dem Beobachter mit dem Tributlauf in Düsterbruch schwerer. Zul'Farrak gilt als verlässlich, weil das Gold vor allem aus Boss-Beute für den Händler kommt und nicht von Auktionshauspreisen abhängt; Spieler berichten laut Icy Veins von etwa 40–60 Gold pro Stunde, je nach Klasse und Route.",
+      "tipp": "Plant eure Läufe ruhig ein – laut Icy Veins gilt die Grenze von 5 Instanzen pro Stunde, also lieber zwischendurch Beute verkaufen und Taschen leeren.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Zwei Routen (laut Icy Veins)",
+          "punkte": [
+            "Grabhügel-Route: per Wandsprung an den Gegnern vorbei zum Raum von Hexendoktor Zum'rah, die Grabhügel anklicken, die nicht-elitären Trolle sammeln und per Flächenschaden besiegen – wenig Gold, aber gutes Training für große Gruppen.",
+            "Boss-Route: Antu'sul, Hexendoktor Zum'rah, Ruuzlu, Häuptling Ukorz Sandwanst, Hydromantin Velratha und Gahz'rilla – nur für Stufe-60-Charaktere, die die Kämpfe allein schaffen.",
+            "Für Gahz'rilla braucht ihr den Schlaghammer von Zul'Farrak; ein Reittier spart Zeit zwischen den Bossen.",
+            "Laut Icy Veins besonders beliebt bei Magiern."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Icy Veins: WoW Forever Players Are Flocking to Zul'Farrak After Another Major Gold Farm Nerf",
+          "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-flocking-to-zulfarrak-after-another-major-gold-farm-nerf/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Dungeons",
+          "titel": "After the latest gold nerf, players are farming Zul'Farrak – according to Icy Veins",
+          "text": "According to Icy Veins (player reports, not a Blizzard statement), many players are moving to Zul'Farrak in Tanaris after another round of hotfixes. The reason: according to the site, Rogues are struggling with Dire Maul Tribute runs after a change to Cho'Rush the Observer. Zul'Farrak is seen as reliable because the gold mostly comes from vendoring boss loot rather than Auction House prices; according to Icy Veins, players report around 40–60 gold per hour, depending on class and route.",
+          "tipp": "Pace your runs – according to Icy Veins the limit of 5 instances per hour applies, so sell loot and empty your bags in between.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Two routes (according to Icy Veins)",
+              "punkte": [
+                "Grave mound route: wall-jump past the mobs to Witch Doctor Zum'rah's room, click the grave mounds, gather the non-elite trolls and AoE them down – little gold, but good practice for big pulls.",
+                "Boss route: Antu'sul, Witch Doctor Zum'rah, Ruuzlu, Chief Ukorz Sandscalp, Hydromancer Velratha and Gahz'rilla – only for level 60 characters who can solo the fights.",
+                "You need the Mallet of Zul'Farrak for Gahz'rilla; a mount saves time between bosses.",
+                "According to Icy Veins, especially popular with Mages."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Donjons",
+          "titel": "Après le dernier nerf de farm d'or, les joueurs farment Zul'Farrak – selon Icy Veins",
+          "text": "Selon Icy Veins (témoignages de joueurs, pas une annonce de Blizzard), de nombreux joueurs se tournent vers Zul'Farrak, en Tanaris, après une nouvelle série de correctifs. La raison : selon le site, les voleurs ont plus de mal avec les runs Tribut de Hache-Tripes depuis une modification de Cho'Rush l'Observateur. Zul'Farrak est jugé fiable car l'or vient surtout de la revente du butin des boss aux marchands plutôt que des prix de l'hôtel des ventes ; selon Icy Veins, les joueurs parlent d'environ 40 à 60 pièces d'or par heure, selon la classe et l'itinéraire.",
+          "tipp": "Organisez vos runs – selon Icy Veins, la limite de 5 instances par heure s'applique, donc vendez votre butin et videz vos sacs entre deux.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Deux itinéraires (selon Icy Veins)",
+              "punkte": [
+                "Itinéraire des tertres funéraires : sauter le long des murs pour éviter les monstres jusqu'à la salle du sorcier-docteur Zum'rah, cliquer sur les tertres, regrouper les trolls non élites et les tuer en zone – peu d'or, mais un bon entraînement aux gros packs.",
+                "Itinéraire des boss : Antu'sul, sorcier-docteur Zum'rah, Ruuzlu, chef Ukorz Scalp-de-Sable, hydromancienne Velratha et Gahz'rilla – uniquement pour des personnages niveau 60 capables de faire les combats en solo.",
+                "Il faut le Maillet de Zul'Farrak pour Gahz'rilla ; une monture fait gagner du temps entre les boss.",
+                "Selon Icy Veins, particulièrement populaire chez les mages."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Mazmorras",
+          "titel": "Tras el último nerf al farmeo de oro, los jugadores farmean Zul'Farrak – según Icy Veins",
+          "text": "Según Icy Veins (testimonios de jugadores, no un anuncio de Blizzard), muchos jugadores se están pasando a Zul'Farrak, en Tanaris, tras otra ronda de correcciones. El motivo: según la web, a los pícaros les cuesta más hacer las rutas de tributo de La Masacre tras un cambio en Cho'Rush el Observador. Zul'Farrak se considera fiable porque el oro sale sobre todo de vender el botín de los jefes a los vendedores y no de los precios de la casa de subastas; según Icy Veins, los jugadores hablan de unas 40–60 piezas de oro por hora, según la clase y la ruta.",
+          "tipp": "Organiza tus runs con calma – según Icy Veins se aplica el límite de 5 instancias por hora, así que vende el botín y vacía las bolsas entre medias.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Dos rutas (según Icy Veins)",
+              "punkte": [
+                "Ruta de los túmulos: saltar por las paredes para esquivar a los enemigos hasta la sala del médico brujo Zum'rah, pulsar los túmulos, reunir a los trols no élite y matarlos en área – poco oro, pero buena práctica para pulls grandes.",
+                "Ruta de jefes: Antu'sul, médico brujo Zum'rah, Ruuzlu, jefe Ukorz Cabellarena, hidromántica Velratha y Gahz'rilla – solo para personajes de nivel 60 capaces de hacer los combates en solitario.",
+                "Para Gahz'rilla necesitas el Mazo de Zul'Farrak; una montura ahorra tiempo entre jefes.",
+                "Según Icy Veins, especialmente popular entre los magos."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Подземелья",
+          "titel": "После очередного нерфа фарма золота игроки фармят Зул'Фаррак – по данным Icy Veins",
+          "text": "По данным Icy Veins (отзывы игроков, а не заявление Blizzard), после очередной порции хотфиксов многие игроки переходят в Зул'Фаррак в Танарисе. Причина: по словам сайта, разбойникам стало сложнее проходить трибьют-забеги в Забытом городе после изменения Чо'Раша Наблюдателя. Зул'Фаррак считается надёжным, потому что золото в основном приносит продажа добычи с боссов торговцам, а не цены на аукционе; по данным Icy Veins, игроки сообщают примерно о 40–60 золотых в час в зависимости от класса и маршрута.",
+          "tipp": "Распределяйте забеги спокойно – по данным Icy Veins, действует лимит в 5 подземелий в час, так что между заходами продавайте добычу и освобождайте сумки.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Два маршрута (по данным Icy Veins)",
+              "punkte": [
+                "Маршрут с могильными холмами: с помощью прыжков по стенам пробраться мимо мобов в зал знахаря Зум'раха, нажать на могильные холмы, собрать неэлитных троллей и убить их АоЕ – золота немного, но хорошая тренировка больших пуллов.",
+                "Маршрут по боссам: Анту'сул, знахарь Зум'рах, Руузлу, вождь Укорз Песчаная Плешь, гидромантка Вельрата и Газ'рилла – только для персонажей 60-го уровня, способных пройти бои в одиночку.",
+                "Для Газ'риллы нужен Молот Зул'Фаррака; маунт экономит время между боссами.",
+                "По данным Icy Veins, особенно популярно у магов."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-25-begleiter-angriffskraft-kreaturtyp",
       "datum": "2026-12-25",
       "kat": "Klassen",
-      "top": true,
       "titel": "Begleiter von Jägern und Hexenmeistern erben jetzt Boni gegen Kreaturtypen – laut Fanseiten",
       "text": "Laut der Fanseite ForeverChanges, die Spieldaten ausliest (nicht von Blizzard bestätigt, keine Hotfixnotiz), gab es am 23. Dezember einen stillen Hotfix: Jäger-Begleiter und der Falke aus dem Talent Summon Hawk übernehmen jetzt eure Angriffskraft gegen bestimmte Kreaturtypen, etwa den Bonus von Beastslayer gegen Wildtiere. Auch Dämonen von Hexenmeistern erhalten nun eure Angriffskraft und Zauberschaden gegen bestimmte Kreaturtypen, zum Beispiel den Bonus von Argent Avenger gegen Untote.",
       "tipp": "Wer als Jäger oder Hexenmeister Ausrüstung mit Bonus gegen Untote oder Wildtiere hat, profitiert jetzt doppelt – vorerst aber mit Vorbehalt, bis Blizzard es bestätigt.",
@@ -10061,120 +10162,6 @@
                   "Все чернокнижники",
                   "Орда: Зеврост, Расселина Теней (Оргриммар) · Альянс: Урсула Делин, «Забитый ягненок» (Штормград)"
                 ]
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-25-schlachtfeld-warteschlangen-eu",
-      "datum": "2026-11-25",
-      "kat": "Bugs",
-      "titel": "EU-Schlachtfelder: Fix für hängende Warteschlangen soll mit der Wartung am 25. November greifen",
-      "text": "Seit Mitte November melden Spieler auf einem EU-Server (Layer 15), dass ihre Schlachtfeld-Warteschlange allein nie aufgeht; teils fehlten auch Ehre und Rangpunkte. Blizzard bestätigte am 23. November im EU-Forum, dass das Problem untersucht wird. Laut PC Games Hardware landeten betroffene Spieler bei der Partnersuche fälschlich in der russischen Region – ein Hotfix dagegen soll mit dem Server-Neustart bei der Wartung am 25. November vollständig wirken.",
-      "tipp": "Hängt deine Warteschlange immer noch, lass dich von einem Freund auf einem anderen Layer in eine Gruppe einladen und gemeinsam anmelden – das hat laut Spielern zuverlässig geklappt.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Was bekannt ist",
-          "punkte": [
-            "Betroffen: vor allem EU-Server mit normalem Regelsatz (Layer 15), Horde und Allianz, alle Sprachen.",
-            "Symptom: Die Solo-Anmeldung für Alteractal, Kriegshymnenschlucht und Arathibecken geht nicht auf und zeigt keine geschätzte Wartezeit.",
-            "Gruppen-Anmeldungen funktionierten laut Spielern normal.",
-            "Einige Spieler melden zusätzlich fehlende Ehre bzw. eingefrorene Rangpunkte – ob verlorene Ehre erstattet wird, hat Blizzard nicht gesagt.",
-            "Ursache und Fix laut PC Games Hardware (unter Berufung auf das Blizzard-Forum); eine offizielle Liste aller Änderungen vom 25. November gab es zunächst nicht."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard-Forum (EU) – Bugged BG queues on WoW Forever",
-          "url": "https://eu.forums.blizzard.com/en/wow/t/bugged-bg-queues-on-wow-forever/644089"
-        },
-        {
-          "name": "PC Games Hardware – WoW Forever down: Blizzard behebt PvP-Problem",
-          "url": "https://www.pcgameshardware.de/World-of-Warcraft-Forever-Spiel-78891/News/WoW-Forever-down-Blizzard-is-fixing-an-annoying-issue-right-now-1560998/"
-        },
-        {
-          "name": "Wowhead – Some EU Players Reporting Issues with PvP Queues and Honor Gains",
-          "url": "https://www.wowhead.com/forever/news/some-eu-players-reporting-issues-with-pvp-queues-and-honor-gains-in-wow-forever-383937"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Bugs",
-          "titel": "EU battlegrounds: fix for stuck queues should take effect with the November 25 maintenance",
-          "text": "Since mid-November, players on one EU server (layer 15) have reported that their solo battleground queue never pops; some were also missing honor and rank points. Blizzard confirmed on November 23 on the EU forums that the issue is being investigated. According to PC Games Hardware, affected players were wrongly matched into the Russian region – a hotfix is supposed to take full effect with the server restart during the November 25 maintenance.",
-          "tipp": "If your queue is still stuck, have a friend on another layer invite you to a group and queue together – players report this worked reliably.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "What we know",
-              "punkte": [
-                "Affected: mainly EU Normal-ruleset servers (layer 15), Horde and Alliance, all languages.",
-                "Symptom: solo queues for Alterac Valley, Warsong Gulch and Arathi Basin never pop and show no estimated wait time.",
-                "According to players, group queues worked normally.",
-                "Some players also report missing honor or frozen rank points – Blizzard hasn't said whether lost honor will be restored.",
-                "Cause and fix according to PC Games Hardware (citing the Blizzard forums); there was initially no official list of all changes for November 25."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Bugs",
-          "titel": "Champs de bataille EU : le correctif des files bloquées doit s'appliquer avec la maintenance du 25 novembre",
-          "text": "Depuis mi-novembre, des joueurs d'un serveur EU (couche 15) signalent que leur file de champ de bataille en solo ne se lance jamais ; certains ne recevaient pas non plus d'honneur ni de points de rang. Blizzard a confirmé le 23 novembre sur le forum EU que le problème est en cours d'examen. Selon PC Games Hardware, les joueurs concernés étaient placés par erreur dans la région russe – un correctif doit s'appliquer pleinement avec le redémarrage des serveurs lors de la maintenance du 25 novembre.",
-          "tipp": "Si ta file est toujours bloquée, demande à un ami sur une autre couche de t'inviter en groupe et inscrivez-vous ensemble – selon les joueurs, ça marche à chaque fois.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Ce que l'on sait",
-              "punkte": [
-                "Concernés : surtout les serveurs EU en règles normales (couche 15), Horde et Alliance, toutes langues.",
-                "Symptôme : la file solo pour la vallée d'Alterac, le goulet des Chanteguerres et le bassin Arathi ne se lance jamais et n'affiche aucun temps d'attente estimé.",
-                "Selon les joueurs, les inscriptions en groupe fonctionnaient normalement.",
-                "Certains joueurs signalent aussi de l'honneur manquant ou des points de rang figés – Blizzard n'a pas dit si l'honneur perdu sera rendu.",
-                "Cause et correctif selon PC Games Hardware (qui cite le forum Blizzard) ; il n'y avait d'abord pas de liste officielle de tous les changements du 25 novembre."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Errores",
-          "titel": "Campos de batalla EU: el arreglo de las colas atascadas debería aplicarse con el mantenimiento del 25 de noviembre",
-          "text": "Desde mediados de noviembre, jugadores de un servidor EU (capa 15) informan de que su cola de campo de batalla en solitario nunca salta; a algunos también les faltaban honor y puntos de rango. Blizzard confirmó el 23 de noviembre en el foro EU que está investigando el problema. Según PC Games Hardware, los jugadores afectados acababan por error en la región rusa – un hotfix debería aplicarse por completo con el reinicio de los servidores durante el mantenimiento del 25 de noviembre.",
-          "tipp": "Si tu cola sigue atascada, pide a un amigo de otra capa que te invite a un grupo y apuntaos juntos – según los jugadores, funciona sin problemas.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Lo que se sabe",
-              "punkte": [
-                "Afectados: sobre todo servidores EU con reglas normales (capa 15), Horda y Alianza, todos los idiomas.",
-                "Síntoma: la cola en solitario para el Valle de Alterac, la Garganta Grito de Guerra y la Cuenca de Arathi nunca salta y no muestra tiempo de espera estimado.",
-                "Según los jugadores, las colas en grupo funcionaban con normalidad.",
-                "Algunos jugadores también informan de honor perdido o puntos de rango congelados – Blizzard no ha dicho si devolverá el honor perdido.",
-                "Causa y arreglo según PC Games Hardware (citando el foro de Blizzard); al principio no hubo una lista oficial de todos los cambios del 25 de noviembre."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Ошибки",
-          "titel": "Поля боя в EU: исправление зависших очередей должно заработать после техобслуживания 25 ноября",
-          "text": "С середины ноября игроки на одном из европейских серверов (слой 15) жалуются, что одиночная очередь на поле боя никогда не срабатывает; у некоторых также не начислялись честь и очки ранга. 23 ноября Blizzard подтвердила на европейском форуме, что проблему изучают. По данным PC Games Hardware, затронутых игроков по ошибке отправляло в российский регион подбора – хотфикс должен полностью заработать после перезапуска серверов во время техобслуживания 25 ноября.",
-          "tipp": "Если очередь всё ещё висит, попроси друга с другого слоя пригласить тебя в группу и встаньте в очередь вместе – по словам игроков, это надёжно работает.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Что известно",
-              "punkte": [
-                "Затронуты в основном европейские серверы с обычными правилами (слой 15), Орда и Альянс, все языки.",
-                "Симптом: одиночная очередь на Альтеракскую долину, Ущелье Песни Войны и Низину Арати не срабатывает и не показывает примерное время ожидания.",
-                "По словам игроков, групповая очередь работала нормально.",
-                "Некоторые игроки также сообщают о пропавшей чести или замороженных очках ранга – вернут ли потерянную честь, Blizzard не сообщила.",
-                "Причина и исправление – по данным PC Games Hardware (со ссылкой на форум Blizzard); официального списка всех изменений от 25 ноября поначалу не было."
               ]
             }
           ]
