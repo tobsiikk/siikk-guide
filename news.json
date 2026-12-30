@@ -1,12 +1,171 @@
 {
-  "stand": "2026-12-29",
+  "stand": "2026-12-30",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2026-12-30-aschenbringer-kehrt-zurueck",
+      "datum": "2026-12-30",
+      "kat": "Events",
+      "top": true,
+      "titel": "Aschenbringer und Scarlet Enclave sollen zurückkommen – wann und wie, ist offen",
+      "text": "Laut GameRant hat Blizzard-Entwickler Josh „Aggrend“ Greenfield im offiziellen WoW-Forever-Podcast (Episode 7) bestätigt, dass die Scarlet Enclave und der Aschenbringer „irgendwann“ in WoW Forever zurückkehren. Einen Termin und Details, wie man an den Aschenbringer kommt, gibt es noch nicht. Unabhängig davon steht auf Blizzards Roadmap für Frühjahr 2027 eine neue legendäre Questreihe, deren Belohnung noch unbekannt ist.",
+      "tipp": "Kein Grund zur Eile: Bis Blizzard Details nennt, lohnt es sich nicht, dafür schon Gold oder Material zu horten.",
+      "video": {
+        "youtube": "a_fLWei5KwE",
+        "kanal": "World of Warcraft",
+        "titel": "WoW: Forever Podcast – Episode 7: Turbo Nerds Lore-ing Out"
+      },
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Was bekannt ist – und was nicht",
+          "punkte": [
+            "Bestätigt im Podcast: Scarlet Enclave und Aschenbringer kommen zurück (ohne Termin).",
+            "Noch offen: wie man den Aschenbringer bekommt und ob er an die Scarlet Enclave gekoppelt ist.",
+            "Roadmap: neue legendäre Questreihe im Frühjahr 2027, Belohnung noch nicht verraten.",
+            "Das bisherige Legendary in WoW Forever ist laut GameRant der Heilerstab Taldramir, den Paladine nicht tragen können."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "GameRant: World of Warcraft: Forever is Getting Two More Legendaries, But There's a Catch",
+          "url": "https://gamerant.com/world-of-warcraft-wow-forever-ashbringer-new-legendary-quest-spring-2027"
+        },
+        {
+          "name": "WoW: Forever Podcast, Episode 7 (YouTube)",
+          "url": "https://www.youtube.com/watch?v=a_fLWei5KwE"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Events",
+          "titel": "Ashbringer and the Scarlet Enclave are coming back – when and how is still open",
+          "text": "According to GameRant, Blizzard developer Josh “Aggrend” Greenfield confirmed on the official WoW Forever podcast (episode 7) that the Scarlet Enclave and the Ashbringer will return to WoW Forever “at some point”. There is no date yet and no details on how to get the Ashbringer. Separately, Blizzard's roadmap lists a new legendary questline for spring 2027, with the reward still unknown.",
+          "tipp": "No need to rush: until Blizzard shares details, it isn't worth hoarding gold or materials for it.",
+          "video_titel": "WoW: Forever Podcast – Episode 7: Turbo Nerds Lore-ing Out",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "What we know – and what we don't",
+              "punkte": [
+                "Confirmed on the podcast: the Scarlet Enclave and the Ashbringer are returning (no date).",
+                "Still open: how to get the Ashbringer and whether it is tied to the Scarlet Enclave.",
+                "Roadmap: a new legendary questline in spring 2027, reward not yet revealed.",
+                "According to GameRant, the current legendary in WoW Forever is the healer staff Taldramir, which Paladins can't use."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Événements",
+          "titel": "Porte-cendres et la Scarlet Enclave vont revenir – quand et comment, ce n'est pas encore clair",
+          "text": "Selon GameRant, le développeur de Blizzard Josh « Aggrend » Greenfield a confirmé dans le podcast officiel de WoW Forever (épisode 7) que la Scarlet Enclave et Porte-cendres reviendront « à un moment donné » dans WoW Forever. Il n'y a encore ni date ni détails sur la façon d'obtenir Porte-cendres. Par ailleurs, la feuille de route de Blizzard prévoit une nouvelle chaîne de quêtes légendaire pour le printemps 2027, dont la récompense reste inconnue.",
+          "tipp": "Pas besoin de se presser : tant que Blizzard n'a pas donné de détails, inutile d'amasser de l'or ou des composants pour ça.",
+          "video_titel": "WoW: Forever Podcast – Episode 7: Turbo Nerds Lore-ing Out",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Ce que l'on sait – et ce que l'on ne sait pas",
+              "punkte": [
+                "Confirmé dans le podcast : la Scarlet Enclave et Porte-cendres reviennent (sans date).",
+                "Encore inconnu : comment obtenir Porte-cendres et s'il est lié à la Scarlet Enclave.",
+                "Feuille de route : une nouvelle chaîne de quêtes légendaire au printemps 2027, récompense pas encore révélée.",
+                "Selon GameRant, l'objet légendaire actuel de WoW Forever est le bâton de soigneur Taldramir, que les paladins ne peuvent pas utiliser."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Eventos",
+          "titel": "La Crematoria y la Scarlet Enclave volverán – cuándo y cómo aún no se sabe",
+          "text": "Según GameRant, el desarrollador de Blizzard Josh «Aggrend» Greenfield confirmó en el podcast oficial de WoW Forever (episodio 7) que la Scarlet Enclave y la Crematoria volverán a WoW Forever «en algún momento». Todavía no hay fecha ni detalles sobre cómo conseguir la Crematoria. Aparte, la hoja de ruta de Blizzard incluye una nueva cadena de misiones legendaria para la primavera de 2027, con una recompensa aún desconocida.",
+          "tipp": "No hay prisa: hasta que Blizzard dé detalles, no merece la pena acumular oro o materiales para ello.",
+          "video_titel": "WoW: Forever Podcast – Episode 7: Turbo Nerds Lore-ing Out",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Lo que se sabe – y lo que no",
+              "punkte": [
+                "Confirmado en el podcast: la Scarlet Enclave y la Crematoria vuelven (sin fecha).",
+                "Aún por saber: cómo conseguir la Crematoria y si está ligada a la Scarlet Enclave.",
+                "Hoja de ruta: una nueva cadena de misiones legendaria en primavera de 2027, recompensa aún sin revelar.",
+                "Según GameRant, el legendario actual de WoW Forever es el bastón de sanador Taldramir, que los paladines no pueden usar."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "События",
+          "titel": "Испепелитель и Scarlet Enclave вернутся – когда и как, пока неизвестно",
+          "text": "По данным GameRant, разработчик Blizzard Джош «Aggrend» Гринфилд подтвердил в официальном подкасте WoW Forever (эпизод 7), что Scarlet Enclave и Испепелитель «когда-нибудь» вернутся в WoW Forever. Даты и подробностей о том, как получить Испепелитель, пока нет. Кроме того, в дорожной карте Blizzard на весну 2027 года значится новая легендарная цепочка заданий, награда за которую пока неизвестна.",
+          "tipp": "Спешить некуда: пока Blizzard не раскрыла подробности, копить ради этого золото или материалы не стоит.",
+          "video_titel": "WoW: Forever Podcast – Episode 7: Turbo Nerds Lore-ing Out",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Что известно – и что нет",
+              "punkte": [
+                "Подтверждено в подкасте: Scarlet Enclave и Испепелитель возвращаются (без даты).",
+                "Пока неясно: как получить Испепелитель и связан ли он со Scarlet Enclave.",
+                "Дорожная карта: новая легендарная цепочка заданий весной 2027 года, награда ещё не раскрыта.",
+                "По данным GameRant, нынешний легендарный предмет WoW Forever – посох лекаря Taldramir, которым паладины пользоваться не могут."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-30-winterhauch-geschenke-bis-2-januar",
+      "datum": "2026-12-30",
+      "kat": "Events",
+      "titel": "Letzte Chance: Winterhauch-Geschenke bis 2. Januar öffnen – mit neuem Geschenk nur in Forever",
+      "text": "Laut Warcraft Tavern liegen in Eisenschmiede und Orgrimmar noch bis zum 2. Januar die Winterhauch-Geschenke unter dem Baum – je nach Stufe bis zu sechs Stück, unter anderem mit Berufsrezepten. Neu in WoW Forever ist laut Warcraft Tavern das Geschenk „A Winter Veil Gift“, das es im klassischen WoW nicht gab; darin steckt das Spielzeug Festive Mystery Gift.",
+      "tipp": "Loggt vor dem 2. Januar kurz mit jedem Twink in Eisenschmiede oder Orgrimmar ein und holt euch die Geschenke ab.",
+      "video": null,
+      "inhalt": [],
+      "quellen": [
+        {
+          "name": "Warcraft Tavern: Don't Forget to Open Your Winter Veil Presents in WoW Forever",
+          "url": "https://www.warcrafttavern.com/forever/news/dont-forget-to-open-your-winter-veil-presents-in-wow-forever/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Events",
+          "titel": "Last chance: open your Winter Veil presents by January 2 – including a new gift only in Forever",
+          "text": "According to Warcraft Tavern, the Winter Veil presents are still waiting under the trees in Ironforge and Orgrimmar until January 2 – up to six depending on your level, including profession recipes. New in WoW Forever, according to Warcraft Tavern, is the gift “A Winter Veil Gift”, which didn't exist in classic WoW; it contains the Festive Mystery Gift toy.",
+          "tipp": "Before January 2, log in briefly with every alt in Ironforge or Orgrimmar and pick up the presents.",
+          "inhalt": []
+        },
+        "fr": {
+          "kat": "Événements",
+          "titel": "Dernière chance : ouvrez vos cadeaux du Voile d'hiver avant le 2 janvier – avec un nouveau cadeau propre à Forever",
+          "text": "Selon Warcraft Tavern, les cadeaux du Voile d'hiver attendent encore sous les sapins de Forgefer et d'Orgrimmar jusqu'au 2 janvier – jusqu'à six selon votre niveau, dont des recettes de métier. Nouveauté de WoW Forever selon Warcraft Tavern : le cadeau « A Winter Veil Gift », absent du WoW classique, qui contient le jouet Festive Mystery Gift.",
+          "tipp": "Avant le 2 janvier, connectez-vous rapidement avec chaque reroll à Forgefer ou Orgrimmar pour récupérer les cadeaux.",
+          "inhalt": []
+        },
+        "es": {
+          "kat": "Eventos",
+          "titel": "Última oportunidad: abre los regalos del Festival de Invierno antes del 2 de enero – con un regalo nuevo solo en Forever",
+          "text": "Según Warcraft Tavern, los regalos del Festival de Invierno siguen bajo los árboles de Forjaz y Orgrimmar hasta el 2 de enero – hasta seis según tu nivel, entre ellos recetas de profesión. Novedad de WoW Forever según Warcraft Tavern: el regalo «A Winter Veil Gift», que no existía en el WoW clásico y contiene el juguete Festive Mystery Gift.",
+          "tipp": "Antes del 2 de enero, conéctate un momento con cada alter en Forjaz u Orgrimmar y recoge los regalos.",
+          "inhalt": []
+        },
+        "ru": {
+          "kat": "События",
+          "titel": "Последний шанс: откройте подарки Зимнего Покрова до 2 января – с новым подарком только в Forever",
+          "text": "По данным Warcraft Tavern, подарки Зимнего Покрова лежат под ёлками в Стальгорне и Оргриммаре до 2 января – в зависимости от уровня до шести штук, в том числе с рецептами профессий. Новинка WoW Forever, по данным Warcraft Tavern, – подарок «A Winter Veil Gift», которого не было в классическом WoW; в нём игрушка Festive Mystery Gift.",
+          "tipp": "До 2 января ненадолго зайдите каждым альтом в Стальгорн или Оргриммар и заберите подарки.",
+          "inhalt": []
+        }
+      }
+    },
     {
       "id": "2026-12-27-ravenlock-umbrinoth",
       "datum": "2026-12-27",
       "kat": "Raids",
-      "top": true,
       "titel": "Hilfe gegen Umbrinoth: Ein Paladin kämpft mit, wenn ihr seine Tier-1-Quests erledigt – laut Icy Veins",
       "text": "Laut Icy Veins (Spielertests und Kampflogs, keine Blizzard-Angabe) gibt es eine Hilfe für den schweren geheimen Endboss Umbrinoth in Barrow Deeps. Wer alle sechs Tier-1-Quests bei Loren Ravenlock im Hyjal abschließt, bekommt über „Ravenlock's Quest“ das Schmuckstück Ravenlock's War Horn. Damit lässt sich Ravenlock im Kampf herbeirufen; laut Spielern verkürzt er den Kampf um etwa 30 Sekunden.",
       "tipp": "Wenn ihr ohnehin eure Tier-1-Teile bei Ravenlock abholt, bringt die Questreihe ganz zu Ende – das Horn kostet nichts extra und hilft knapp vor dem Enrage-Timer.",
@@ -9476,333 +9635,6 @@
                   "С ловушкой, разговор с капитаном после короля",
                   "3"
                 ]
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-30-flussauen-seltene-begleiter",
-      "datum": "2026-11-30",
-      "kat": "Klassen",
-      "titel": "Jäger: Drei seltene Begleiter in den Flussauen – Ombassa, Trapclaw und Ghostmaw",
-      "text": "Laut Icy Veins (nach Spielerberichten, keine Blizzard-Angabe) warten in der neuen Zone Flussauen (Riverglades) drei seltene Begleiter auf Jäger. Ombassa (Katze, Stufe 41 Elite) erscheint nur während der Quest „King of the Wild Plains“ und muss vor der Abgabe gezähmt werden. Trapclaw (Krabbe, Stufe 42) läuft unter Wasser Patrouille, Ghostmaw (Krokilisk, Stufe 42 Elite) im Fluss zwischen Wheeler's Grange und Rog'Mar.",
-      "tipp": "Tötet Ombassa beim ersten Beschwören nicht versehentlich – laut Icy Veins kommt ihr danach allein nicht mehr an ihn heran.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Die drei Begleiter (laut Icy Veins)",
-          "kopf": [
-            "Name",
-            "Familie",
-            "Stufe",
-            "Ort (ca.)",
-            "Besonderheit"
-          ],
-          "zeilen": [
-            [
-              "Ombassa",
-              "Katze",
-              "41 Elite",
-              "59,6 / 53,6",
-              "Nur über „Tallstrider Call“ in der Quest „King of the Wild Plains“; Spurt, schnelle Angriffe (1,6 Sek.)"
-            ],
-            [
-              "Trapclaw",
-              "Krabbe",
-              "42",
-              "82,4 / 53,5 (unter Wasser)",
-              "Patrouilliert, langer Respawn; Konkurrenz durch „WANTED: Trapclaw“"
-            ],
-            [
-              "Ghostmaw",
-              "Krokilisk",
-              "42 Elite",
-              "51,3 / 75,3 bis 63,5 / 36,5",
-              "Patrouilliert im Fluss; Zerstückeln und Biss; Quest „WANTED: Ghostmaw“"
-            ]
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Icy Veins – WoW Forever Hunters Have New Rare Pets to Track Down in Riverglades",
-          "url": "https://www.icy-veins.com/wow-forever/news/wow-forever-hunters-have-new-rare-pets-to-track-down-in-riverglades/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Classes",
-          "titel": "Hunters: Three rare pets in the Riverglades – Ombassa, Trapclaw and Ghostmaw",
-          "text": "According to Icy Veins (based on player reports, not a Blizzard statement), three rare pets await Hunters in the new Riverglades zone. Ombassa (cat, level 41 elite) only appears during the quest “King of the Wild Plains” and has to be tamed before you turn it in. Trapclaw (crab, level 42) patrols underwater, while Ghostmaw (crocolisk, level 42 elite) patrols the river between Wheeler's Grange and Rog'Mar.",
-          "tipp": "Don't accidentally kill Ombassa on the first summon – according to Icy Veins you can't reach him on your own afterwards.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "The three pets (according to Icy Veins)",
-              "kopf": [
-                "Name",
-                "Family",
-                "Level",
-                "Location (approx.)",
-                "Notes"
-              ],
-              "zeilen": [
-                [
-                  "Ombassa",
-                  "Cat",
-                  "41 elite",
-                  "59.6 / 53.6",
-                  "Only via “Tallstrider Call” during “King of the Wild Plains”; Dash, fast attacks (1.6 sec)"
-                ],
-                [
-                  "Trapclaw",
-                  "Crab",
-                  "42",
-                  "82.4 / 53.5 (underwater)",
-                  "Patrols, long respawn; competition from “WANTED: Trapclaw”"
-                ],
-                [
-                  "Ghostmaw",
-                  "Crocolisk",
-                  "42 elite",
-                  "51.3 / 75.3 to 63.5 / 36.5",
-                  "Patrols the river; Dismember and Bite; quest “WANTED: Ghostmaw”"
-                ]
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Classes",
-          "titel": "Chasseurs : trois familiers rares dans les Riverglades – Ombassa, Trapclaw et Ghostmaw",
-          "text": "Selon Icy Veins (d'après des retours de joueurs, pas une annonce de Blizzard), trois familiers rares attendent les chasseurs dans la nouvelle zone des Riverglades. Ombassa (félin, niveau 41 élite) n'apparaît que pendant la quête « King of the Wild Plains » et doit être apprivoisé avant de la rendre. Trapclaw (crabe, niveau 42) patrouille sous l'eau, Ghostmaw (crocilisque, niveau 42 élite) dans la rivière entre Wheeler's Grange et Rog'Mar.",
-          "tipp": "Ne tuez pas Ombassa par erreur lors de la première invocation – selon Icy Veins, vous ne pourrez plus l'atteindre seul ensuite.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Les trois familiers (selon Icy Veins)",
-              "kopf": [
-                "Nom",
-                "Famille",
-                "Niveau",
-                "Lieu (env.)",
-                "Particularité"
-              ],
-              "zeilen": [
-                [
-                  "Ombassa",
-                  "Félin",
-                  "41 élite",
-                  "59,6 / 53,6",
-                  "Uniquement via « Tallstrider Call » dans « King of the Wild Plains » ; Course, attaques rapides (1,6 s)"
-                ],
-                [
-                  "Trapclaw",
-                  "Crabe",
-                  "42",
-                  "82,4 / 53,5 (sous l'eau)",
-                  "Patrouille, réapparition lente ; concurrence due à « WANTED: Trapclaw »"
-                ],
-                [
-                  "Ghostmaw",
-                  "Crocilisque",
-                  "42 élite",
-                  "51,3 / 75,3 à 63,5 / 36,5",
-                  "Patrouille dans la rivière ; Démembrer et Morsure ; quête « WANTED: Ghostmaw »"
-                ]
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Clases",
-          "titel": "Cazadores: tres mascotas raras en Riverglades – Ombassa, Trapclaw y Ghostmaw",
-          "text": "Según Icy Veins (a partir de informes de jugadores, no es un dato de Blizzard), en la nueva zona de Riverglades esperan tres mascotas raras para cazadores. Ombassa (felino, nivel 41 élite) solo aparece durante la misión «King of the Wild Plains» y hay que domesticarlo antes de entregarla. Trapclaw (cangrejo, nivel 42) patrulla bajo el agua y Ghostmaw (crocolisco, nivel 42 élite) por el río entre Wheeler's Grange y Rog'Mar.",
-          "tipp": "No matéis a Ombassa sin querer en la primera invocación: según Icy Veins, después ya no podréis llegar a él por vuestra cuenta.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Las tres mascotas (según Icy Veins)",
-              "kopf": [
-                "Nombre",
-                "Familia",
-                "Nivel",
-                "Ubicación (aprox.)",
-                "Particularidad"
-              ],
-              "zeilen": [
-                [
-                  "Ombassa",
-                  "Felino",
-                  "41 élite",
-                  "59,6 / 53,6",
-                  "Solo con «Tallstrider Call» en «King of the Wild Plains»; Carrerilla, ataques rápidos (1,6 s)"
-                ],
-                [
-                  "Trapclaw",
-                  "Cangrejo",
-                  "42",
-                  "82,4 / 53,5 (bajo el agua)",
-                  "Patrulla, reaparición lenta; competencia por «WANTED: Trapclaw»"
-                ],
-                [
-                  "Ghostmaw",
-                  "Crocolisco",
-                  "42 élite",
-                  "51,3 / 75,3 a 63,5 / 36,5",
-                  "Patrulla el río; Desmembrar y Mordedura; misión «WANTED: Ghostmaw»"
-                ]
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Классы",
-          "titel": "Охотники: три редких питомца в Riverglades – Ombassa, Trapclaw и Ghostmaw",
-          "text": "По данным Icy Veins (по сообщениям игроков, не заявление Blizzard), в новой зоне Riverglades охотников ждут три редких питомца. Ombassa (кошка, 41 уровень, элита) появляется только во время задания «King of the Wild Plains», и его нужно приручить до сдачи задания. Trapclaw (краб, 42 уровень) патрулирует под водой, а Ghostmaw (кроколиск, 42 уровень, элита) – по реке между Wheeler's Grange и Rog'Mar.",
-          "tipp": "Не убейте Ombassa случайно при первом призыве – по данным Icy Veins, потом в одиночку до него уже не добраться.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Три питомца (по данным Icy Veins)",
-              "kopf": [
-                "Имя",
-                "Семейство",
-                "Уровень",
-                "Место (прибл.)",
-                "Особенность"
-              ],
-              "zeilen": [
-                [
-                  "Ombassa",
-                  "Кошка",
-                  "41 элита",
-                  "59,6 / 53,6",
-                  "Только через «Tallstrider Call» в «King of the Wild Plains»; Рывок, быстрые атаки (1,6 сек.)"
-                ],
-                [
-                  "Trapclaw",
-                  "Краб",
-                  "42",
-                  "82,4 / 53,5 (под водой)",
-                  "Патрулирует, долгий респаун; конкуренция из-за «WANTED: Trapclaw»"
-                ],
-                [
-                  "Ghostmaw",
-                  "Кроколиск",
-                  "42 элита",
-                  "51,3 / 75,3 – 63,5 / 36,5",
-                  "Патрулирует реку; Расчленение и Укус; задание «WANTED: Ghostmaw»"
-                ]
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-27-celebration-pass",
-      "datum": "2026-11-27",
-      "kat": "System",
-      "titel": "WoW Celebration Pass: Ein Jahr Spielzeit günstiger – Angebot läuft bis 7. Dezember",
-      "text": "Zum Start von WoW Forever bietet Blizzard laut Icy Veins den „WoW Celebration Pass“ an: 365 Tage Spielzeit für 99 € bzw. 120 US-Dollar, laut Icy Veins mindestens 30 Dollar günstiger als ein normales Jahresabo. Die Spielzeit gilt für ganz WoW, also auch für WoW Forever und Classic, und lässt sich an ein laufendes Abo anhängen. Das Angebot gilt nur bis zum 7. Dezember 2026.",
-      "tipp": "Wollt ihr sowieso länger bleiben, rechnet kurz nach – das Jahresangebot lohnt sich nur bis zum 7. Dezember.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Das Wichtigste",
-          "punkte": [
-            "Preis: 99 € bzw. 120 US-Dollar für 365 Tage Spielzeit.",
-            "Gilt für WoW Forever, WoW Classic und das aktuelle WoW.",
-            "Bestehende Spielzeit oder ein laufendes Abo wird um 365 Tage verlängert.",
-            "Wie bei Jahresabos üblich gibt es laut Icy Veins zusätzliche Boni wie Reittiere und Haustiere.",
-            "Angebot gültig bis 7. Dezember 2026."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Icy Veins – Limited-Time Yearly Subscription Discount: WoW Forever Celebration Pass",
-          "url": "https://www.icy-veins.com/wow-forever/news/limited-time-yearly-subscription-discount-wow-forever-celebration-pass/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "System",
-          "titel": "WoW Celebration Pass: A year of game time for less – offer runs until December 7",
-          "text": "To celebrate the launch of WoW Forever, Blizzard is offering the “WoW Celebration Pass”, according to Icy Veins: 365 days of game time for €99 or $120, which Icy Veins says is at least $30 cheaper than a regular yearly subscription. The game time covers all of WoW, including WoW Forever and Classic, and can be added on top of an active subscription. The offer is only valid until December 7, 2026.",
-          "tipp": "If you're planning to stick around anyway, do the math – the yearly deal is only available until December 7.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Key facts",
-              "punkte": [
-                "Price: €99 or $120 for 365 days of game time.",
-                "Valid for WoW Forever, WoW Classic and modern WoW.",
-                "Existing game time or an active subscription is extended by 365 days.",
-                "As usual for yearly subscriptions, Icy Veins says there are extra bonuses such as mounts and pets.",
-                "Offer valid until December 7, 2026."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Système",
-          "titel": "WoW Celebration Pass : un an de temps de jeu moins cher – offre valable jusqu'au 7 décembre",
-          "text": "Pour fêter le lancement de WoW Forever, Blizzard propose le « WoW Celebration Pass », selon Icy Veins : 365 jours de temps de jeu pour 99 € ou 120 dollars, soit au moins 30 dollars de moins qu'un abonnement annuel classique d'après Icy Veins. Le temps de jeu vaut pour tout WoW, y compris WoW Forever et Classic, et peut s'ajouter à un abonnement en cours. L'offre n'est valable que jusqu'au 7 décembre 2026.",
-          "tipp": "Si vous comptez rester de toute façon, faites le calcul – l'offre annuelle n'est valable que jusqu'au 7 décembre.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "L'essentiel",
-              "punkte": [
-                "Prix : 99 € ou 120 dollars pour 365 jours de temps de jeu.",
-                "Valable pour WoW Forever, WoW Classic et le WoW actuel.",
-                "Le temps de jeu existant ou l'abonnement en cours est prolongé de 365 jours.",
-                "Comme d'habitude pour les abonnements annuels, Icy Veins mentionne des bonus comme des montures et des mascottes.",
-                "Offre valable jusqu'au 7 décembre 2026."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Sistema",
-          "titel": "WoW Celebration Pass: un año de tiempo de juego más barato – la oferta dura hasta el 7 de diciembre",
-          "text": "Para celebrar el lanzamiento de WoW Forever, Blizzard ofrece el «WoW Celebration Pass», según Icy Veins: 365 días de tiempo de juego por 99 € o 120 dólares, al menos 30 dólares menos que una suscripción anual normal según Icy Veins. El tiempo de juego vale para todo WoW, incluidos WoW Forever y Classic, y se puede sumar a una suscripción activa. La oferta solo es válida hasta el 7 de diciembre de 2026.",
-          "tipp": "Si de todas formas pensáis seguir jugando, echad cuentas: la oferta anual solo está disponible hasta el 7 de diciembre.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Lo más importante",
-              "punkte": [
-                "Precio: 99 € o 120 dólares por 365 días de tiempo de juego.",
-                "Válido para WoW Forever, WoW Classic y el WoW actual.",
-                "El tiempo de juego existente o la suscripción activa se amplía 365 días.",
-                "Como es habitual en las suscripciones anuales, según Icy Veins hay bonificaciones extra como monturas y mascotas.",
-                "Oferta válida hasta el 7 de diciembre de 2026."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Система",
-          "titel": "WoW Celebration Pass: год игрового времени дешевле – предложение действует до 7 декабря",
-          "text": "В честь запуска WoW Forever Blizzard, по данным Icy Veins, предлагает «WoW Celebration Pass»: 365 дней игрового времени за 99 € или 120 долларов – по словам Icy Veins, это как минимум на 30 долларов дешевле обычной годовой подписки. Игровое время действует для всего WoW, включая WoW Forever и Classic, и может добавляться к активной подписке. Предложение действует только до 7 декабря 2026 года.",
-          "tipp": "Если вы всё равно собираетесь играть дальше, посчитайте – годовое предложение доступно только до 7 декабря.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Главное",
-              "punkte": [
-                "Цена: 99 € или 120 долларов за 365 дней игрового времени.",
-                "Действует для WoW Forever, WoW Classic и актуального WoW.",
-                "Имеющееся игровое время или активная подписка продлевается на 365 дней.",
-                "Как обычно для годовых подписок, по данным Icy Veins, есть дополнительные бонусы, например транспорт и питомцы.",
-                "Предложение действует до 7 декабря 2026 года."
               ]
             }
           ]
