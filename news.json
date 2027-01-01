@@ -1,12 +1,474 @@
 {
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2027-01-01-arcanum-kopf-beine",
+      "datum": "2027-01-01",
+      "kat": "System",
+      "top": true,
+      "titel": "Vergessene Verzauberungen für Kopf und Beine: So kommt ihr an Arcanums – laut Icy Veins",
+      "text": "Icy Veins erinnert an die Arcanums, die laut der Seite bis zur Ankunft von Zul'Gurub größtenteils die besten Verzauberungen für Helm und Hose sind. Dafür braucht ihr ein Libram – ein sehr seltener, handelbarer Fund von Gegnern ab Stufe 55 – plus bestimmte Materialien. Abgegeben wird in Düsterbruch oder in der Brennenden Steppe.",
+      "tipp": "Ein Libram müsst ihr nicht selbst finden: Es ist nicht gebunden, also lohnt ein Blick ins Auktionshaus.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Arcanums aus Düsterbruch (bei Lorekeeper Lydros, Vorquest Elven Legends in Feralas)",
+          "kopf": [
+            "Arcanum",
+            "Bonus"
+          ],
+          "zeilen": [
+            [
+              "Focus",
+              "+8 Zauberschaden/Heilung"
+            ],
+            [
+              "Protection",
+              "+1 % Ausweichen"
+            ],
+            [
+              "Rapidity",
+              "+1 % Tempo (auch Zaubertempo)"
+            ]
+          ]
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Lesser Arcanums aus der Brennenden Steppe (bei Mathredis Firestar, je 30 Gold)",
+          "kopf": [
+            "Arcanum",
+            "Bonus"
+          ],
+          "zeilen": [
+            [
+              "Constitution",
+              "+150 Leben"
+            ],
+            [
+              "Resilience",
+              "+20 Feuerwiderstand"
+            ],
+            [
+              "Rumination",
+              "+150 Mana"
+            ],
+            [
+              "Tenacity",
+              "+125 Rüstung"
+            ],
+            [
+              "Voracity",
+              "+8 auf ein Primärattribut"
+            ]
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Gut zu wissen",
+          "punkte": [
+            "Die Quests in der Brennenden Steppe erscheinen nur, wenn ihr das passende Libram dabeihabt – sonst gibt es keine Voraussetzung.",
+            "Die Düsterbruch-Rezepte brauchen u. a. einen Pristine Black Diamond und Large Brilliant Shards.",
+            "Für die Brennende Steppe braucht ihr u. a. einen Black Diamond und Material aus den Schwarzfelstiefen, Teufelswald, Krater von Un'Goro und den Verwüsteten Landen."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Icy Veins: This Forgotten WoW Forever Enchant Can Power Up Your Helm and Legs",
+          "url": "https://www.icy-veins.com/wow-forever/news/this-forgotten-wow-forever-enchant-can-power-up-your-helm-and-legs/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "System",
+          "titel": "Forgotten enchants for head and legs: how to get Arcanums – according to Icy Veins",
+          "text": "Icy Veins reminds players of the Arcanums, which according to the site are mostly the best enchants for helms and legs until Zul'Gurub arrives. You need a Libram – a very rare, tradeable drop from level 55+ mobs – plus specific materials. You turn them in at Dire Maul or in the Burning Steppes.",
+          "tipp": "You don't have to find a Libram yourself: it's not bound, so check the Auction House.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Dire Maul Arcanums (at Lorekeeper Lydros, prerequisite quest Elven Legends in Feralas)",
+              "kopf": [
+                "Arcanum",
+                "Bonus"
+              ],
+              "zeilen": [
+                [
+                  "Focus",
+                  "+8 spell damage/healing"
+                ],
+                [
+                  "Protection",
+                  "+1% dodge"
+                ],
+                [
+                  "Rapidity",
+                  "+1% haste (including spell haste)"
+                ]
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Burning Steppes Lesser Arcanums (at Mathredis Firestar, 30 gold each)",
+              "kopf": [
+                "Arcanum",
+                "Bonus"
+              ],
+              "zeilen": [
+                [
+                  "Constitution",
+                  "+150 health"
+                ],
+                [
+                  "Resilience",
+                  "+20 fire resistance"
+                ],
+                [
+                  "Rumination",
+                  "+150 mana"
+                ],
+                [
+                  "Tenacity",
+                  "+125 armor"
+                ],
+                [
+                  "Voracity",
+                  "+8 to one primary stat"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Good to know",
+              "punkte": [
+                "The Burning Steppes quests only appear if you carry the matching Libram – otherwise there are no prerequisites.",
+                "The Dire Maul recipes require, among other things, a Pristine Black Diamond and Large Brilliant Shards.",
+                "For the Burning Steppes you need, among other things, a Black Diamond and materials from Blackrock Depths, Felwood, Un'Goro Crater and the Blasted Lands."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Système",
+          "titel": "Enchantements oubliés pour la tête et les jambes : comment obtenir les Arcanums – selon Icy Veins",
+          "text": "Icy Veins rappelle l'existence des Arcanums qui, selon le site, sont pour la plupart les meilleurs enchantements de casque et de jambes jusqu'à l'arrivée de Zul'Gurub. Il faut un Libram – un butin très rare et échangeable sur les monstres de niveau 55 et plus – ainsi que certains composants. On les rend à Hache-Tripes ou dans les Steppes ardentes.",
+          "tipp": "Inutile de trouver un Libram vous-même : il n'est pas lié, jetez donc un œil à l'hôtel des ventes.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Arcanums de Hache-Tripes (auprès de Lorekeeper Lydros, quête préalable Elven Legends à Feralas)",
+              "kopf": [
+                "Arcanum",
+                "Bonus"
+              ],
+              "zeilen": [
+                [
+                  "Focus",
+                  "+8 dégâts des sorts/soins"
+                ],
+                [
+                  "Protection",
+                  "+1 % d'esquive"
+                ],
+                [
+                  "Rapidity",
+                  "+1 % de hâte (y compris hâte des sorts)"
+                ]
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Lesser Arcanums des Steppes ardentes (auprès de Mathredis Firestar, 30 po chacun)",
+              "kopf": [
+                "Arcanum",
+                "Bonus"
+              ],
+              "zeilen": [
+                [
+                  "Constitution",
+                  "+150 points de vie"
+                ],
+                [
+                  "Resilience",
+                  "+20 résistance au Feu"
+                ],
+                [
+                  "Rumination",
+                  "+150 mana"
+                ],
+                [
+                  "Tenacity",
+                  "+125 armure"
+                ],
+                [
+                  "Voracity",
+                  "+8 à une caractéristique principale"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Bon à savoir",
+              "punkte": [
+                "Les quêtes des Steppes ardentes n'apparaissent que si vous avez le Libram correspondant sur vous – sinon aucun prérequis.",
+                "Les recettes de Hache-Tripes demandent entre autres un Pristine Black Diamond et des Large Brilliant Shards.",
+                "Pour les Steppes ardentes, il faut entre autres un Black Diamond et des composants des Profondeurs de Rochenoire, de Gangrebois, du cratère d'Un'Goro et des Terres foudroyées."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Sistema",
+          "titel": "Encantamientos olvidados para cabeza y piernas: cómo conseguir los Arcanums – según Icy Veins",
+          "text": "Icy Veins recuerda los Arcanums, que según la web son en su mayoría los mejores encantamientos para casco y piernas hasta que llegue Zul'Gurub. Necesitas un Libram – un botín muy raro y comerciable de enemigos de nivel 55 o más – y ciertos materiales. Se entregan en La Masacre o en las Estepas Ardientes.",
+          "tipp": "No hace falta que encuentres tú el Libram: no está ligado, así que mira en la casa de subastas.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Arcanums de La Masacre (con Lorekeeper Lydros, misión previa Elven Legends en Feralas)",
+              "kopf": [
+                "Arcanum",
+                "Bonificación"
+              ],
+              "zeilen": [
+                [
+                  "Focus",
+                  "+8 daño/sanación con hechizos"
+                ],
+                [
+                  "Protection",
+                  "+1 % de esquiva"
+                ],
+                [
+                  "Rapidity",
+                  "+1 % de celeridad (también con hechizos)"
+                ]
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Lesser Arcanums de las Estepas Ardientes (con Mathredis Firestar, 30 de oro cada uno)",
+              "kopf": [
+                "Arcanum",
+                "Bonificación"
+              ],
+              "zeilen": [
+                [
+                  "Constitution",
+                  "+150 de salud"
+                ],
+                [
+                  "Resilience",
+                  "+20 de resistencia al Fuego"
+                ],
+                [
+                  "Rumination",
+                  "+150 de maná"
+                ],
+                [
+                  "Tenacity",
+                  "+125 de armadura"
+                ],
+                [
+                  "Voracity",
+                  "+8 a un atributo principal"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Conviene saber",
+              "punkte": [
+                "Las misiones de las Estepas Ardientes solo aparecen si llevas el Libram correspondiente; si no, no hay requisitos.",
+                "Las recetas de La Masacre piden, entre otras cosas, un Pristine Black Diamond y Large Brilliant Shards.",
+                "Para las Estepas Ardientes necesitas, entre otras cosas, un Black Diamond y materiales de las Profundidades de Roca Negra, Frondavil, el Cráter de Un'Goro y las Tierras Devastadas."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Система",
+          "titel": "Забытые чары для головы и ног: как получить Arcanums – по данным Icy Veins",
+          "text": "Icy Veins напоминает об Arcanums, которые, по данным сайта, до выхода Zul'Gurub в основном остаются лучшими чарами для шлема и штанов. Понадобится Libram – очень редкая передаваемая добыча с противников 55+ уровня – и определённые материалы. Сдают их в Забытом Городе или в Пылающих степях.",
+          "tipp": "Libram не обязательно выбивать самому: он не привязывается, так что загляните на аукцион.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Arcanums из Забытого Города (у Lorekeeper Lydros, предварительное задание Elven Legends в Фераласе)",
+              "kopf": [
+                "Arcanum",
+                "Бонус"
+              ],
+              "zeilen": [
+                [
+                  "Focus",
+                  "+8 к силе заклинаний/исцеления"
+                ],
+                [
+                  "Protection",
+                  "+1% к уклонению"
+                ],
+                [
+                  "Rapidity",
+                  "+1% к скорости (в том числе заклинаний)"
+                ]
+              ]
+            },
+            {
+              "typ": "tabelle",
+              "titel": "Lesser Arcanums из Пылающих степей (у Mathredis Firestar, по 30 золота)",
+              "kopf": [
+                "Arcanum",
+                "Бонус"
+              ],
+              "zeilen": [
+                [
+                  "Constitution",
+                  "+150 к здоровью"
+                ],
+                [
+                  "Resilience",
+                  "+20 к сопротивлению огню"
+                ],
+                [
+                  "Rumination",
+                  "+150 к мане"
+                ],
+                [
+                  "Tenacity",
+                  "+125 к броне"
+                ],
+                [
+                  "Voracity",
+                  "+8 к одной основной характеристике"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Полезно знать",
+              "punkte": [
+                "Задания в Пылающих степях появляются, только если у вас есть подходящий Libram – других требований нет.",
+                "Для рецептов Забытого Города нужны, среди прочего, Pristine Black Diamond и Large Brilliant Shards.",
+                "Для Пылающих степей нужны, среди прочего, Black Diamond и материалы из Глубин Черной горы, Оскверненного леса, кратера Ун'Горо и Выжженных земель."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2027-01-01-raid-logs-woche-3",
+      "datum": "2027-01-01",
+      "kat": "Raids",
+      "titel": "Raid-Logs Woche 3: Magier holen auf, Schurken bleiben vorn – laut Icy Veins",
+      "text": "Icy Veins hat die Warcraft-Logs der dritten Raidwoche ausgewertet (keine Blizzard-Angabe). Am Hyjalgipfel bleiben die Top 6 gleich, Täuschung zieht knapp an Meucheln vorbei, Arkan steigt um fünf Plätze auf Rang 9, Vergeltung fällt von 7 auf 13. Die Zahl der Spieler in den Raids wächst weiter, aber langsamer als in der Vorwoche.",
+      "tipp": "Spielt, was euch Spaß macht: Die Unterschiede betreffen vor allem die besten 5 % der Spieler, nicht den entspannten Gildenraid.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "liste",
+          "titel": "Die wichtigsten Punkte",
+          "punkte": [
+            "Hyjalgipfel: rund 2,4 Millionen Logs (über 10 % mehr), Verstärker-Schamanen überholen Furor-Krieger bei der Beliebtheit.",
+            "Barrow Deeps: rund 1,15 Millionen Logs (etwa 10 % mehr), Täuschung steigt auf Platz 3 der Beliebtheit.",
+            "Onyxia: etwas weniger Logs, Arkan erstmals unter den drei beliebtesten Spezialisierungen.",
+            "Frostmagier bleiben im Schaden auf dem letzten Platz, Überleben und Kampf steigen je einen Platz.",
+            "Beim Endboss The Wild King dominieren Nahkämpfer."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Icy Veins: Slower Growth, Mages Climbing: Most Popular and Top DPS Specs for WoW Forever Raids, Week 3",
+          "url": "https://www.icy-veins.com/wow-forever/news/slower-growth-mages-climbing-most-popular-and-top-dps-specs-for-wow-forever-raids-week-3/"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "Raids",
+          "titel": "Raid logs week 3: Mages catching up, Rogues stay on top – according to Icy Veins",
+          "text": "Icy Veins analyzed the Warcraft Logs from the third raid week (not Blizzard data). At Hyjal Summit the top 6 stay the same, Subtlety edges past Assassination, Arcane climbs five spots to 9th and Retribution drops from 7th to 13th. Raid participation keeps growing, but more slowly than the week before.",
+          "tipp": "Play what you enjoy: the differences mostly matter for the top 5% of players, not for a relaxed guild raid.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Key points",
+              "punkte": [
+                "Hyjal Summit: about 2.4 million logs (over 10% more), Enhancement Shamans overtake Fury Warriors in popularity.",
+                "Barrow Deeps: about 1.15 million logs (roughly 10% more), Subtlety rises to 3rd in popularity.",
+                "Onyxia: slightly fewer logs, Arcane in the top 3 most popular specs for the first time.",
+                "Frost Mages remain last in damage, Survival and Combat each climb one spot.",
+                "Melee specs dominate the final boss, The Wild King."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Raids",
+          "titel": "Logs de raid semaine 3 : les mages remontent, les voleurs restent en tête – selon Icy Veins",
+          "text": "Icy Veins a analysé les Warcraft Logs de la troisième semaine de raid (pas des données de Blizzard). Au Sommet d'Hyjal, le top 6 ne bouge pas, Finesse passe de peu devant Assassinat, Arcanes gagne cinq places pour atteindre la 9e et Vindicte chute de la 7e à la 13e place. La participation aux raids continue de croître, mais plus lentement que la semaine précédente.",
+          "tipp": "Jouez ce qui vous plaît : les écarts concernent surtout les 5 % des meilleurs joueurs, pas le raid de guilde détendu.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Les points clés",
+              "punkte": [
+                "Sommet d'Hyjal : environ 2,4 millions de logs (plus de 10 % en plus), les chamans Amélioration dépassent les guerriers Fureur en popularité.",
+                "Barrow Deeps : environ 1,15 million de logs (environ 10 % en plus), Finesse monte à la 3e place en popularité.",
+                "Onyxia : un peu moins de logs, Arcanes entre pour la première fois dans le top 3 des spécialisations les plus jouées.",
+                "Les mages Givre restent derniers en dégâts, Survie et Combat gagnent chacun une place.",
+                "Les spécialisations de mêlée dominent le boss final, The Wild King."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Bandas",
+          "titel": "Registros de banda semana 3: los magos remontan, los pícaros siguen arriba – según Icy Veins",
+          "text": "Icy Veins ha analizado los Warcraft Logs de la tercera semana de bandas (no son datos de Blizzard). En la Cima Hyjal el top 6 se mantiene, Sutileza supera por poco a Asesinato, Arcano sube cinco puestos hasta el 9.º y Reprensión cae del 7.º al 13.º. La participación en bandas sigue creciendo, pero más despacio que la semana anterior.",
+          "tipp": "Juega lo que te divierta: las diferencias importan sobre todo al 5 % de mejores jugadores, no a una banda de hermandad tranquila.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Lo más importante",
+              "punkte": [
+                "Cima Hyjal: unos 2,4 millones de registros (más de un 10 % más); los chamanes Mejora superan a los guerreros Furia en popularidad.",
+                "Barrow Deeps: unos 1,15 millones de registros (alrededor de un 10 % más); Sutileza sube al 3.er puesto en popularidad.",
+                "Onyxia: algo menos de registros; Arcano entra por primera vez entre las tres especializaciones más jugadas.",
+                "Los magos Escarcha siguen últimos en daño; Supervivencia y Combate suben un puesto cada una.",
+                "Las especializaciones cuerpo a cuerpo dominan el jefe final, The Wild King."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Рейды",
+          "titel": "Логи рейдов, неделя 3: маги догоняют, разбойники по-прежнему впереди – по данным Icy Veins",
+          "text": "Icy Veins проанализировал Warcraft Logs третьей рейдовой недели (это не данные Blizzard). На вершине Хиджала первая шестёрка не изменилась, «Скрытность» чуть обошла «Ликвидацию», «Тайная магия» поднялась на пять мест до 9-го, а «Воздаяние» опустилось с 7-го на 13-е. Число игроков в рейдах продолжает расти, но медленнее, чем неделей ранее.",
+          "tipp": "Играйте тем, что нравится: разница важна в основном для лучших 5% игроков, а не для спокойного гильдейского рейда.",
+          "inhalt": [
+            {
+              "typ": "liste",
+              "titel": "Главное",
+              "punkte": [
+                "Вершина Хиджала: около 2,4 млн логов (больше чем на 10%), шаманы «Совершенствования» обогнали воинов «Неистовства» по популярности.",
+                "Barrow Deeps: около 1,15 млн логов (примерно на 10% больше), «Скрытность» поднялась на 3-е место по популярности.",
+                "Ониксия: логов немного меньше, «Тайная магия» впервые вошла в тройку самых популярных специализаций.",
+                "Маги «Льда» остаются последними по урону, «Выживание» и «Бой» поднялись на одно место.",
+                "На финальном боссе The Wild King доминируют бойцы ближнего боя."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2026-12-30-aschenbringer-kehrt-zurueck",
       "datum": "2026-12-30",
       "kat": "Events",
-      "top": true,
       "titel": "Aschenbringer und Scarlet Enclave sollen zurückkommen – wann und wie, ist offen",
       "text": "Laut GameRant hat Blizzard-Entwickler Josh „Aggrend“ Greenfield im offiziellen WoW-Forever-Podcast (Episode 7) bestätigt, dass die Scarlet Enclave und der Aschenbringer „irgendwann“ in WoW Forever zurückkehren. Einen Termin und Details, wie man an den Aschenbringer kommt, gibt es noch nicht. Unabhängig davon steht auf Blizzards Roadmap für Frühjahr 2027 eine neue legendäre Questreihe, deren Belohnung noch unbekannt ist.",
       "tipp": "Kein Grund zur Eile: Bis Blizzard Details nennt, lohnt es sich nicht, dafür schon Gold oder Material zu horten.",
@@ -9152,489 +9614,6 @@
                 "Нежить: Прикосновение могилы больше не срабатывает на целях под прерываемым контролем или обездвиживанием (например, Кольцо льда).",
                 "Подземелья: несколько боссов в Забытом Городе, Некроситете и Стратхольме снова корректно появляются после сброса; в Стратхольме добыча Джариена и Сотоса теперь достается всей группе.",
                 "Предметы: Кольцо Дона Родриго больше не ограничено классом, но его нельзя носить вместе с Кольцом Дона Хулио."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-12-02-raid-vorschau-barrow-deeps",
-      "datum": "2026-12-02",
-      "kat": "Raids",
-      "titel": "Raid-Vorschau: Barrow Deeps versteckt drei Bosse hinter Ruf – Onyxia kommt unverändert",
-      "text": "Eine Woche vor dem Raid-Start am 9. Dezember hat Blizzard im Video „Forever’s First Raids“ die drei ersten Raids vorgestellt. Im 10-Spieler-Raid Barrow Deeps gibt es acht Bosse: Die ersten fünf lassen je ein Bruchstück der Brosche der Wächter fallen, und erst mit genug Ruf bei den Wächtern lässt sie sich wiederherstellen und öffnet die Tür zu den letzten drei Bossen. Onyxias Hort kehrt laut Blizzard so zurück, „wie man ihn in Erinnerung hat“.",
-      "tipp": "Wenn ihr am 9. Dezember mitraiden wollt, nutzt die letzte Woche für Stufe 60 und Dungeon-Ausrüstung – und haltet nach dem Ruf bei den Wächtern Ausschau, sobald er verfügbar ist.",
-      "video": {
-        "youtube": "SiSLScfbQmQ",
-        "kanal": "World of Warcraft",
-        "titel": "Forever's First Raids | World of Warcraft: Forever"
-      },
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Die drei Raids ab 9. Dezember",
-          "kopf": [
-            "Raid",
-            "Spieler",
-            "Das Wichtigste"
-          ],
-          "zeilen": [
-            [
-              "Barrow Deeps",
-              "10",
-              "8 Bosse in einem alten Nachtelfen-Gefängnis; die letzten 3 erst nach Wiederherstellen der Brosche der Wächter"
-            ],
-            [
-              "Hyjalgipfel",
-              "20",
-              "Neuer Raid um den Wilden König, der die Unsterblichkeit zurückfordert"
-            ],
-            [
-              "Onyxias Hort",
-              "40",
-              "Kehrt laut Blizzard unverändert zurück"
-            ]
-          ]
-        },
-        {
-          "typ": "liste",
-          "titel": "Noch offen",
-          "punkte": [
-            "Wie viel Ruf bei den Wächtern für die Brosche nötig ist, hat Blizzard noch nicht gesagt.",
-            "Was hinter der versiegelten Tür wartet, verrät Blizzard nicht – das sollen Spieler selbst entdecken."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "YouTube (World of Warcraft) – Forever's First Raids",
-          "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ"
-        },
-        {
-          "name": "Wowhead – No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser",
-          "url": "https://www.wowhead.com/forever/news/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser-384036"
-        },
-        {
-          "name": "Output Lag – Barrow Deeps hides its last three bosses behind a Watchers reputation grind",
-          "url": "https://outputlag.com/news/wow-forevers-barrow-deeps-hides-its-last-three-bosses-behind-a-watchers-reputation-grind-and-onyxia-returns-unchanged/"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Raids",
-          "titel": "Raid preview: Barrow Deeps hides three bosses behind reputation – Onyxia returns unchanged",
-          "text": "One week before raids open on December 9, Blizzard presented the first three raids in the video “Forever’s First Raids”. The 10-player raid Barrow Deeps has eight bosses: the first five each drop a fragment of the Brooch of the Wardens, and only with enough reputation with the Watchers can it be restored to open the door to the last three bosses. According to Blizzard, Onyxia's Lair returns “as you remember”.",
-          "tipp": "If you want to raid on December 9, use the last week to reach level 60 and get dungeon gear – and keep an eye out for Watchers reputation as soon as it's available.",
-          "video_titel": "Forever's First Raids | World of Warcraft: Forever",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "The three raids from December 9",
-              "kopf": [
-                "Raid",
-                "Players",
-                "Key facts"
-              ],
-              "zeilen": [
-                [
-                  "Barrow Deeps",
-                  "10",
-                  "8 bosses in an ancient night elf prison; the last 3 only after restoring the Brooch of the Wardens"
-                ],
-                [
-                  "Hyjal Summit",
-                  "20",
-                  "New raid about the Wild King, who wants immortality back"
-                ],
-                [
-                  "Onyxia's Lair",
-                  "40",
-                  "Returns unchanged, according to Blizzard"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Still open",
-              "punkte": [
-                "Blizzard hasn't said how much Watchers reputation the brooch requires.",
-                "Blizzard isn't revealing what waits behind the sealed door – players are meant to discover it themselves."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Raids",
-          "titel": "Aperçu des raids : Barrow Deeps cache trois boss derrière la réputation – Onyxia revient inchangée",
-          "text": "Une semaine avant l'ouverture des raids le 9 décembre, Blizzard a présenté les trois premiers raids dans la vidéo « Forever’s First Raids ». Le raid à 10 joueurs Barrow Deeps compte huit boss : les cinq premiers laissent chacun tomber un fragment de la Broche des Gardiens, et ce n'est qu'avec assez de réputation auprès des Guetteurs qu'elle peut être restaurée pour ouvrir la porte des trois derniers boss. Selon Blizzard, le repaire d'Onyxia revient « tel que vous vous en souvenez ».",
-          "tipp": "Si vous voulez raider le 9 décembre, profitez de la dernière semaine pour atteindre le niveau 60 et vous équiper en donjon – et surveillez la réputation auprès des Guetteurs dès qu'elle sera disponible.",
-          "video_titel": "Les premiers raids de Forever | World of Warcraft: Forever",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Les trois raids à partir du 9 décembre",
-              "kopf": [
-                "Raid",
-                "Joueurs",
-                "L'essentiel"
-              ],
-              "zeilen": [
-                [
-                  "Barrow Deeps",
-                  "10",
-                  "8 boss dans une ancienne prison elfe de la nuit ; les 3 derniers seulement après avoir restauré la Broche des Gardiens"
-                ],
-                [
-                  "Sommet d'Hyjal",
-                  "20",
-                  "Nouveau raid autour du Roi sauvage, qui réclame l'immortalité"
-                ],
-                [
-                  "Repaire d'Onyxia",
-                  "40",
-                  "Revient inchangé, selon Blizzard"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Encore inconnu",
-              "punkte": [
-                "Blizzard n'a pas encore dit combien de réputation auprès des Guetteurs la broche exige.",
-                "Blizzard ne révèle pas ce qui attend derrière la porte scellée – les joueurs doivent le découvrir eux-mêmes."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Bandas",
-          "titel": "Avance de bandas: Barrow Deeps oculta tres jefes tras la reputación; Onyxia vuelve sin cambios",
-          "text": "Una semana antes de que abran las bandas el 9 de diciembre, Blizzard presentó las tres primeras en el vídeo «Forever’s First Raids». La banda de 10 jugadores Barrow Deeps tiene ocho jefes: los cinco primeros sueltan cada uno un fragmento del Broche de los Guardianes, y solo con suficiente reputación con los Vigías se puede restaurar para abrir la puerta a los tres últimos jefes. Según Blizzard, la Guarida de Onyxia vuelve «tal y como la recuerdas».",
-          "tipp": "Si queréis ir de banda el 9 de diciembre, aprovechad la última semana para llegar al nivel 60 y conseguir equipo de mazmorra, y estad atentos a la reputación con los Vigías en cuanto esté disponible.",
-          "video_titel": "Las primeras bandas de Forever | World of Warcraft: Forever",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Las tres bandas desde el 9 de diciembre",
-              "kopf": [
-                "Banda",
-                "Jugadores",
-                "Lo más importante"
-              ],
-              "zeilen": [
-                [
-                  "Barrow Deeps",
-                  "10",
-                  "8 jefes en una antigua prisión elfa de la noche; los 3 últimos solo tras restaurar el Broche de los Guardianes"
-                ],
-                [
-                  "Cima Hyjal",
-                  "20",
-                  "Nueva banda en torno al Rey Salvaje, que reclama la inmortalidad"
-                ],
-                [
-                  "Guarida de Onyxia",
-                  "40",
-                  "Vuelve sin cambios, según Blizzard"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Aún sin confirmar",
-              "punkte": [
-                "Blizzard aún no ha dicho cuánta reputación con los Vigías hace falta para el broche.",
-                "Blizzard no revela qué espera tras la puerta sellada: los jugadores deben descubrirlo por sí mismos."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Рейды",
-          "titel": "Обзор рейдов: Barrow Deeps прячет трех боссов за репутацией – Ониксия возвращается без изменений",
-          "text": "За неделю до открытия рейдов 9 декабря Blizzard представила первые три рейда в видео «Forever’s First Raids». В рейде на 10 игроков Barrow Deeps восемь боссов: первые пять оставляют по фрагменту Броши Стражей, и только с достаточной репутацией у Дозорных ее можно восстановить и открыть дверь к последним трем боссам. По словам Blizzard, Логово Ониксии возвращается «таким, каким вы его помните».",
-          "tipp": "Если хотите рейдить 9 декабря, используйте последнюю неделю, чтобы дойти до 60 уровня и собрать экипировку из подземелий, – и следите за репутацией у Дозорных, как только она станет доступна.",
-          "video_titel": "Первые рейды Forever | World of Warcraft: Forever",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Три рейда с 9 декабря",
-              "kopf": [
-                "Рейд",
-                "Игроков",
-                "Главное"
-              ],
-              "zeilen": [
-                [
-                  "Barrow Deeps",
-                  "10",
-                  "8 боссов в древней тюрьме ночных эльфов; последние 3 – только после восстановления Броши Стражей"
-                ],
-                [
-                  "Вершина Хиджала",
-                  "20",
-                  "Новый рейд о Диком Короле, который требует вернуть бессмертие"
-                ],
-                [
-                  "Логово Ониксии",
-                  "40",
-                  "Возвращается без изменений, по словам Blizzard"
-                ]
-              ]
-            },
-            {
-              "typ": "liste",
-              "titel": "Пока неизвестно",
-              "punkte": [
-                "Blizzard пока не сообщила, сколько репутации у Дозорных нужно для броши.",
-                "Blizzard не раскрывает, что ждет за запечатанной дверью, – игроки должны узнать это сами."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-11-30-duesterbruch-tribut-truhe",
-      "datum": "2026-11-30",
-      "kat": "Dungeons",
-      "titel": "Tributlauf in Düsterbruch: Fehler kosten jetzt blaue Gegenstände aus der Truhe",
-      "text": "Laut Wowhead (noch nicht von Blizzard bestätigt) enthält die Tribut-Truhe in Düsterbruch Nord jetzt bis zu 3 blaue Gegenstände – für jede „Strafe“ im Lauf fällt einer weg, vermutlich bis auf mindestens 1. Als Strafen gelten laut den Tests das Zurücksetzen einer Wache, des Captains oder des Königs sowie ein Captain Kromcrush, der beim Spawnen der Truhe noch auf seinem Posten steht.",
-      "tipp": "Sprecht Captain Kromcrush nach dem Tod von König Gordok an, bevor die Truhe erscheint – laut Wowhead-Tests rettet das einen blauen Gegenstand.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "liste",
-          "titel": "Vermutete Strafen (laut Wowhead)",
-          "punkte": [
-            "Eine Wache, Captain Kromcrush oder König Gordok wird zurückgesetzt (Reset).",
-            "Captain Kromcrush steht beim Spawnen der Truhe noch auf seinem Posten.",
-            "Die Falle beim zweiten Boss hat laut Tests keinen Einfluss."
-          ]
-        },
-        {
-          "typ": "tabelle",
-          "titel": "Testläufe von Wowhead",
-          "kopf": [
-            "Ablauf",
-            "Blaue Gegenstände"
-          ],
-          "zeilen": [
-            [
-              "Ohne Falle, Captain zurückgesetzt, Captain auf Posten",
-              "1"
-            ],
-            [
-              "Ohne Falle, an Captain vorbeigeschlichen, Captain auf Posten",
-              "2"
-            ],
-            [
-              "Mit Falle, an Captain vorbeigeschlichen, Captain auf Posten",
-              "2"
-            ],
-            [
-              "Mit Falle, Gordok-Ogeranzug",
-              "3"
-            ],
-            [
-              "Mit Falle, Captain nach dem König angesprochen",
-              "3"
-            ]
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Wowhead – Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever",
-          "url": "https://www.wowhead.com/forever/news/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever-383989"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Dungeons",
-          "titel": "Dire Maul tribute run: mistakes now cost you blue items from the chest",
-          "text": "According to Wowhead (not yet confirmed by Blizzard), the tribute chest in Dire Maul North now holds up to 3 blue items – each “penalty” during the run removes one, probably down to a minimum of 1. According to the tests, penalties include resetting a guard, the captain or the king, and Captain Kromcrush still standing at his post when the chest spawns.",
-          "tipp": "Talk to Captain Kromcrush after King Gordok dies, before the chest appears – according to Wowhead's tests this saves one blue item.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Suspected penalties (according to Wowhead)",
-              "punkte": [
-                "A guard, Captain Kromcrush or King Gordok gets reset.",
-                "Captain Kromcrush is still at his post when the chest spawns.",
-                "According to the tests, the trap at the second boss makes no difference."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Wowhead's test runs",
-              "kopf": [
-                "Run",
-                "Blue items"
-              ],
-              "zeilen": [
-                [
-                  "No trap, captain reset, captain at post",
-                  "1"
-                ],
-                [
-                  "No trap, stealthed past captain, captain at post",
-                  "2"
-                ],
-                [
-                  "Trap, stealthed past captain, captain at post",
-                  "2"
-                ],
-                [
-                  "Trap, Gordok Ogre Suit",
-                  "3"
-                ],
-                [
-                  "Trap, talked to captain after the king",
-                  "3"
-                ]
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Donjons",
-          "titel": "Tribut de Hache-Tripes : chaque erreur coûte désormais un objet bleu dans le coffre",
-          "text": "Selon Wowhead (pas encore confirmé par Blizzard), le coffre du tribut de Hache-Tripes Nord contient désormais jusqu'à 3 objets bleus – chaque « pénalité » pendant le run en retire un, probablement jusqu'à un minimum de 1. D'après les tests, les pénalités sont la réinitialisation d'un garde, du capitaine ou du roi, ainsi qu'un capitaine Kromcrush encore à son poste quand le coffre apparaît.",
-          "tipp": "Parlez au capitaine Kromcrush après la mort du roi Gordok, avant que le coffre n'apparaisse – selon les tests de Wowhead, cela sauve un objet bleu.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Pénalités supposées (selon Wowhead)",
-              "punkte": [
-                "Un garde, le capitaine Kromcrush ou le roi Gordok est réinitialisé (reset).",
-                "Le capitaine Kromcrush est encore à son poste quand le coffre apparaît.",
-                "D'après les tests, le piège du deuxième boss n'a aucune influence."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Runs de test de Wowhead",
-              "kopf": [
-                "Déroulement",
-                "Objets bleus"
-              ],
-              "zeilen": [
-                [
-                  "Sans piège, capitaine reset, capitaine à son poste",
-                  "1"
-                ],
-                [
-                  "Sans piège, capitaine évité en camouflage, capitaine à son poste",
-                  "2"
-                ],
-                [
-                  "Avec piège, capitaine évité en camouflage, capitaine à son poste",
-                  "2"
-                ],
-                [
-                  "Avec piège, costume d'ogre Gordok",
-                  "3"
-                ],
-                [
-                  "Avec piège, capitaine abordé après le roi",
-                  "3"
-                ]
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Mazmorras",
-          "titel": "Tributo de La Masacre: cada error cuesta ahora un objeto azul del cofre",
-          "text": "Según Wowhead (aún no confirmado por Blizzard), el cofre del tributo de La Masacre Norte contiene ahora hasta 3 objetos azules: cada «penalización» durante la run elimina uno, probablemente hasta un mínimo de 1. Según las pruebas, cuentan como penalización reiniciar a un guardia, al capitán o al rey, y que el capitán Kromcrush siga en su puesto cuando aparece el cofre.",
-          "tipp": "Hablad con el capitán Kromcrush tras la muerte del rey Gordok, antes de que aparezca el cofre: según las pruebas de Wowhead, así salváis un objeto azul.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Penalizaciones supuestas (según Wowhead)",
-              "punkte": [
-                "Se reinicia (reset) a un guardia, al capitán Kromcrush o al rey Gordok.",
-                "El capitán Kromcrush sigue en su puesto cuando aparece el cofre.",
-                "Según las pruebas, la trampa del segundo jefe no influye."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Pruebas de Wowhead",
-              "kopf": [
-                "Desarrollo",
-                "Objetos azules"
-              ],
-              "zeilen": [
-                [
-                  "Sin trampa, capitán reiniciado, capitán en su puesto",
-                  "1"
-                ],
-                [
-                  "Sin trampa, capitán evitado en sigilo, capitán en su puesto",
-                  "2"
-                ],
-                [
-                  "Con trampa, capitán evitado en sigilo, capitán en su puesto",
-                  "2"
-                ],
-                [
-                  "Con trampa, traje de ogro Gordok",
-                  "3"
-                ],
-                [
-                  "Con trampa, hablar con el capitán tras el rey",
-                  "3"
-                ]
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Подземелья",
-          "titel": "Трибьют в Забытом городе: каждая ошибка теперь стоит синей вещи из сундука",
-          "text": "По данным Wowhead (пока не подтверждено Blizzard), сундук трибьюта в Забытом городе (Север) теперь содержит до 3 синих предметов – каждый «штраф» за забег убирает один, вероятно, минимум остаётся 1. По результатам тестов штрафами считаются сброс стражника, капитана или короля, а также то, что капитан Кромкруш всё ещё стоит на посту, когда появляется сундук.",
-          "tipp": "Поговорите с капитаном Кромкрушем после смерти короля Гордока, до появления сундука – по тестам Wowhead это спасает одну синюю вещь.",
-          "inhalt": [
-            {
-              "typ": "liste",
-              "titel": "Предполагаемые штрафы (по данным Wowhead)",
-              "punkte": [
-                "Сброс (ресет) стражника, капитана Кромкруша или короля Гордока.",
-                "Капитан Кромкруш всё ещё на посту, когда появляется сундук.",
-                "По тестам ловушка у второго босса ни на что не влияет."
-              ]
-            },
-            {
-              "typ": "tabelle",
-              "titel": "Тестовые забеги Wowhead",
-              "kopf": [
-                "Ход забега",
-                "Синие предметы"
-              ],
-              "zeilen": [
-                [
-                  "Без ловушки, капитан сброшен, капитан на посту",
-                  "1"
-                ],
-                [
-                  "Без ловушки, капитан обойдён в незаметности, капитан на посту",
-                  "2"
-                ],
-                [
-                  "С ловушкой, капитан обойдён в незаметности, капитан на посту",
-                  "2"
-                ],
-                [
-                  "С ловушкой, костюм огра Гордока",
-                  "3"
-                ],
-                [
-                  "С ловушкой, разговор с капитаном после короля",
-                  "3"
-                ]
               ]
             }
           ]
