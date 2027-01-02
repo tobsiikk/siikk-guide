@@ -1,12 +1,238 @@
 {
-  "stand": "2027-01-01",
+  "stand": "2027-01-02",
   "hinweis": "Wird täglich gegen 8 Uhr morgens automatisch aktualisiert.",
   "eintraege": [
+    {
+      "id": "2027-01-02-forever-collection-endet",
+      "datum": "2027-01-02",
+      "kat": "System",
+      "top": true,
+      "titel": "Warcraft Forever Collection gibt es nur noch bis 11. Januar",
+      "text": "Laut Blizzard ist die Warcraft Forever Collection ein zeitlich begrenztes Paket und nur noch bis zum 11. Januar 2027 erhältlich. Sie enthält alles aus dem Skyborne Epic Pack und zusätzlich Warcraft III: Reforged, die Kampagne Forsaken Kingdom sowie Figuren der Verlassenen und Menschen als Wohnungs-Deko. Für die beiden Skyborne-Pakete nennt Blizzard kein Enddatum.",
+      "tipp": "Wer Warcraft III: Reforged oder die Figuren-Deko haben möchte, sollte vor dem 11. Januar zugreifen – für das Volk der Skyborne allein reicht auch später noch das Heroic Pack.",
+      "video": null,
+      "inhalt": [
+        {
+          "typ": "tabelle",
+          "titel": "Die drei Pakete im Überblick (laut Blizzard)",
+          "kopf": [
+            "Paket",
+            "Inhalt",
+            "Erhältlich bis"
+          ],
+          "zeilen": [
+            [
+              "Skyborne Heroic Pack",
+              "Volk Skyborne mit Startgebiet Zephras Isle, Bodenreittier Cerulean Prideclaw (Reitfertigkeit extra im Spiel kaufen), Rüstungsset, Rucksack, Spielzeug und Wohnungs-Deko",
+              "kein Enddatum genannt"
+            ],
+            [
+              "Skyborne Epic Pack",
+              "Alles aus dem Heroic Pack, dazu 30 Tage Spielzeit, weitere Kosmetik, Wappenröcke und Haustiere",
+              "kein Enddatum genannt"
+            ],
+            [
+              "Warcraft Forever Collection",
+              "Alles aus dem Epic Pack, dazu Warcraft III: Reforged, Kampagne Forsaken Kingdom und zwei Figuren als Wohnungs-Deko",
+              "11. Januar 2027"
+            ]
+          ]
+        },
+        {
+          "typ": "liste",
+          "titel": "Gut zu wissen",
+          "punkte": [
+            "Zum Spielen von WoW Forever selbst braucht ihr nur ein normales Abo oder Spielzeit – die Pakete sind ein Extra.",
+            "Nach den 30 Tagen aus dem Epic Pack oder der Collection läuft das Spiel nur mit Abo oder weiterer Spielzeit weiter.",
+            "Verkauft werden die Pakete im Battle.net-Shop."
+          ]
+        }
+      ],
+      "quellen": [
+        {
+          "name": "Blizzard News: Purchase World of Warcraft: Forever Upgrades",
+          "url": "https://news.blizzard.com/en-us/article/24317866/purchase-world-of-warcraft-forever-upgrades-and-begin-your-next-journey-in-azeroth"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "kat": "System",
+          "titel": "Warcraft Forever Collection only available until January 11",
+          "text": "According to Blizzard, the Warcraft Forever Collection is a limited-time bundle that is only available until January 11, 2027. It includes everything from the Skyborne Epic Pack plus Warcraft III: Reforged, the Forsaken Kingdom campaign and Forsaken and Human figurines as housing decor. Blizzard gives no end date for the two Skyborne packs.",
+          "tipp": "If you want Warcraft III: Reforged or the figurine decor, grab it before January 11 – if you only want the Skyborne race, the Heroic Pack will still do later on.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "The three packs at a glance (according to Blizzard)",
+              "kopf": [
+                "Pack",
+                "Contents",
+                "Available until"
+              ],
+              "zeilen": [
+                [
+                  "Skyborne Heroic Pack",
+                  "Skyborne race with the Zephras Isle starting zone, Cerulean Prideclaw ground mount (riding skill bought separately in-game), armor set, rucksack, toy and housing decor",
+                  "no end date given"
+                ],
+                [
+                  "Skyborne Epic Pack",
+                  "Everything in the Heroic Pack, plus 30 days of game time, extra cosmetics, tabards and pets",
+                  "no end date given"
+                ],
+                [
+                  "Warcraft Forever Collection",
+                  "Everything in the Epic Pack, plus Warcraft III: Reforged, the Forsaken Kingdom campaign and two figurines as housing decor",
+                  "January 11, 2027"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Good to know",
+              "punkte": [
+                "To play WoW Forever itself you only need a regular subscription or game time – the packs are an extra.",
+                "After the 30 days from the Epic Pack or the Collection, you need a subscription or more game time to keep playing.",
+                "The packs are sold in the Battle.net Shop."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "kat": "Système",
+          "titel": "La Warcraft Forever Collection n'est disponible que jusqu'au 11 janvier",
+          "text": "Selon Blizzard, la Warcraft Forever Collection est un lot à durée limitée, disponible uniquement jusqu'au 11 janvier 2027. Elle contient tout le Skyborne Epic Pack, plus Warcraft III: Reforged, la campagne Forsaken Kingdom et des figurines de Réprouvé et d'Humain en décoration de logis. Blizzard n'indique aucune date de fin pour les deux packs Skyborne.",
+          "tipp": "Si vous voulez Warcraft III: Reforged ou les figurines de décoration, achetez avant le 11 janvier – pour la seule race Skyborne, le Heroic Pack suffira aussi plus tard.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Les trois packs en bref (selon Blizzard)",
+              "kopf": [
+                "Pack",
+                "Contenu",
+                "Disponible jusqu'au"
+              ],
+              "zeilen": [
+                [
+                  "Skyborne Heroic Pack",
+                  "Race Skyborne avec la zone de départ Zephras Isle, monture terrestre Cerulean Prideclaw (compétence de monte à acheter à part en jeu), ensemble d'armure, sac à dos, jouet et décoration de logis",
+                  "aucune date de fin indiquée"
+                ],
+                [
+                  "Skyborne Epic Pack",
+                  "Tout le Heroic Pack, plus 30 jours de temps de jeu, des cosmétiques supplémentaires, des tabards et des mascottes",
+                  "aucune date de fin indiquée"
+                ],
+                [
+                  "Warcraft Forever Collection",
+                  "Tout l'Epic Pack, plus Warcraft III: Reforged, la campagne Forsaken Kingdom et deux figurines en décoration de logis",
+                  "11 janvier 2027"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Bon à savoir",
+              "punkte": [
+                "Pour jouer à WoW Forever, un abonnement normal ou du temps de jeu suffit – les packs sont un bonus.",
+                "Après les 30 jours de l'Epic Pack ou de la Collection, il faut un abonnement ou du temps de jeu supplémentaire pour continuer.",
+                "Les packs sont vendus dans la boutique Battle.net."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "kat": "Sistema",
+          "titel": "La Warcraft Forever Collection solo estará disponible hasta el 11 de enero",
+          "text": "Según Blizzard, la Warcraft Forever Collection es un lote por tiempo limitado que solo se puede comprar hasta el 11 de enero de 2027. Incluye todo el Skyborne Epic Pack y además Warcraft III: Reforged, la campaña Forsaken Kingdom y figuras de Renegado y Humano como decoración de la casa. Blizzard no da fecha de fin para los dos packs Skyborne.",
+          "tipp": "Si quieres Warcraft III: Reforged o las figuras decorativas, cómpralo antes del 11 de enero; si solo te interesa la raza Skyborne, el Heroic Pack te seguirá sirviendo más adelante.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Los tres packs de un vistazo (según Blizzard)",
+              "kopf": [
+                "Pack",
+                "Contenido",
+                "Disponible hasta"
+              ],
+              "zeilen": [
+                [
+                  "Skyborne Heroic Pack",
+                  "Raza Skyborne con la zona inicial Zephras Isle, montura terrestre Cerulean Prideclaw (la habilidad de equitación se compra aparte en el juego), conjunto de armadura, mochila, juguete y decoración de la casa",
+                  "sin fecha de fin"
+                ],
+                [
+                  "Skyborne Epic Pack",
+                  "Todo lo del Heroic Pack, más 30 días de tiempo de juego, cosméticos extra, tabardos y mascotas",
+                  "sin fecha de fin"
+                ],
+                [
+                  "Warcraft Forever Collection",
+                  "Todo lo del Epic Pack, más Warcraft III: Reforged, la campaña Forsaken Kingdom y dos figuras como decoración de la casa",
+                  "11 de enero de 2027"
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Conviene saber",
+              "punkte": [
+                "Para jugar a WoW Forever solo necesitas una suscripción normal o tiempo de juego: los packs son un extra.",
+                "Tras los 30 días del Epic Pack o de la Collection, necesitas suscripción o más tiempo de juego para seguir jugando.",
+                "Los packs se venden en la tienda de Battle.net."
+              ]
+            }
+          ]
+        },
+        "ru": {
+          "kat": "Система",
+          "titel": "Warcraft Forever Collection продаётся только до 11 января",
+          "text": "По словам Blizzard, Warcraft Forever Collection — набор с ограниченным сроком продажи, доступный только до 11 января 2027 года. В него входит всё из Skyborne Epic Pack, а также Warcraft III: Reforged, кампания Forsaken Kingdom и фигурки Отрёкшегося и человека для украшения дома. Для двух наборов Skyborne Blizzard дату окончания продаж не называет.",
+          "tipp": "Если вам нужны Warcraft III: Reforged или фигурки для дома, покупайте до 11 января — ради одной расы Skyborne и позже хватит Heroic Pack.",
+          "inhalt": [
+            {
+              "typ": "tabelle",
+              "titel": "Три набора вкратце (по данным Blizzard)",
+              "kopf": [
+                "Набор",
+                "Содержимое",
+                "Доступен до"
+              ],
+              "zeilen": [
+                [
+                  "Skyborne Heroic Pack",
+                  "Раса Skyborne со стартовой зоной Zephras Isle, наземное средство передвижения Cerulean Prideclaw (навык верховой езды покупается отдельно в игре), комплект брони, рюкзак, игрушка и украшения для дома",
+                  "дата окончания не названа"
+                ],
+                [
+                  "Skyborne Epic Pack",
+                  "Всё из Heroic Pack, плюс 30 дней игрового времени, дополнительная косметика, гербовые накидки и питомцы",
+                  "дата окончания не названа"
+                ],
+                [
+                  "Warcraft Forever Collection",
+                  "Всё из Epic Pack, плюс Warcraft III: Reforged, кампания Forsaken Kingdom и две фигурки для украшения дома",
+                  "11 января 2027 г."
+                ]
+              ]
+            },
+            {
+              "typ": "liste",
+              "titel": "Полезно знать",
+              "punkte": [
+                "Чтобы играть в WoW Forever, достаточно обычной подписки или игрового времени — наборы идут как дополнение.",
+                "После 30 дней из Epic Pack или Collection для продолжения игры нужна подписка или новое игровое время.",
+                "Наборы продаются в магазине Battle.net."
+              ]
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "2027-01-01-arcanum-kopf-beine",
       "datum": "2027-01-01",
       "kat": "System",
-      "top": true,
       "titel": "Vergessene Verzauberungen für Kopf und Beine: So kommt ihr an Arcanums – laut Icy Veins",
       "text": "Icy Veins erinnert an die Arcanums, die laut der Seite bis zur Ankunft von Zul'Gurub größtenteils die besten Verzauberungen für Helm und Hose sind. Dafür braucht ihr ein Libram – ein sehr seltener, handelbarer Fund von Gegnern ab Stufe 55 – plus bestimmte Materialien. Abgegeben wird in Düsterbruch oder in der Brennenden Steppe.",
       "tipp": "Ein Libram müsst ihr nicht selbst finden: Es ist nicht gebunden, also lohnt ein Blick ins Auktionshaus.",
@@ -9320,300 +9546,6 @@
                 "Обход до исправления: выйти из игры и зайти снова; в рейде это пришлось бы делать после каждого вайпа.",
                 "Игроки в комментариях сообщают о разном опыте с другими классами – это не проверено.",
                 "Заявлений или исправлений от Blizzard пока нет."
-              ]
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-12-02-hotfixes-1-dezember",
-      "datum": "2026-12-02",
-      "kat": "Patch",
-      "titel": "Hotfixes vom 1. Dezember: Mehr Leben durch Ausdauer – dafür schlagen Gegner härter zu",
-      "text": "Blizzard hat mit den Hotfixes vom 1. Dezember das Leben aller Spieler deutlich angehoben: Jeder Punkt Ausdauer über 20 gibt jetzt 15 statt 10 Leben, Essen, Verbände und Heiltränke heilen 25 % mehr. Als Ausgleich verursachen Gegner in der offenen Welt 20 % und in Dungeons ab Stufe 50 10 % mehr Schaden. Laut Kaivax ist das Teil eines größeren Plans gegen zu schnelle Tode durch Burst-Schaden im PvP – weitere PvP-Anpassungen sollen folgen.",
-      "tipp": "Nehmt beim Questen wieder etwas mehr Essen und Trinken mit – Gegner treffen jetzt spürbar härter, eure Pausen heilen dafür aber auch schneller.",
-      "video": null,
-      "inhalt": [
-        {
-          "typ": "tabelle",
-          "titel": "Die großen Zahlen",
-          "kopf": [
-            "Was",
-            "Änderung"
-          ],
-          "zeilen": [
-            [
-              "Ausdauer",
-              "Ab 20 Ausdauer gibt jeder Punkt 15 statt 10 Leben"
-            ],
-            [
-              "Essen, Verbände, Heiltränke",
-              "Heilen 25 % mehr"
-            ],
-            [
-              "Getränke",
-              "Geben 25 % mehr Mana"
-            ],
-            [
-              "Gegner in der offenen Welt",
-              "Verursachen 20 % mehr Schaden"
-            ],
-            [
-              "Gegner in Dungeons ab Stufe 50",
-              "Verursachen 10 % mehr Schaden (niedrigere Dungeons unverändert)"
-            ]
-          ]
-        },
-        {
-          "typ": "text",
-          "titel": "Was das für euch bedeutet",
-          "text": "Laut Blizzard hat ein typischer Charakter beim Leveln dadurch etwa 25 % mehr Leben, Stufe-60-Charaktere mit Dungeon- oder Ehrenausrüstung rund 35 %. Die Änderungen gelten auch im PvP."
-        },
-        {
-          "typ": "liste",
-          "titel": "Weitere Korrekturen (Auswahl)",
-          "punkte": [
-            "Magier: Eisige Finger würfelt bei Blizzard pro Welle statt pro getroffenem Ziel; Frostfeuerblitz profitiert nicht mehr doppelt von Arkanschlag-Stapeln; Frigid Power ist jetzt Magie und kann gebannt werden.",
-            "Priester: Schattenfokus erhöht jetzt auch die Trefferchance von Manabrand; Seelenstein und Geist der Erlösung funktionieren wieder richtig zusammen.",
-            "Schamane: Totem des Windzorns gibt seinen Angriffskraft-Bonus wieder.",
-            "Untote: Berührung des Grabes löst nicht mehr bei Zielen aus, die von brechbarer Kontrolle oder Wurzeln (z. B. Frostnova) gehalten werden.",
-            "Dungeons: In Düsterbruch, Scholomance und Stratholme erscheinen mehrere Bosse nach einem Reset wieder richtig; in Stratholme geht die Beute von Jarien und Sothos jetzt an die ganze Gruppe.",
-            "Gegenstände: Don Rodrigos Band ist nicht mehr klassenbeschränkt, kann aber nicht zusammen mit Don Julios Band getragen werden."
-          ]
-        }
-      ],
-      "quellen": [
-        {
-          "name": "Blizzard-Forum (Kaivax) – WoW: Forever Hotfixes, 1. Dezember 2026",
-          "url": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/639885"
-        },
-        {
-          "name": "Blizzard-Forum US – WoW: Forever Hotfixes, 1. Dezember 2026 (Kaivax)",
-          "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040/17"
-        },
-        {
-          "name": "Wowhead – More Health from Stamina & More Powerful Food",
-          "url": "https://www.wowhead.com/forever/news/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for-384039"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "kat": "Patch",
-          "titel": "Hotfixes of December 1: More health from Stamina – but enemies hit harder",
-          "text": "With the December 1 hotfixes, Blizzard significantly raised the health of all players: every point of Stamina above 20 now grants 15 health instead of 10, and food, bandages and healing potions heal 25% more. To compensate, enemies in the open world deal 20% more damage and enemies in dungeons level 50 and up deal 10% more. According to Kaivax, this is part of a larger plan against overly fast deaths from burst damage in PvP – more PvP adjustments are coming.",
-          "tipp": "Carry a bit more food and water while questing – enemies now hit noticeably harder, but your breaks also heal you faster.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "The big numbers",
-              "kopf": [
-                "What",
-                "Change"
-              ],
-              "zeilen": [
-                [
-                  "Stamina",
-                  "Above 20 Stamina, each point grants 15 health instead of 10"
-                ],
-                [
-                  "Food, bandages, healing potions",
-                  "Heal 25% more"
-                ],
-                [
-                  "Drinks",
-                  "Restore 25% more mana"
-                ],
-                [
-                  "Open-world enemies",
-                  "Deal 20% more damage"
-                ],
-                [
-                  "Enemies in dungeons level 50+",
-                  "Deal 10% more damage (lower dungeons unchanged)"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "What this means for you",
-              "text": "According to Blizzard, a typical character gains about 25% more health while leveling, and level 60 characters in dungeon or honor gear about 35%. The changes also apply in PvP."
-            },
-            {
-              "typ": "liste",
-              "titel": "Other fixes (selection)",
-              "punkte": [
-                "Mage: Fingers of Frost now rolls per Blizzard wave instead of per target hit; Frostfire Bolt no longer benefits twice from Arcane Blast stacks; Frigid Power is now Magic and can be dispelled.",
-                "Priest: Shadow Focus now also increases the hit chance of Mana Burn; Soulstone and Spirit of Redemption work together correctly again.",
-                "Shaman: Windfury Totem grants its attack power bonus again.",
-                "Undead: Touch of the Grave no longer triggers on targets held by breakable crowd control or roots (e.g. Frost Nova).",
-                "Dungeons: Several bosses in Dire Maul, Scholomance and Stratholme now respawn correctly after a reset; in Stratholme, loot from Jarien and Sothos now goes to the whole group.",
-                "Items: Don Rodrigo's Band is no longer class-restricted, but can't be worn together with Don Julio's Band."
-              ]
-            }
-          ]
-        },
-        "fr": {
-          "kat": "Patch",
-          "titel": "Correctifs du 1er décembre : plus de vie grâce à l'Endurance – mais les ennemis frappent plus fort",
-          "text": "Avec les correctifs du 1er décembre, Blizzard a nettement augmenté la vie de tous les joueurs : chaque point d'Endurance au-delà de 20 donne désormais 15 points de vie au lieu de 10, et la nourriture, les bandages et les potions de soins soignent 25 % de plus. En contrepartie, les ennemis du monde extérieur infligent 20 % de dégâts en plus, et ceux des donjons de niveau 50 et plus 10 % de plus. Selon Kaivax, cela fait partie d'un plan plus large contre les morts trop rapides dues aux dégâts en rafale en JcJ – d'autres ajustements JcJ suivront.",
-          "tipp": "Emportez un peu plus de nourriture et de boisson en quête – les ennemis frappent nettement plus fort, mais vos pauses vous soignent aussi plus vite.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Les grands chiffres",
-              "kopf": [
-                "Quoi",
-                "Changement"
-              ],
-              "zeilen": [
-                [
-                  "Endurance",
-                  "Au-delà de 20 d'Endurance, chaque point donne 15 points de vie au lieu de 10"
-                ],
-                [
-                  "Nourriture, bandages, potions de soins",
-                  "Soignent 25 % de plus"
-                ],
-                [
-                  "Boissons",
-                  "Rendent 25 % de mana en plus"
-                ],
-                [
-                  "Ennemis du monde extérieur",
-                  "Infligent 20 % de dégâts en plus"
-                ],
-                [
-                  "Ennemis des donjons de niveau 50+",
-                  "Infligent 10 % de dégâts en plus (donjons inférieurs inchangés)"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Ce que cela signifie pour vous",
-              "text": "Selon Blizzard, un personnage typique gagne environ 25 % de vie en plus pendant la montée en niveau, et les personnages de niveau 60 en équipement de donjon ou d'honneur environ 35 %. Les changements s'appliquent aussi en JcJ."
-            },
-            {
-              "typ": "liste",
-              "titel": "Autres corrections (sélection)",
-              "punkte": [
-                "Mage : Doigts de givre est désormais tiré par vague de Blizzard et non par cible touchée ; Éclair de givrefeu ne profite plus deux fois des cumuls de Déflagration des Arcanes ; Frigid Power est désormais de la magie et peut être dissipé.",
-                "Prêtre : Focalisation de l'ombre augmente désormais aussi les chances de toucher de Brûlure de mana ; Pierre d'âme et Esprit de rédemption fonctionnent de nouveau correctement ensemble.",
-                "Chaman : le Totem Furie-des-vents accorde de nouveau son bonus de puissance d'attaque.",
-                "Morts-vivants : Toucher de la tombe ne se déclenche plus sur les cibles retenues par un contrôle cassable ou un enracinement (p. ex. Nova de givre).",
-                "Donjons : plusieurs boss de Hache-Tripes, Scholomance et Stratholme réapparaissent correctement après une réinitialisation ; à Stratholme, le butin de Jarien et Sothos revient désormais à tout le groupe.",
-                "Objets : l'Anneau de Don Rodrigo n'est plus réservé à une classe, mais ne peut pas être porté avec l'Anneau de Don Julio."
-              ]
-            }
-          ]
-        },
-        "es": {
-          "kat": "Parche",
-          "titel": "Correcciones del 1 de diciembre: más salud por Aguante, pero los enemigos golpean más fuerte",
-          "text": "Con las correcciones del 1 de diciembre, Blizzard ha aumentado notablemente la salud de todos los jugadores: cada punto de Aguante por encima de 20 da ahora 15 de salud en lugar de 10, y la comida, las vendas y las pociones de sanación curan un 25 % más. A cambio, los enemigos del mundo abierto infligen un 20 % más de daño y los de mazmorras de nivel 50 o superior un 10 % más. Según Kaivax, forma parte de un plan más amplio contra las muertes demasiado rápidas por daño de ráfaga en JcJ; llegarán más ajustes de JcJ.",
-          "tipp": "Llevad algo más de comida y bebida al hacer misiones: los enemigos pegan bastante más fuerte, pero las pausas también os curan más rápido.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Las cifras clave",
-              "kopf": [
-                "Qué",
-                "Cambio"
-              ],
-              "zeilen": [
-                [
-                  "Aguante",
-                  "Por encima de 20 de Aguante, cada punto da 15 de salud en lugar de 10"
-                ],
-                [
-                  "Comida, vendas, pociones de sanación",
-                  "Curan un 25 % más"
-                ],
-                [
-                  "Bebidas",
-                  "Restauran un 25 % más de maná"
-                ],
-                [
-                  "Enemigos del mundo abierto",
-                  "Infligen un 20 % más de daño"
-                ],
-                [
-                  "Enemigos en mazmorras de nivel 50+",
-                  "Infligen un 10 % más de daño (mazmorras inferiores sin cambios)"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Qué significa para ti",
-              "text": "Según Blizzard, un personaje típico tiene alrededor de un 25 % más de salud mientras sube de nivel, y los personajes de nivel 60 con equipo de mazmorra o de honor alrededor de un 35 %. Los cambios también se aplican en JcJ."
-            },
-            {
-              "typ": "liste",
-              "titel": "Otras correcciones (selección)",
-              "punkte": [
-                "Mago: Dedos de Escarcha ahora se tira por oleada de Ventisca en lugar de por objetivo alcanzado; Descarga de Fuego de Escarcha ya no se beneficia dos veces de las acumulaciones de Explosión Arcana; Frigid Power ahora es Magia y se puede disipar.",
-                "Sacerdote: Enfoque de las Sombras ahora también aumenta la probabilidad de golpe de Quemadura de maná; Piedra de alma y Espíritu de redención vuelven a funcionar bien juntos.",
-                "Chamán: Tótem Viento Furioso vuelve a otorgar su bonificación de poder de ataque.",
-                "No-muertos: Toque de la tumba ya no se activa en objetivos retenidos por control rompible o raíces (p. ej., Nova de Escarcha).",
-                "Mazmorras: varios jefes de La Masacre, Scholomance y Stratholme reaparecen correctamente tras un reinicio; en Stratholme, el botín de Jarien y Sothos ahora va a todo el grupo.",
-                "Objetos: el Anillo de Don Rodrigo ya no está restringido por clase, pero no se puede llevar junto al Anillo de Don Julio."
-              ]
-            }
-          ]
-        },
-        "ru": {
-          "kat": "Патч",
-          "titel": "Исправления от 1 декабря: больше здоровья от выносливости – но противники бьют сильнее",
-          "text": "Исправлениями от 1 декабря Blizzard заметно повысила здоровье всех игроков: каждая единица выносливости сверх 20 теперь дает 15 здоровья вместо 10, а еда, бинты и лечебные зелья лечат на 25% больше. В качестве компенсации противники в открытом мире наносят на 20% больше урона, а в подземельях от 50 уровня – на 10% больше. По словам Kaivax, это часть более широкого плана против слишком быстрых смертей от взрывного урона в PvP – последуют и другие PvP-правки.",
-          "tipp": "Берите с собой в квесты чуть больше еды и питья – противники теперь бьют заметно сильнее, зато передышки лечат быстрее.",
-          "inhalt": [
-            {
-              "typ": "tabelle",
-              "titel": "Главные цифры",
-              "kopf": [
-                "Что",
-                "Изменение"
-              ],
-              "zeilen": [
-                [
-                  "Выносливость",
-                  "Сверх 20 выносливости каждая единица дает 15 здоровья вместо 10"
-                ],
-                [
-                  "Еда, бинты, лечебные зелья",
-                  "Лечат на 25% больше"
-                ],
-                [
-                  "Напитки",
-                  "Восполняют на 25% больше маны"
-                ],
-                [
-                  "Противники в открытом мире",
-                  "Наносят на 20% больше урона"
-                ],
-                [
-                  "Противники в подземельях 50+ уровня",
-                  "Наносят на 10% больше урона (низкоуровневые подземелья без изменений)"
-                ]
-              ]
-            },
-            {
-              "typ": "text",
-              "titel": "Что это значит для вас",
-              "text": "По данным Blizzard, у типичного персонажа при прокачке становится примерно на 25% больше здоровья, а у персонажей 60 уровня в экипировке из подземелий или за честь – примерно на 35%. Изменения действуют и в PvP."
-            },
-            {
-              "typ": "liste",
-              "titel": "Другие исправления (выборка)",
-              "punkte": [
-                "Маг: Ледяные пальцы теперь срабатывают за волну Снежной бури, а не за каждую пораженную цель; Стрела ледяного огня больше не получает двойную выгоду от зарядов Чародейской вспышки; Frigid Power теперь считается магией и может быть рассеяна.",
-                "Жрец: Средоточие тьмы теперь также повышает вероятность попадания Сожжения маны; Камень души и Дух воздаяния снова корректно работают вместе.",
-                "Шаман: Тотем неистовства ветра снова дает свой бонус к силе атаки.",
-                "Нежить: Прикосновение могилы больше не срабатывает на целях под прерываемым контролем или обездвиживанием (например, Кольцо льда).",
-                "Подземелья: несколько боссов в Забытом Городе, Некроситете и Стратхольме снова корректно появляются после сброса; в Стратхольме добыча Джариена и Сотоса теперь достается всей группе.",
-                "Предметы: Кольцо Дона Родриго больше не ограничено классом, но его нельзя носить вместе с Кольцом Дона Хулио."
               ]
             }
           ]
